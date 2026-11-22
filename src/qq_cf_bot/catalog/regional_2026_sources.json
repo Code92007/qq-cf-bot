@@ -1,7 +1,7 @@
 {
-  "verified_at": "2026-11-09",
+  "verified_at": "2026-11-22",
   "method": "standings-medal-v1",
-  "scope": "2026 ICPC 西安、成都、武汉、CCPC 长春正式赛；使用原榜完整赛时提交，排除打星。仅发布匿名终榜行和题目元数据。 新增 2026 CCPC 乐山已揭晓正式赛终榜。 新增 2026 ICPC 南京已揭晓正式赛终榜。",
+  "scope": "2026 ICPC 西安、成都、武汉、CCPC 长春正式赛；使用原榜完整赛时提交，排除打星。仅发布匿名终榜行和题目元数据。 新增 2026 CCPC 乐山已揭晓正式赛终榜。 新增 2026 ICPC 南京已揭晓正式赛终榜。 新增 2026 CCPC 厦门完整终榜评级。",
   "contests": [
     {
       "id": "icpc-2026-西安",
@@ -118,6 +118,28 @@
       "anonymous_snapshot_sha256": "cc63442a427c8050635582d7887ce05706e095141c46ef40518c11b5cac334f1",
       "mapping_note": "已核验官方终榜 A–M 共 13 题；尚无补题入口和已核验题名，仅发布正式赛统计评级，单题平台映射待补。",
       "scoring_note": "5115 条完整赛时提交，无冻结或待判。374 队中正式 332 队，326 队有 AC，打星 42 队。独立恢复全部队伍的 AC 集合、题数、罚时、正式身份，与已解榜 API 和 RankLand 逐队核对一致；金银铜 33/66/99 队，分界 6题1042分、4题745分、2题152分。"
+    },
+    {
+      "id": "ccpc-2026-厦门",
+      "ranklist_url": "https://rank.iccpc.cn/r/1989b4be-6119-4676-86bd-3fb465f558ca",
+      "rankland_url": "https://rl.algoux.cn/ranklist/ccpc2026xiamen",
+      "raw_source_urls": {
+        "rank": "https://rank.iccpc.cn/upload/outrank_attach/1989b4be-6119-4676-86bd-3fb465f558ca/rank.json",
+        "rank_core": "https://rank.iccpc.cn/static/ojweb/csgoj/contest/rank_core.js?v=67c1b92820",
+        "rank_tool": "https://rank.iccpc.cn/static/ojweb/csgoj/contest/rank_tool.js?v=21a1aa3460",
+        "rank_award_engine": "https://rank.iccpc.cn/static/ojweb/csgoj/contest/rank_award_engine.js?v=a01c6e9b33"
+      },
+      "raw_source_sha256": {
+        "rank": "3f648ec6d54a7282f97db1e717778c5b25c202fdfc1c1355d890f9fd97f02a06",
+        "rank_core": "5c9d2440d04ba7e90549be5151dbd622c431e32978877220346707b7f8f964a1",
+        "rank_tool": "b64add737c135adf6a6f0b920e01db6296e8bc1b6df4bb0e38f44439c31da2e7",
+        "rank_award_engine": "68246ee530e8083548a2573451e9fbcde72535719630cedac2831d71efc858ea"
+      },
+      "anonymous_snapshot": "historical_standings/ccpc2026xiamen.json",
+      "anonymous_snapshot_sha256": "650d31f1db26bf76dc497aef815477ba9b08c9353ee326ee09b004365442e749",
+      "mapping_note": "题号、中文题名来自官方完整终榜；补题平台入口待核验。",
+      "scoring_note": "5195 条完整赛时提交全部判完；326 队中正式 300 队、打星 26 队，正式队均有提交和 AC。独立按首次 AC 累加秒级罚时，CE 不罚时、PE 罚时，末尾统一取整为分钟判并列；逐队与官方 RankCore / RankTool 重算的 AC 集合、解题数、秒罚时、正式身份和奖牌一致。奖牌累计名次 30/90/180，分别 30/60/90 队。另逐队对照 RankLand 全部 326 队，正式身份、AC 集合、题数和秒级罚时完全一致；RankLand 省略的 official 属性按其默认正式队语义解释。评级采用官方完整提交。",
+      "rankland_source_sha256": "570865626dcbff02d1291d923539688ec23fb857408df268945635c0f6f29168"
     }
   ]
 }
