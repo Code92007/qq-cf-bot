@@ -11,7 +11,9 @@ class Wuhan2026Test(unittest.TestCase):
         catalog = json.loads((root / 'regionals.json').read_text())
         contest = next(c for c in catalog['contests'] if c['id'] == 'icpc-2026-武汉')
         published = json.loads((root / 'regional_ratings.json').read_text())
-        self.assertEqual(contest['qoj_contest_id'], 4616)
+        self.assertEqual(contest['qoj_contest_id'], 4694)
+        self.assertEqual(contest['source_url'], 'https://qoj.ac/contest/4694')
+        self.assertEqual(contest['problem_access'], 'public')
         self.assertEqual([p['qoj_id'] for p in contest['problems']], list(range(23656, 23669)))
         rebuilt = build_release({'contests': [contest]}, root, published['source_revision'], {},
                                 lambda c: c['rating_evidence']['standings_path'])

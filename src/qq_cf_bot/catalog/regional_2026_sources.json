@@ -76,10 +76,10 @@
       "rankland_source_sha256": "253d1ef11cb64f95886cf7e97647ade972c8e8dfdcef6c280f05c8b4987efbc3",
       "anonymous_snapshot": "historical_standings/icpc2026wuhan.json",
       "anonymous_snapshot_sha256": "bf11cd050b09419b9f0c6caa820166a8dd72e047477d3fb212213cf21ff5520d",
-      "qoj_contest_id": 4616,
-      "qoj_url": "https://qoj.ac/contest/4616",
-      "problem_access": "login_required",
-      "mapping_note": "2026-11-04 通过受邀账号逐行核验正式赛 A–M 题名与 QOJ 编号 23656–23668。",
+      "qoj_contest_id": 4694,
+      "qoj_url": "https://qoj.ac/contest/4694",
+      "problem_access": "public",
+      "mapping_note": "2026-11-22 对照官方同源 Universal Cup 公开场 4694 核验 A–M 题名和题号，仍为 QOJ 23656–23668；补题入口切换为公开场。",
       "scoring_note": "完整 5015 条赛时提交；438 队中正式 369 队（全部有 AC）、打星 69 队。逐队核对 RankLand 全部 438 队的正式资格、逐题 AC、解题数和罚时一致。原榜金银铜 37/74/111 队；同题数同罚时按最后一次 AC 分钟排序。RankLand 忽略最后 AC 的并列处理将银牌扩为 75、铜牌减为 110；采用原榜规则并保留此差异。两种奖牌口径下 13 题的最终 rating 相同。"
     },
     {

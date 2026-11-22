@@ -521,10 +521,10 @@
       "site": "武汉",
       "name": "2026 ICPC 武汉站",
       "date": "2026-11-01",
-      "source_url": "https://qoj.ac/contest/4616",
-      "qoj_contest_id": 4616,
-      "qoj_url": "https://qoj.ac/contest/4616",
-      "source_label": "QOJ（需受邀账号）",
+      "source_url": "https://qoj.ac/contest/4694",
+      "qoj_contest_id": 4694,
+      "qoj_url": "https://qoj.ac/contest/4694",
+      "source_label": "QOJ（公开补题）",
       "ranklist_url": "https://board.xcpcio.com/icpc/51st/wuhan?group=official",
       "source_links": [
         {
@@ -545,7 +545,8 @@
             "qoj:23656"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23656
+          "qoj_id": 23656,
+          "url": "https://qoj.ac/contest/4694/problem/23656"
         },
         {
           "id": "icpc-2026-武汉:B",
@@ -555,7 +556,8 @@
             "qoj:23657"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23657
+          "qoj_id": 23657,
+          "url": "https://qoj.ac/contest/4694/problem/23657"
         },
         {
           "id": "icpc-2026-武汉:C",
@@ -565,7 +567,8 @@
             "qoj:23658"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23658
+          "qoj_id": 23658,
+          "url": "https://qoj.ac/contest/4694/problem/23658"
         },
         {
           "id": "icpc-2026-武汉:D",
@@ -575,7 +578,8 @@
             "qoj:23659"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23659
+          "qoj_id": 23659,
+          "url": "https://qoj.ac/contest/4694/problem/23659"
         },
         {
           "id": "icpc-2026-武汉:E",
@@ -585,7 +589,8 @@
             "qoj:23660"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23660
+          "qoj_id": 23660,
+          "url": "https://qoj.ac/contest/4694/problem/23660"
         },
         {
           "id": "icpc-2026-武汉:F",
@@ -595,7 +600,8 @@
             "qoj:23661"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23661
+          "qoj_id": 23661,
+          "url": "https://qoj.ac/contest/4694/problem/23661"
         },
         {
           "id": "icpc-2026-武汉:G",
@@ -605,7 +611,8 @@
             "qoj:23662"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23662
+          "qoj_id": 23662,
+          "url": "https://qoj.ac/contest/4694/problem/23662"
         },
         {
           "id": "icpc-2026-武汉:H",
@@ -615,7 +622,8 @@
             "qoj:23663"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23663
+          "qoj_id": 23663,
+          "url": "https://qoj.ac/contest/4694/problem/23663"
         },
         {
           "id": "icpc-2026-武汉:I",
@@ -625,7 +633,8 @@
             "qoj:23664"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23664
+          "qoj_id": 23664,
+          "url": "https://qoj.ac/contest/4694/problem/23664"
         },
         {
           "id": "icpc-2026-武汉:J",
@@ -635,7 +644,8 @@
             "qoj:23665"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23665
+          "qoj_id": 23665,
+          "url": "https://qoj.ac/contest/4694/problem/23665"
         },
         {
           "id": "icpc-2026-武汉:K",
@@ -645,7 +655,8 @@
             "qoj:23666"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23666
+          "qoj_id": 23666,
+          "url": "https://qoj.ac/contest/4694/problem/23666"
         },
         {
           "id": "icpc-2026-武汉:L",
@@ -655,7 +666,8 @@
             "qoj:23667"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23667
+          "qoj_id": 23667,
+          "url": "https://qoj.ac/contest/4694/problem/23667"
         },
         {
           "id": "icpc-2026-武汉:M",
@@ -665,12 +677,13 @@
             "qoj:23668"
           ],
           "mapping_status": "verified",
-          "qoj_id": 23668
+          "qoj_id": 23668,
+          "url": "https://qoj.ac/contest/4694/problem/23668"
         }
       ],
-      "mapping_source": "https://qoj.ac/contest/4616",
-      "mapping_note": "2026-11-04 通过受邀账号逐行核验正式赛 A–M 题名与 QOJ 编号 23656–23668。",
-      "problem_access": "login_required",
+      "mapping_source": "https://qoj.ac/contest/4694",
+      "mapping_note": "2026-11-22 对照官方同源 Universal Cup 公开场 4694 核验 A–M 题名和题号，仍为 QOJ 23656–23668；补题入口切换为公开场。",
+      "problem_access": "public",
       "rating_evidence": {
         "provider": "final-scoreboard",
         "standings_path": "historical_standings/icpc2026wuhan.json",

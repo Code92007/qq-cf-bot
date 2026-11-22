@@ -45,7 +45,7 @@ class RegionalStatementCacheTest(unittest.TestCase):
             _, statement = self.app.prepare(pid)
             self.assertTrue(statement.description)
             if pid in existing:
-                self.assertIn('/contest/' + ('4600' if '成都' in pid else '4616') + '/problem/', statement.source_url)
+                self.assertIn('/contest/' + ('4600' if '成都' in pid else '4694') + '/problem/', statement.source_url)
         h = self.app.prepare('icpc-2026-成都:H')[1]
         self.assertIn('2n-3', h.description)
         self.assertIn('自适应', h.description)
