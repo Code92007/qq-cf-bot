@@ -1,0 +1,92 @@
+{
+  "contest_id": "ccpc-2026-荆州",
+  "generated_at": "2026-12-08T03:33:05.528168+00:00",
+  "official": false,
+  "online_judge": false,
+  "checks": {
+    "C": {
+      "passed": true,
+      "compiled": true,
+      "official_samples": 4,
+      "exhaustive_profiles": 87381,
+      "exhaustive_n_max": 9,
+      "random_cases": 8000,
+      "stress": [
+        {
+          "case": "ascending",
+          "n": 500000,
+          "seconds": 0.065
+        },
+        {
+          "case": "descending",
+          "n": 500000,
+          "seconds": 0.064
+        },
+        {
+          "case": "blocks",
+          "n": 500000,
+          "seconds": 0.081
+        },
+        {
+          "case": "shuffled",
+          "n": 500000,
+          "seconds": 0.079
+        }
+      ],
+      "max_test_count": 500000,
+      "source_sha256": "832eafdc355031273609c7dedd7b30d334418a67c9482a57683039feea7d1f10",
+      "status": "solved",
+      "sha256": "832eafdc355031273609c7dedd7b30d334418a67c9482a57683039feea7d1f10"
+    },
+    "E": {
+      "problem": "ccpc-2026-荆州:E",
+      "passed": true,
+      "compiled": true,
+      "official_samples": 3,
+      "exhaustive_sorted_profiles": 1326156,
+      "random_forward_reachable": 10000,
+      "forced_fallback_exhaustive_sorted_profiles": 119957,
+      "fixed_trajectory_uncut_flow_comparisons": 1300000,
+      "ubsan_witness_tests_passed": true,
+      "source_sha256": "ee2a8953f66161a07b2f304f9ae7664a601bf069543f3a293785727f5202c5d8",
+      "stress": [
+        {
+          "n": 1632,
+          "m": 1856,
+          "k": 995,
+          "linux_gcc_o2_seconds": 2.2,
+          "peak_kib": 11392,
+          "output": "YES"
+        },
+        {
+          "n": 1734,
+          "m": 1972,
+          "k": 1057,
+          "linux_gcc_o2_seconds": 2.19,
+          "peak_kib": 12288,
+          "output": "YES"
+        },
+        {
+          "n": 2000,
+          "m": 2000,
+          "k": 1990,
+          "linux_gcc_o2_seconds": 0.16,
+          "peak_kib": 13440,
+          "output": "YES"
+        }
+      ],
+      "method": "offline_validation",
+      "worst_case_time_note": "The exact trajectory enumeration can be exponential. The measured cases passed using the first proposed trajectory.",
+      "online_judge": false,
+      "status": "solved",
+      "sha256": "ee2a8953f66161a07b2f304f9ae7664a601bf069543f3a293785727f5202c5d8",
+      "online_verdict": "TL",
+      "online_submission_id": 3614482,
+      "online_first_failing_test": 77
+    }
+  },
+  "content_sha256": {
+    "ccpc-jingzhou-C.md": "d23fc053c844743b91e5f6e8ff568ada2039c8e3bcd294432f188b703ce3bf06",
+    "ccpc-jingzhou-E.md": "2a10a7087a1ffa42047a7f807d772b95612b5a4037f4091fc9b32d88af4729c3"
+  }
+}

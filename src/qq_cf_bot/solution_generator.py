@@ -5,7 +5,7 @@ import re
 from dataclasses import dataclass
 from typing import Optional, Sequence
 
-from .llm import LLMProviderConfig, OpenAICompatibleTextClient
+from .llm import LLMProviderConfig, OpenAICompatibleTextClient, reasoning_effort_for_rating
 from .models import CFProblem, ProblemStatement
 from .security import redact_sensitive_text
 
@@ -53,7 +53,7 @@ class LLMSolutionGenerator:
             raise RuntimeError("solution generator model is not configured")
 
         prompt = _build_prompt(statement, self.max_statement_chars)
-        content = self.client.complete_json(_SYSTEM_PROMPT, prompt)
+        content = self.client.complete_json(_SYSTEM_PROMPT, prompt, reasoning_effort=reasoning_effort_for_rating(problem.rating))
         parsed = _parse_json_object(content)
         title = str(parsed.get("title") or "模型生成参考解法").strip()
         solution = redact_sensitive_text(str(parsed.get("content") or "")).strip()
@@ -67,7 +67,6 @@ class LLMSolutionGenerator:
         statement: ProblemStatement,
         solution_context: str = "",
     ) -> GeneratedHints:
-        del problem
         if not self.configured:
             raise RuntimeError("hint generator model is not configured")
 
@@ -76,7 +75,7 @@ class LLMSolutionGenerator:
             remaining = max(0, self.max_statement_chars - len(prompt))
             if remaining:
                 prompt += "\n\n内部参考材料：\n" + solution_context[:remaining]
-        content = self.client.complete_json(_HINT_SYSTEM_PROMPT, prompt)
+        content = self.client.complete_json(_HINT_SYSTEM_PROMPT, prompt, reasoning_effort=reasoning_effort_for_rating(problem.rating))
         parsed = _parse_json_object(content)
         raw_hints = parsed.get("hints")
         if not isinstance(raw_hints, list):

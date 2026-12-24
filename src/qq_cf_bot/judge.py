@@ -4,7 +4,7 @@ import json
 import re
 from typing import Optional, Sequence
 
-from .llm import LLMProviderConfig, OpenAICompatibleTextClient
+from .llm import LLMProviderConfig, OpenAICompatibleTextClient, reasoning_effort_for_rating
 from .models import CFProblem, CodeSubmission, JudgeResult, ProblemStatement, SolutionReference
 from .prompt_skills import ORAL_JUDGE_SKILL
 from .security import looks_like_secret_exfiltration_request, redact_sensitive_text, safe_judge_reason
@@ -68,6 +68,7 @@ class SolutionJudge:
                 solution_context,
                 submission_history,
             ),
+            reasoning_effort=reasoning_effort_for_rating(problem.rating),
         )
         parsed = _parse_json_object(content)
         accepted = bool(parsed.get("accepted"))
@@ -107,6 +108,7 @@ class SolutionJudge:
                 submission_history,
                 first_reason=first_result.reason,
             ),
+            reasoning_effort=reasoning_effort_for_rating(problem.rating),
         )
         parsed = _parse_json_object(content)
         accepted = bool(parsed.get("accepted", True))
@@ -141,6 +143,7 @@ class SolutionJudge:
                 solution_references,
                 solution_context,
             ),
+            reasoning_effort=reasoning_effort_for_rating(problem.rating),
         )
         parsed = _parse_json_object(content)
         accepted = bool(parsed.get("accepted"))

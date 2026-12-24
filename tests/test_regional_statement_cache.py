@@ -37,15 +37,18 @@ class RegionalStatementCacheTest(unittest.TestCase):
         problem = CFProblem(0, 'QOJ' + str(p['qoj_id']), '', 0) if qoj else CFProblem(p['cf_contest_id'], p['index'], '', 0)
         self.base.cache_statement(problem, statement, source='test', translated=translated)
 
-    def test_curated_contests_are_complete_and_other_contests_remain_on_demand(self):
+    def test_chengdu_complete_and_other_contests_remain_on_demand(self):
         ready = self.store.wall(1)['ready']
-        existing = {f'icpc-2026-{site}:{letter}' for site in ['成都','武汉'] for letter in 'ABCDEFGHIJKLM'}
-        self.assertEqual(set(ready), existing | {'ccpc-2026-乐山:' + x for x in 'ABCDEFGHIJKLM'})
+        expected = {f'{contest}:{letter}' for contest in ['icpc-2026-成都','icpc-2026-武汉','icpc-2026-南京','ccpc-2026-乐山','icpc-2026-沈阳','ccpc-2026-荆州'] for letter in ('ABCDEFGHIJKLMN' if '荆州' in contest else 'ABCDEFGHIJKLM')}
+        expected.update({'icpc-2026-西安:G', 'icpc-2026-西安:L'})
+        expected.update({'ccpc-2026-厦门:' + letter for letter in 'ABCDEFGHIJKLM'})
+        expected.update({'icpc-2026-上海:' + letter for letter in 'ABCDEFGHIJKLM'})
+        self.assertEqual(set(ready), expected)
         for pid in ready:
             _, statement = self.app.prepare(pid)
             self.assertTrue(statement.description)
-            if pid in existing:
-                self.assertIn('/contest/' + ('4600' if '成都' in pid else '4694') + '/problem/', statement.source_url)
+            contest_id = next(cid for site,cid in [('成都','4600'),('武汉','4694'),('南京','4686'),('乐山','4685'),('沈阳','4699'),('荆州','4706'),('西安','4593'),('厦门','4922'),('上海','5575')] if site in pid)
+            self.assertIn('/contest/' + contest_id + '/problem/', statement.source_url)
         h = self.app.prepare('icpc-2026-成都:H')[1]
         self.assertIn('2n-3', h.description)
         self.assertIn('自适应', h.description)
@@ -53,6 +56,61 @@ class RegionalStatementCacheTest(unittest.TestCase):
         self.assertIn('! p_1 p_2 ... p_n', h.output_format)
         self.assertIn('? 1 2', h.hint)
         self.assertEqual(len(self.app.prepare('icpc-2026-成都:D')[1].samples), 2)
+        self.app.qoj_statement.assert_not_called()
+
+    def test_november17_cache_preserves_interaction_and_local_figures(self):
+        for cid, letters in [('ccpc-2026-荆州', 'ABCDEFGHIJKLMN'), ('icpc-2026-沈阳', 'ABCDEFGHIJKLM')]:
+            for letter in letters:
+                _, statement = self.app.prepare(cid + ':' + letter)
+                self.assertTrue(statement.samples)
+                self.assertNotIn('qoj.ac/images', statement.description + statement.hint)
+        guessing = self.app.prepare('ccpc-2026-荆州:G')[1]
+        self.assertIn('恰好 $K$ 次', guessing.input_format)
+        average = self.app.prepare('icpc-2026-沈阳:I')[1]
+        self.assertIn('刷新输出缓冲区', average.input_format)
+        self.assertIn('交互题', average.output_format)
+        picture = self.app.prepare('ccpc-2026-荆州:A')[1]
+        self.assertIn('/statement-nov17-2026-problem_25405_1.png', picture.hint)
+        self.app.qoj_statement.assert_not_called()
+        self.app.service.fetch_statement.assert_not_called()
+        self.app.service._translate_and_cache_if_needed.assert_not_called()
+
+    def test_xiamen_all_statements_open_offline_with_exact_original_pages(self):
+        root = Path(__file__).resolve().parents[1] / 'src/qq_cf_bot/web'
+        for i, letter in enumerate('ABCDEFGHIJKLM'):
+            _, statement = self.app.prepare('ccpc-2026-厦门:' + letter)
+            problem = self.store.problem('ccpc-2026-厦门:' + letter)
+            self.assertEqual(problem['qoj_id'], 27921 + i)
+            self.assertEqual(problem['aliases'], ['qoj:' + str(27921 + i)])
+            self.assertEqual(statement.source_url, 'https://qoj.ac/contest/4922/problem/' + str(27921 + i))
+            self.assertTrue(statement.samples)
+            self.assertIn('statement-xiamen-2026-' + letter + '.pdf', statement.description)
+            self.assertTrue((root / ('statement-xiamen-2026-' + letter + '.pdf')).read_bytes().startswith(b'%PDF'))
+            self.assertIn('statement-xiamen-2026-page-%02d.png' % (3 + i * 2), statement.description)
+            rendered = self.app.statement_json(statement)['description']
+            self.assertIn('<img ', rendered)
+            self.assertIn('src="/statement-xiamen-2026-page-', rendered)
+            self.assertIn('href="/statement-xiamen-2026-' + letter + '.pdf"', rendered)
+            self.assertNotIn('qoj.ac/images', rendered)
+        self.assertEqual(self.app.prepare('ccpc-2026-厦门:C')[1].samples[0][1], '6\n3\n443664159\n894284901')
+        self.assertEqual(len(self.app.prepare('ccpc-2026-厦门:I')[1].samples), 4)
+        self.app.qoj_statement.assert_not_called()
+        self.app.service.fetch_statement.assert_not_called()
+        self.app.service._translate_and_cache_if_needed.assert_not_called()
+
+    def test_nanjing_preserves_formulas_samples_and_two_run_protocol(self):
+        e = self.app.prepare('icpc-2026-南京:E')[1]
+        self.assertEqual(len(e.samples), 4)
+        f = self.app.prepare('icpc-2026-南京:F')[1]
+        self.assertIn('1500', f.description)
+        self.assertIn('|', f.description)
+        l = self.app.prepare('icpc-2026-南京:L')[1]
+        self.assertEqual(len(l.samples), 2)
+        self.assertIn('第二次运行', l.input_format)
+        self.assertIn('顺序', l.input_format)
+        self.assertIn('n', l.description)
+        m = self.app.prepare('icpc-2026-南京:M')[1]
+        self.assertIn('statement-nanjing-2026-problem_24866_1.png', m.hint + m.description)
         self.app.qoj_statement.assert_not_called()
 
     def test_existing_training_cache_is_reused_and_survives_restart(self):

@@ -1,0 +1,1203 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-03",
+  "categories": [
+    {
+      "id": "sequence",
+      "name": "序列与贪心"
+    },
+    {
+      "id": "dp",
+      "name": "动态规划"
+    },
+    {
+      "id": "ds",
+      "name": "数据结构"
+    },
+    {
+      "id": "graph",
+      "name": "图与网络"
+    },
+    {
+      "id": "tree",
+      "name": "树上问题"
+    },
+    {
+      "id": "string",
+      "name": "字符串"
+    },
+    {
+      "id": "math",
+      "name": "数学与博弈"
+    },
+    {
+      "id": "geometry",
+      "name": "计算几何"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "prefix",
+      "title": "静态区间求和",
+      "category": "sequence",
+      "prerequisites": [],
+      "topicId": "basic-prefix-sum",
+      "summary": "数组不修改，反复询问某一段的元素和。",
+      "recognition": "同一个数组上出现大量区间统计；相邻询问包含重复计算。",
+      "hints": [
+        "把每个位置之前的总和存下来。",
+        "设 S[0]=0，区间 [l,r] 的和为 S[r]−S[l−1]；预处理 O(n)，单次询问 O(1)。"
+      ],
+      "pitfall": "前缀和也可能超过 32 位；注意空前缀和下标。",
+      "mastery": "能从前缀和相减解释公式，并说明为什么区间最小值不能直接照搬。",
+      "reading": {
+        "title": "OI Wiki · 前缀和与差分",
+        "url": "https://oi-wiki.org/basic/prefix-sum/"
+      },
+      "problems": [
+        {
+          "id": "cses-1646",
+          "title": "Static Range Sum Queries",
+          "url": "https://cses.fi/problemset/task/1646",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "two-sum",
+      "title": "两数之和",
+      "category": "sequence",
+      "prerequisites": [],
+      "topicId": "misc-two-pointer",
+      "summary": "在数组中找两个不同位置，使它们的和恰好等于目标。",
+      "recognition": "寻找满足和或差约束的一对元素。",
+      "hints": [
+        "排序后，看看最小值和最大值的和。",
+        "和偏小只移动左端，偏大只移动右端；也可用哈希记录此前出现的数。排序法 O(n log n)。"
+      ],
+      "pitfall": "需要输出原下标；相同数值的两个位置可以配对，但同一位置不能用两次。",
+      "mastery": "能解释一次移动为何能排除一批组合，并处理重复值。",
+      "reading": {
+        "title": "OI Wiki · 双指针",
+        "url": "https://oi-wiki.org/misc/two-pointer/"
+      },
+      "problems": [
+        {
+          "id": "cses-1640",
+          "title": "Sum of Two Values",
+          "url": "https://cses.fi/problemset/task/1640",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "window",
+      "title": "最长无重复子段",
+      "category": "sequence",
+      "prerequisites": [
+        "two-sum"
+      ],
+      "topicId": "misc-two-pointer",
+      "summary": "找一段连续且没有重复元素的最长子数组。",
+      "recognition": "限制作用于连续区间；删掉左端元素可以恢复合法性。",
+      "hints": [
+        "固定右端点时，只保留最靠左的合法左端点。",
+        "右端加入元素，重复时移动左端并更新频次；两个指针各走 O(n) 次。"
+      ],
+      "pitfall": "双指针要求单调性，不能直接用于有负数数组上的任意区间和判定。",
+      "mastery": "能写出窗口不变量，并解释为什么左端点不需要回退。",
+      "reading": {
+        "title": "OI Wiki · 双指针",
+        "url": "https://oi-wiki.org/misc/two-pointer/"
+      },
+      "problems": [
+        {
+          "id": "cses-1141",
+          "title": "Playlist",
+          "url": "https://cses.fi/problemset/task/1141",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "binary",
+      "title": "最早达到目标的时间",
+      "category": "sequence",
+      "prerequisites": [],
+      "topicId": "basic-binary",
+      "summary": "多台机器并行生产，求完成指定数量产品的最早时刻。",
+      "recognition": "最小可行值；给定答案后更容易检查是否足够。",
+      "hints": [
+        "先回答“给定时间 T，能否完成”。",
+        "产量为各机器 floor(T/k) 之和，随 T 单调不减；二分第一个可行时间。"
+      ],
+      "pitfall": "累加产量时达到目标即可截断，避免溢出；必须给出可行上界。",
+      "mastery": "能证明判定单调性，并用全不可行、边界恰好可行的例子检查二分。",
+      "reading": {
+        "title": "OI Wiki · 二分查找",
+        "url": "https://oi-wiki.org/basic/binary/"
+      },
+      "problems": [
+        {
+          "id": "cses-1620",
+          "title": "Factory Machines",
+          "url": "https://cses.fi/problemset/task/1620",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "partition",
+      "title": "最小化最大分段和",
+      "category": "sequence",
+      "prerequisites": [
+        "binary"
+      ],
+      "topicId": "basic-binary",
+      "summary": "把正整数序列切成 k 个非空连续段，使最大段和最小。",
+      "recognition": "最小化最大值；固定阈值后能贪心计算最少段数。",
+      "hints": [
+        "假设每段和不能超过 X，当前段可以尽量延伸。",
+        "求最少所需段数是否 ≤k；正数使继续切分不会增大段和，因此可转为恰好 k 段。"
+      ],
+      "pitfall": "负数会破坏这个贪心；下界不能小于最大元素。",
+      "mastery": "能分别证明贪心判定与二分单调性，而不只记住模板。",
+      "reading": {
+        "title": "OI Wiki · 二分查找",
+        "url": "https://oi-wiki.org/basic/binary/"
+      },
+      "problems": [
+        {
+          "id": "cses-1085",
+          "title": "Array Division",
+          "url": "https://cses.fi/problemset/task/1085",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "max-subarray",
+      "title": "最大子段和",
+      "category": "dp",
+      "prerequisites": [],
+      "topicId": "dp-basic",
+      "summary": "在可能包含负数的数组中，找和最大的非空连续子段。",
+      "recognition": "目标是连续子段；当前答案可以只依赖以当前位置结尾的最优值。",
+      "hints": [
+        "以 i 结尾的最优子段，要么新开一段，要么接在前面。",
+        "f[i]=max(a[i],f[i−1]+a[i])；对所有结尾取最大值，O(n)。"
+      ],
+      "pitfall": "非空子段在全负数组上答案也为负；不能把全局答案固定初始化成 0。",
+      "mastery": "能说清状态含义，处理全负数，并给出前缀最小值的另一种理解。",
+      "reading": {
+        "title": "OI Wiki · 动态规划",
+        "url": "https://oi-wiki.org/dp/basic/"
+      },
+      "problems": [
+        {
+          "id": "cses-1643",
+          "title": "Maximum Subarray Sum",
+          "url": "https://cses.fi/problemset/task/1643",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "interval",
+      "title": "最多不重叠区间",
+      "category": "sequence",
+      "prerequisites": [],
+      "topicId": "basic-greedy",
+      "summary": "一段时间只能参加一个活动，最多能参加多少个。",
+      "recognition": "无权区间选取；每个区间的贡献都相同。",
+      "hints": [
+        "想让下一个活动尽早开始，当前活动应该怎样选。",
+        "按结束时间升序，每次选与已选活动相容的区间；用交换论证说明正确性。"
+      ],
+      "pitfall": "端点相接是否允许重叠取决于题面；按开始时间或最短长度选都不可靠。",
+      "mastery": "能给出交换论证，也能构造带权情况下此策略失败的反例。",
+      "reading": {
+        "title": "OI Wiki · 贪心",
+        "url": "https://oi-wiki.org/basic/greedy/"
+      },
+      "problems": [
+        {
+          "id": "cses-1629",
+          "title": "Movie Festival",
+          "url": "https://cses.fi/problemset/task/1629",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "stack",
+      "title": "左侧最近更小元素",
+      "category": "ds",
+      "prerequisites": [],
+      "topicId": "ds-monotonic-stack",
+      "summary": "对每个位置找左侧最近且值严格更小的位置。",
+      "recognition": "最近更大 / 更小；被新元素压过的旧候选之后不再有用。",
+      "hints": [
+        "如果新值比栈顶小，栈顶还可能成为未来的最佳候选吗。",
+        "维护值严格递增的下标栈，弹出 ≥ 当前值的元素；每个位置只进出栈一次，O(n)。"
+      ],
+      "pitfall": "严格小于与小于等于决定弹栈条件；保存下标才能输出位置。",
+      "mastery": "能说明被弹出的候选为何被支配，并证明线性复杂度。",
+      "reading": {
+        "title": "OI Wiki · 单调栈",
+        "url": "https://oi-wiki.org/ds/monotonic-stack/"
+      },
+      "problems": [
+        {
+          "id": "cses-1645",
+          "title": "Nearest Smaller Values",
+          "url": "https://cses.fi/problemset/task/1645",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "bounded-subarray",
+      "title": "限制长度的最大子段和",
+      "category": "ds",
+      "prerequisites": [
+        "prefix",
+        "stack",
+        "max-subarray"
+      ],
+      "topicId": "ds-monotonic-queue",
+      "summary": "最大子段和加上长度必须在 [a,b] 中的限制。",
+      "recognition": "最优转移来自一个随下标移动的窗口。",
+      "hints": [
+        "写成 S[r]−S[l] 后，合法 l 落在哪个下标区间。",
+        "维护 l∈[r−b,r−a] 的最小前缀和；用单调队列维护候选，O(n)。"
+      ],
+      "pitfall": "新候选的入队时机和旧候选的过期条件不同；不要让不足 a 的区间参与。",
+      "mastery": "能从朴素转移推到滑动最小值，解释队首过期与队尾淘汰。",
+      "reading": {
+        "title": "OI Wiki · 单调队列",
+        "url": "https://oi-wiki.org/ds/monotonic-queue/"
+      },
+      "problems": [
+        {
+          "id": "cses-1644",
+          "title": "Maximum Subarray Sum II",
+          "url": "https://cses.fi/problemset/task/1644",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "knapsack",
+      "title": "0/1 背包",
+      "category": "dp",
+      "prerequisites": [
+        "max-subarray"
+      ],
+      "topicId": "dp-knapsack-basic",
+      "summary": "每件物品最多选一次，在预算内最大化总价值。",
+      "recognition": "每个对象有成本与收益，选择彼此独立但共享容量。",
+      "hints": [
+        "先写“考虑前 i 件、容量为 j”的二维状态。",
+        "每件物品倒序枚举容量；倒序保证转移读取上一轮，O(nW)。"
+      ],
+      "pitfall": "求恰好装满与不超过容量的初始化不同；正序会误用同一物品。",
+      "mastery": "能由二维状态推出倒序更新，并区分容量上限与恰好容量。",
+      "reading": {
+        "title": "OI Wiki · 背包 DP",
+        "url": "https://oi-wiki.org/dp/knapsack/basic/"
+      },
+      "problems": [
+        {
+          "id": "cses-1158",
+          "title": "Book Shop",
+          "url": "https://cses.fi/problemset/task/1158",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "coins",
+      "title": "无限硬币与组合计数",
+      "category": "dp",
+      "prerequisites": [
+        "knapsack"
+      ],
+      "topicId": "dp-knapsack-basic",
+      "summary": "硬币可以无限使用：求最少枚数，再区分无序组合与有序方案。",
+      "recognition": "物品可重复选取；方案是否区分顺序会改变转移。",
+      "hints": [
+        "比较更新时读取本轮与上一轮的区别。",
+        "最少硬币可按金额转移；无序组合外层枚举硬币、内层金额正序；有序方案外层枚举金额。"
+      ],
+      "pitfall": "“1+2”和“2+1”算几种必须先确定；不可达状态不能当作 0。",
+      "mastery": "能解释完全背包的正序更新，并用一个小例子区分排列和组合计数。",
+      "reading": {
+        "title": "OI Wiki · 背包 DP",
+        "url": "https://oi-wiki.org/dp/knapsack/basic/"
+      },
+      "problems": [
+        {
+          "id": "cses-1634",
+          "title": "Minimizing Coins",
+          "url": "https://cses.fi/problemset/task/1634",
+          "role": "原型"
+        },
+        {
+          "id": "cses-1636",
+          "title": "Coin Combinations II",
+          "url": "https://cses.fi/problemset/task/1636",
+          "role": "变式"
+        }
+      ],
+      "depth": 2
+    },
+    {
+      "id": "lis",
+      "title": "最长严格上升子序列",
+      "category": "dp",
+      "prerequisites": [
+        "binary",
+        "max-subarray"
+      ],
+      "topicId": "dp-lis",
+      "summary": "可以跳过元素，找最长的严格上升子序列。",
+      "recognition": "相对顺序保留，但不要求连续。",
+      "hints": [
+        "相同长度的子序列，结尾较小的是否总更利于扩展。",
+        "维护长度为 len 的上升子序列最小末尾值，二分第一个 ≥x 的位置替换，O(n log n)。"
+      ],
+      "pitfall": "严格上升用 lower_bound；tails 数组本身不一定是一条原数组子序列。",
+      "mastery": "能证明最小末尾值的支配关系，并说明如何额外保存前驱恢复序列。",
+      "reading": {
+        "title": "OI Wiki · 最长上升子序列",
+        "url": "https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html"
+      },
+      "problems": [
+        {
+          "id": "cses-1145",
+          "title": "Increasing Subsequence",
+          "url": "https://cses.fi/problemset/task/1145",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "interval-dp",
+      "title": "两端取数博弈",
+      "category": "dp",
+      "prerequisites": [
+        "max-subarray"
+      ],
+      "topicId": "dp-interval",
+      "summary": "双方轮流从序列两端取一个数，都想让自己的总得分最大。",
+      "recognition": "每一步后剩下的部分仍是一个区间；存在对手最优选择。",
+      "hints": [
+        "用“当前玩家与另一玩家的最优分差”表示状态。",
+        "f[l][r]=max(a[l]−f[l+1][r],a[r]−f[l][r−1])，按长度递增计算，O(n²)。"
+      ],
+      "pitfall": "子问题的当前玩家会交换；不要把对手也当成帮自己最大化。",
+      "mastery": "能解释分差状态、转移中的负号，以及原得分的恢复。",
+      "reading": {
+        "title": "OI Wiki · 区间 DP",
+        "url": "https://oi-wiki.org/dp/interval/"
+      },
+      "problems": [
+        {
+          "id": "cses-1097",
+          "title": "Removal Game",
+          "url": "https://cses.fi/problemset/task/1097",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "weighted-interval",
+      "title": "带权区间调度",
+      "category": "dp",
+      "prerequisites": [
+        "interval",
+        "binary",
+        "max-subarray"
+      ],
+      "topicId": "dp-basic",
+      "summary": "每个项目有起止日期与报酬，挑不冲突的项目获得最大报酬。",
+      "recognition": "区间带权后，最早结束的贪心不再成立。",
+      "hints": [
+        "按结束时间排序，考虑最后一个项目选或不选。",
+        "f[i]=max(f[i−1],reward[i]+f[p(i)])；p(i) 通过二分找最后一个相容项目。"
+      ],
+      "pitfall": "CSES 项目占用首尾两天，相容要求前项目结束日严格小于新开始日。",
+      "mastery": "能构造贪心反例，正确找前驱，并用 DP 处理带权选择。",
+      "reading": {
+        "title": "OI Wiki · 动态规划",
+        "url": "https://oi-wiki.org/dp/basic/"
+      },
+      "problems": [
+        {
+          "id": "cses-1140",
+          "title": "Projects",
+          "url": "https://cses.fi/problemset/task/1140",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "subset-dp",
+      "title": "最少电梯趟数",
+      "category": "dp",
+      "prerequisites": [
+        "knapsack"
+      ],
+      "topicId": "dp-state",
+      "summary": "人数很少，每趟电梯有重量限制，把所有人运走所需趟数最少。",
+      "recognition": "n 约为 20；需要记录一组已被选择的对象。",
+      "hints": [
+        "只记某集合最少趟数够不够，还缺什么状态。",
+        "对每个集合存最少趟数及最后一趟最小载重，按字典序取优；逐人加入，O(n·2^n)。"
+      ],
+      "pitfall": "状态压缩不等于只存一个整数最优值；同趟数的不同末趟载重影响未来。",
+      "mastery": "能解释双分量状态的支配关系，并估算时间与内存。",
+      "reading": {
+        "title": "OI Wiki · 状压 DP",
+        "url": "https://oi-wiki.org/dp/state/"
+      },
+      "problems": [
+        {
+          "id": "cses-1653",
+          "title": "Elevator Rides",
+          "url": "https://cses.fi/problemset/task/1653",
+          "role": "原型"
+        }
+      ],
+      "depth": 2
+    },
+    {
+      "id": "flood",
+      "title": "网格连通块",
+      "category": "graph",
+      "prerequisites": [],
+      "topicId": "search-dfs",
+      "summary": "统计墙壁隔开的可通行区域数量。",
+      "recognition": "网格可以看成图，问题只关心哪些格子互相可达。",
+      "hints": [
+        "从一个未访问格出发，把整个相连区域一次标记。",
+        "每遇到未访问的空地启动 DFS / BFS 并计数；总复杂度为格子数的线性量级。"
+      ],
+      "pitfall": "长链式区域可能使递归爆栈；在入队时标记，防止重复加入。",
+      "mastery": "能处理四连通与八连通、边界和大连通块的栈深问题。",
+      "reading": {
+        "title": "OI Wiki · 深度优先搜索",
+        "url": "https://oi-wiki.org/search/dfs/"
+      },
+      "problems": [
+        {
+          "id": "cses-1192",
+          "title": "Counting Rooms",
+          "url": "https://cses.fi/problemset/task/1192",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "bfs",
+      "title": "无权图最短路径",
+      "category": "graph",
+      "prerequisites": [
+        "flood"
+      ],
+      "topicId": "search-bfs",
+      "summary": "边权相同，求起点到终点经过边数最少的路径。",
+      "recognition": "每走一步的代价相同；还需要恢复经过哪些点。",
+      "hints": [
+        "按距离一层一层向外扩展。",
+        "BFS 首次发现某点时即得到最短距离；保存 parent 可恢复路径，O(n+m)。"
+      ],
+      "pitfall": "普通 DFS 不能保证先找到的路最短；终点不可达时不要恢复不存在的路径。",
+      "mastery": "能证明首次到达的最优性，并独立恢复一条最短路径。",
+      "reading": {
+        "title": "OI Wiki · 广度优先搜索",
+        "url": "https://oi-wiki.org/search/bfs/"
+      },
+      "problems": [
+        {
+          "id": "cses-1667",
+          "title": "Message Route",
+          "url": "https://cses.fi/problemset/task/1667",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "dijkstra",
+      "title": "非负权单源最短路",
+      "category": "graph",
+      "prerequisites": [
+        "bfs"
+      ],
+      "topicId": "graph-shortest-path",
+      "summary": "道路长度不同但非负，求起点到每个点的最短距离。",
+      "recognition": "普通 BFS 的层数已不能代表实际代价。",
+      "hints": [
+        "每次固定当前距离最小、尚未确定的点。",
+        "用最小堆取候选，松弛出边并跳过过期条目，O((n+m) log n)。"
+      ],
+      "pitfall": "不能用于一般负权图；重复入堆时必须跳过过期状态，距离使用足够宽的整数。",
+      "mastery": "能解释非负权为何保证贪心成立，以及负权反例。",
+      "reading": {
+        "title": "OI Wiki · 最短路",
+        "url": "https://oi-wiki.org/graph/shortest-path/"
+      },
+      "problems": [
+        {
+          "id": "cses-1671",
+          "title": "Shortest Routes I",
+          "url": "https://cses.fi/problemset/task/1671",
+          "role": "原型"
+        }
+      ],
+      "depth": 2
+    },
+    {
+      "id": "discount",
+      "title": "一次优惠的最短路",
+      "category": "graph",
+      "prerequisites": [
+        "dijkstra"
+      ],
+      "topicId": "graph-shortest-path",
+      "summary": "一条路线中可以把一段机票的价格减半，求最小总代价。",
+      "recognition": "路径上有次数很少的特殊操作；同一个点有多种资源状态。",
+      "hints": [
+        "把“优惠是否已经使用”也放进图的节点。",
+        "建两层状态图，在未用层可正常走边或折价跳到已用层；再跑 Dijkstra，O((n+m) log n)。"
+      ],
+      "pitfall": "整数价格减半需向下取整；必须按“点＋使用状态”维护距离。",
+      "mastery": "能把一次特殊操作变成有限状态，并扩展到次数有界的资源。",
+      "reading": {
+        "title": "OI Wiki · 最短路",
+        "url": "https://oi-wiki.org/graph/shortest-path/"
+      },
+      "problems": [
+        {
+          "id": "cses-1195",
+          "title": "Flight Discount",
+          "url": "https://cses.fi/problemset/task/1195",
+          "role": "原型"
+        }
+      ],
+      "depth": 3
+    },
+    {
+      "id": "topo",
+      "title": "依赖任务排序",
+      "category": "graph",
+      "prerequisites": [
+        "flood"
+      ],
+      "topicId": "graph-topo",
+      "summary": "有些课程必须先修完另一些课程，找一个合法学习顺序。",
+      "recognition": "先后依赖；需要判断是否存在环。",
+      "hints": [
+        "没有未完成先修的任务可以先做。",
+        "维护入度为 0 的队列，移除点并更新后继；处理不足 n 个点说明有环，O(n+m)。"
+      ],
+      "pitfall": "拓扑序通常不唯一；仅对从某个起点可达的部分排序会漏掉环。",
+      "mastery": "能解释入度不变量，并用处理点数判断环。",
+      "reading": {
+        "title": "OI Wiki · 拓扑排序",
+        "url": "https://oi-wiki.org/graph/topo/"
+      },
+      "problems": [
+        {
+          "id": "cses-1679",
+          "title": "Course Schedule",
+          "url": "https://cses.fi/problemset/task/1679",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "dag",
+      "title": "DAG 最长路径",
+      "category": "graph",
+      "prerequisites": [
+        "topo",
+        "max-subarray"
+      ],
+      "topicId": "dp-dag",
+      "summary": "在有向无环图上，求指定起终点之间经过最多点的路线。",
+      "recognition": "依赖图没有环；一个点的答案来自它的前驱。",
+      "hints": [
+        "拓扑顺序天然满足 DP 的计算顺序。",
+        "起点设为 1，其余设不可达；按拓扑序松弛最长路，保存前驱恢复路线，O(n+m)。"
+      ],
+      "pitfall": "不可达状态不能初始化为 0 后随意参与转移；一般有向图最长简单路不能照搬。",
+      "mastery": "能解释 DAG 为何可动态规划，并处理指定终点不可达。",
+      "reading": {
+        "title": "OI Wiki · DAG 上的 DP",
+        "url": "https://oi-wiki.org/dp/dag/"
+      },
+      "problems": [
+        {
+          "id": "cses-1680",
+          "title": "Longest Flight Route",
+          "url": "https://cses.fi/problemset/task/1680",
+          "role": "原型"
+        }
+      ],
+      "depth": 2
+    },
+    {
+      "id": "dsu",
+      "title": "动态合并连通块",
+      "category": "ds",
+      "prerequisites": [],
+      "topicId": "ds-dsu",
+      "summary": "不断加无向边，维护连通块个数及最大连通块大小。",
+      "recognition": "只有合并，没有拆分；关注同属一个集合而非路径细节。",
+      "hints": [
+        "把每个连通块压缩成一个代表。",
+        "路径压缩配合按大小合并；只有不同代表合并时才减少块数，均摊近似常数。"
+      ],
+      "pitfall": "自环与重复边不改变块数；并查集本身不支持普通删边。",
+      "mastery": "能维护集合大小，解释重复边，以及为何不直接支持拆分。",
+      "reading": {
+        "title": "OI Wiki · 并查集",
+        "url": "https://oi-wiki.org/ds/dsu/"
+      },
+      "problems": [
+        {
+          "id": "cses-1676",
+          "title": "Road Construction",
+          "url": "https://cses.fi/problemset/task/1676",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "mst",
+      "title": "最小代价连接所有点",
+      "category": "graph",
+      "prerequisites": [
+        "dsu",
+        "interval"
+      ],
+      "topicId": "graph-mst",
+      "summary": "给定带权无向边，选一些边把所有点连通且总费用最小。",
+      "recognition": "要连通所有点，总费用是选边之和，目标不是某个起点的距离。",
+      "hints": [
+        "按边权从小到大看，不形成环的边可以考虑加入。",
+        "Kruskal 用并查集判断是否成环；通过割性质证明安全性，O(m log m)。"
+      ],
+      "pitfall": "最短路树通常不是最小生成树；需要检查最后是否真的连通。",
+      "mastery": "能使用割性质说明选边正确性，区分生成树与最短路树。",
+      "reading": {
+        "title": "OI Wiki · 最小生成树",
+        "url": "https://oi-wiki.org/graph/mst/"
+      },
+      "problems": [
+        {
+          "id": "cses-1675",
+          "title": "Road Reparation",
+          "url": "https://cses.fi/problemset/task/1675",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "subtree",
+      "title": "统计每个点的子树",
+      "category": "tree",
+      "prerequisites": [
+        "flood"
+      ],
+      "topicId": "graph-tree-basic",
+      "summary": "已知组织的直属上下级关系，求每个人的所有下属数量。",
+      "recognition": "树上子问题能由若干互不重叠的子树合并。",
+      "hints": [
+        "处理一个点前，先得到它所有孩子的结果。",
+        "以根定向，逆遍历序累加 size[u]=1+Σsize[v]；答案减去自己，O(n)。"
+      ],
+      "pitfall": "无向树遍历要跳过父亲；长链上注意递归深度。",
+      "mastery": "能构造父子顺序并自底向上合并，而不依赖递归写法。",
+      "reading": {
+        "title": "OI Wiki · 树的基础",
+        "url": "https://oi-wiki.org/graph/tree-basic/"
+      },
+      "problems": [
+        {
+          "id": "cses-1674",
+          "title": "Subordinates",
+          "url": "https://cses.fi/problemset/task/1674",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "tree-matching",
+      "title": "树上的最大匹配",
+      "category": "tree",
+      "prerequisites": [
+        "subtree",
+        "knapsack"
+      ],
+      "topicId": "dp-tree",
+      "summary": "选尽量多条树边，要求任意两条选中边不共享端点。",
+      "recognition": "树上相邻决策相互影响；需要说明与父边的关系。",
+      "hints": [
+        "区分 u 是否已经通过某条子边参与匹配。",
+        "先合并所有孩子的最优值；若匹配 u 与某个孩子，只替换该孩子对应贡献，O(n)。"
+      ],
+      "pitfall": "u 最多只能匹配一个孩子；每个孩子的贡献不能独立都选“连向 u”。",
+      "mastery": "能定义互斥状态，并在线性时间枚举唯一被匹配的孩子。",
+      "reading": {
+        "title": "OI Wiki · 树形 DP",
+        "url": "https://oi-wiki.org/dp/tree/"
+      },
+      "problems": [
+        {
+          "id": "cses-1130",
+          "title": "Tree Matching",
+          "url": "https://cses.fi/problemset/task/1130",
+          "role": "原型"
+        }
+      ],
+      "depth": 2
+    },
+    {
+      "id": "reroot",
+      "title": "树上所有点的距离和",
+      "category": "tree",
+      "prerequisites": [
+        "subtree",
+        "prefix"
+      ],
+      "topicId": "dp-tree",
+      "summary": "对每个点，求它到树上所有其他点的距离总和。",
+      "recognition": "一个根的答案容易求，但需要所有根的答案。",
+      "hints": [
+        "根从父亲跨到孩子时，哪些点更近，哪些点更远。",
+        "先算根的距离和及 size；换根到孩子 v：ans[v]=ans[u]+n−2·size[v]，O(n)。"
+      ],
+      "pitfall": "公式中的 size 必须始终相对同一个初始根；总和可能超过 32 位。",
+      "mastery": "能从两部分距离的变化推导公式，而非背诵换根表达式。",
+      "reading": {
+        "title": "OI Wiki · 树形 DP",
+        "url": "https://oi-wiki.org/dp/tree/"
+      },
+      "problems": [
+        {
+          "id": "cses-1133",
+          "title": "Tree Distances II",
+          "url": "https://cses.fi/problemset/task/1133",
+          "role": "原型"
+        }
+      ],
+      "depth": 2
+    },
+    {
+      "id": "lca",
+      "title": "最近公共祖先",
+      "category": "tree",
+      "prerequisites": [
+        "subtree"
+      ],
+      "topicId": "graph-lca",
+      "summary": "大量询问树上两点最近的共同祖先。",
+      "recognition": "树不变、查询很多；逐级爬父亲太慢。",
+      "hints": [
+        "预存每个点向上 1、2、4、8… 步的位置。",
+        "先抬齐深度，再从高位到低位同步跳；预处理 O(n log n)，查询 O(log n)。"
+      ],
+      "pitfall": "某点本身可能就是祖先；根的祖先与哨兵初始化要统一。",
+      "mastery": "能处理一方为祖先的情况，并用 LCA 推导两点距离。",
+      "reading": {
+        "title": "OI Wiki · 最近公共祖先",
+        "url": "https://oi-wiki.org/graph/lca/"
+      },
+      "problems": [
+        {
+          "id": "cses-1688",
+          "title": "Company Queries II",
+          "url": "https://cses.fi/problemset/task/1688",
+          "role": "原型"
+        }
+      ],
+      "depth": 2
+    },
+    {
+      "id": "fenwick",
+      "title": "单点修改与区间求和",
+      "category": "ds",
+      "prerequisites": [
+        "prefix"
+      ],
+      "topicId": "ds-fenwick",
+      "summary": "数组中单个元素会改变，同时要快速查询任意区间和。",
+      "recognition": "前缀和预处理已因频繁修改失效。",
+      "hints": [
+        "能否让一个前缀由少量标准块拼成。",
+        "树状数组按 lowbit 组织块，维护单点增量与前缀查询；区间用差分，单次 O(log n)。"
+      ],
+      "pitfall": "赋值操作要先转为与旧值之差；1-based 实现不能从下标 0 开始更新。",
+      "mastery": "能画出 lowbit 管辖区间，正确区分赋值与增加。",
+      "reading": {
+        "title": "OI Wiki · 树状数组",
+        "url": "https://oi-wiki.org/ds/fenwick/"
+      },
+      "problems": [
+        {
+          "id": "cses-1648",
+          "title": "Dynamic Range Sum Queries",
+          "url": "https://cses.fi/problemset/task/1648",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "lazy",
+      "title": "区间加、区间赋值与区间和",
+      "category": "ds",
+      "prerequisites": [
+        "fenwick"
+      ],
+      "topicId": "ds-seg",
+      "summary": "整段统一加值或赋值，还要查询区间总和。",
+      "recognition": "修改作用于一个区间；逐点更新代价太大。",
+      "hints": [
+        "把区间拆成树节点，整段覆盖时先记下尚未传给孩子的操作。",
+        "线段树维护区间和与懒标记；赋值覆盖旧操作，加法叠加，注意顺序，单次 O(log n)。"
+      ],
+      "pitfall": "赋值为 0 也有效，不能用 0 代表“没有赋值标记”；下传时顺序决定正确性。",
+      "mastery": "能手算先加后赋值、先赋值后加，并说明标记如何复合。",
+      "reading": {
+        "title": "OI Wiki · 线段树",
+        "url": "https://oi-wiki.org/ds/seg/"
+      },
+      "problems": [
+        {
+          "id": "cses-1735",
+          "title": "Range Updates and Sums",
+          "url": "https://cses.fi/problemset/task/1735",
+          "role": "原型"
+        }
+      ],
+      "depth": 2
+    },
+    {
+      "id": "kmp",
+      "title": "单模式字符串匹配",
+      "category": "string",
+      "prerequisites": [],
+      "topicId": "string-kmp",
+      "summary": "统计短模式串在长文本中的出现次数，包括重叠出现。",
+      "recognition": "朴素匹配在反复出现的相同前缀上重复比较。",
+      "hints": [
+        "失配时保留已经匹配部分中仍有用的前后缀。",
+        "用前缀函数维护最长 border；失配沿失败链接跳转，整体 O(n+m)。"
+      ],
+      "pitfall": "匹配成功后要保留可重叠的后缀，不能直接清零。",
+      "mastery": "能解释失败指针含义，并正确统计重叠匹配。",
+      "reading": {
+        "title": "OI Wiki · KMP 与前缀函数",
+        "url": "https://oi-wiki.org/string/kmp/"
+      },
+      "problems": [
+        {
+          "id": "cses-1753",
+          "title": "String Matching",
+          "url": "https://cses.fi/problemset/task/1753",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "borders",
+      "title": "枚举字符串的所有 border",
+      "category": "string",
+      "prerequisites": [
+        "kmp"
+      ],
+      "topicId": "string-kmp",
+      "summary": "找出所有既是前缀又是后缀、且短于原串的字符串长度。",
+      "recognition": "答案本身还能继续取最长真 border。",
+      "hints": [
+        "最后一个位置的前缀函数给出最长真 border。",
+        "从 pi[n−1] 不断跳到 pi[len−1]，直到 0；逆序输出长度，O(n)。"
+      ],
+      "pitfall": "border 必须是真前缀，不能把整个串长度作为答案。",
+      "mastery": "能说明这条失败链为何覆盖所有 border，并区分 border 与完整重复周期。",
+      "reading": {
+        "title": "OI Wiki · KMP 与前缀函数",
+        "url": "https://oi-wiki.org/string/kmp/"
+      },
+      "problems": [
+        {
+          "id": "cses-1732",
+          "title": "Finding Borders",
+          "url": "https://cses.fi/problemset/task/1732",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "trie-dp",
+      "title": "字典分词计数",
+      "category": "string",
+      "prerequisites": [
+        "kmp",
+        "max-subarray"
+      ],
+      "topicId": "string-trie",
+      "summary": "给定词典，统计把一个字符串分成若干词典单词的方案数。",
+      "recognition": "字符串的每个位置是一个划分边界；大量词有共同前缀。",
+      "hints": [
+        "先写前缀分词 DP，再加速枚举从一个边界开始能匹配哪些词。",
+        "词典建 Trie，从可达位置沿原串往下走，遇到终止节点就转移；复杂度与实际扫描字符总数有关，最坏 O(nL+Σ|word|)。"
+      ],
+      "pitfall": "Trie 不是“自动线性”；要估算最长词长 L 与总节点内存，计数按题意取模。",
+      "mastery": "能分别解释 DP 与 Trie 的作用，给出真实复杂度上界。",
+      "reading": {
+        "title": "OI Wiki · 字典树",
+        "url": "https://oi-wiki.org/string/trie/"
+      },
+      "problems": [
+        {
+          "id": "cses-1731",
+          "title": "Word Combinations",
+          "url": "https://cses.fi/problemset/task/1731",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "power",
+      "title": "大指数取模",
+      "category": "math",
+      "prerequisites": [],
+      "topicId": "math-binary-exponentiation",
+      "summary": "指数非常大，求 a 的 b 次幂对指定模数的余数。",
+      "recognition": "重复复合一个满足结合律的操作。",
+      "hints": [
+        "把指数写成二进制。",
+        "从低位处理指数，底数每次平方；遇到 1 位乘入答案，O(log b)。"
+      ],
+      "pitfall": "b=0 时为乘法单位元；模乘本身是否溢出取决于模数。",
+      "mastery": "能从二进制展开说明正确性，并处理 0 次幂与模乘边界。",
+      "reading": {
+        "title": "OI Wiki · 快速幂",
+        "url": "https://oi-wiki.org/math/binary-exponentiation/"
+      },
+      "problems": [
+        {
+          "id": "cses-1095",
+          "title": "Exponentiation",
+          "url": "https://cses.fi/problemset/task/1095",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "binomial",
+      "title": "大量组合数取模",
+      "category": "math",
+      "prerequisites": [
+        "power"
+      ],
+      "topicId": "math-combinatorics-combination",
+      "summary": "在固定质数模数下，回答多组 C(n,k)。",
+      "recognition": "查询多，且 n 的最大值可预处理。",
+      "hints": [
+        "组合数可以写成阶乘与除法，但模意义下如何除。",
+        "当 n 小于质数模数时，预处理阶乘和逆阶乘，用费马小定理求逆，单次 O(1)。"
+      ],
+      "pitfall": "n≥模数时阶乘为 0，不能直接求逆；越界 k 应返回 0。",
+      "mastery": "能说明质数模数与 n<模数的条件，并解释逆阶乘的递推。",
+      "reading": {
+        "title": "OI Wiki · 排列组合",
+        "url": "https://oi-wiki.org/math/combinatorics/combination/"
+      },
+      "problems": [
+        {
+          "id": "cses-1079",
+          "title": "Binomial Coefficients",
+          "url": "https://cses.fi/problemset/task/1079",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "nim",
+      "title": "普通 Nim 取石子",
+      "category": "math",
+      "prerequisites": [],
+      "topicId": "math-game-theory-impartial-game",
+      "summary": "每次从一堆石子取任意正数，取走最后一颗的人获胜，判断先手胜负。",
+      "recognition": "若干独立的取石子子游戏合成；双方最优。",
+      "hints": [
+        "先列小状态，寻找一个能描述必败局面的整体量。",
+        "所有堆大小的异或和为 0 恰为必败；非零时能把某堆减到使异或和为 0。"
+      ],
+      "pitfall": "只适用于普通 Nim 规则；限制每次取数或“取最后者输”时需要重新分析。",
+      "mastery": "能证明从零异或不能走到零、从非零一定能走到零。",
+      "reading": {
+        "title": "OI Wiki · Nim 与 SG 函数",
+        "url": "https://oi-wiki.org/math/game-theory/impartial-game/"
+      },
+      "problems": [
+        {
+          "id": "cses-1730",
+          "title": "Nim Game I",
+          "url": "https://cses.fi/problemset/task/1730",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "cross",
+      "title": "点在有向直线哪一侧",
+      "category": "geometry",
+      "prerequisites": [],
+      "topicId": "geometry-2d",
+      "summary": "给定有向直线与一点，判断点在左侧、右侧还是线上。",
+      "recognition": "二维方向关系，不需要计算实际角度。",
+      "hints": [
+        "计算从直线起点出发的两个向量的有向面积。",
+        "叉积 (B−A)×(C−A) 的符号表示方向；整数坐标优先精确整数运算。"
+      ],
+      "pitfall": "不要用斜率避免竖直线问题；先估算乘法范围，必要时用更宽整数。",
+      "mastery": "能画图解释叉积符号，并判断所需整数宽度。",
+      "reading": {
+        "title": "OI Wiki · 向量与叉积",
+        "url": "https://oi-wiki.org/geometry/2d/"
+      },
+      "problems": [
+        {
+          "id": "cses-2189",
+          "title": "Point Location Test",
+          "url": "https://cses.fi/problemset/task/2189",
+          "role": "原型"
+        }
+      ],
+      "depth": 0
+    },
+    {
+      "id": "hull",
+      "title": "点集凸包",
+      "category": "geometry",
+      "prerequisites": [
+        "cross",
+        "stack"
+      ],
+      "topicId": "geometry-convex-hull",
+      "summary": "求包住所有点的最小凸多边形边界。",
+      "recognition": "只需要最外层轮廓；内侧点会被更外侧点淘汰。",
+      "hints": [
+        "排序后分别构造上、下边界，用转向判断维护凸性。",
+        "Andrew 算法用栈弹出不合法转向，排序主导 O(n log n)。"
+      ],
+      "pitfall": "是否保留边上的共线点由题面决定；CSES 要保留边界点，需特别处理全共线情况。",
+      "mastery": "能处理重复点与共线点，并解释每次弹栈的几何原因。",
+      "reading": {
+        "title": "OI Wiki · 凸包",
+        "url": "https://oi-wiki.org/geometry/convex-hull/"
+      },
+      "problems": [
+        {
+          "id": "cses-2195",
+          "title": "Convex Hull",
+          "url": "https://cses.fi/problemset/task/2195",
+          "role": "原型"
+        }
+      ],
+      "depth": 1
+    },
+    {
+      "id": "flow",
+      "title": "有容量的最大流量",
+      "category": "graph",
+      "prerequisites": [
+        "bfs"
+      ],
+      "topicId": "graph-flow-max-flow",
+      "summary": "有向网络每条边有容量，求起点到终点最多能输送多少单位流量。",
+      "recognition": "多条路线共享边容量，局部选一条路可能占用全局资源。",
+      "hints": [
+        "已经送出的流能否通过反向边撤回后重新分配。",
+        "维护残量网络与反向边，反复增广；Dinic 按 BFS 分层再发送阻塞流，一般图最坏 O(V²E)。"
+      ],
+      "pitfall": "反向边容量代表可以撤销的流；并行边必须保留或正确累加。",
+      "mastery": "能解释流量守恒、残量反边，并用最小割给出最优性证据。",
+      "reading": {
+        "title": "OI Wiki · 最大流",
+        "url": "https://oi-wiki.org/graph/flow/max-flow/"
+      },
+      "problems": [
+        {
+          "id": "cses-1694",
+          "title": "Download Speed",
+          "url": "https://cses.fi/problemset/task/1694",
+          "role": "原型"
+        }
+      ],
+      "depth": 2
+    },
+    {
+      "id": "matching",
+      "title": "二分图最大匹配",
+      "category": "graph",
+      "prerequisites": [
+        "flow"
+      ],
+      "topicId": "graph-graph-matching-bigraph-match",
+      "summary": "左右两类对象之间有可配对关系，每个对象最多参与一对，求最大配对数。",
+      "recognition": "一对一分配，且边只跨两种类型。",
+      "hints": [
+        "把每个对象的使用次数限制为容量 1。",
+        "源点连左部、可配对关系连向右部、右部连汇点，容量均为 1；整数最大流对应匹配。也可用增广路专用算法。"
+      ],
+      "pitfall": "贪心直接配对会失败；二分图匹配不能直接套在一般图上。",
+      "mastery": "能恢复具体匹配，解释增广路为何可以推翻已有配对。",
+      "reading": {
+        "title": "OI Wiki · 二分图最大匹配",
+        "url": "https://oi-wiki.org/graph/graph-matching/bigraph-match/"
+      },
+      "problems": [
+        {
+          "id": "cses-1696",
+          "title": "School Dance",
+          "url": "https://cses.fi/problemset/task/1696",
+          "role": "原型"
+        }
+      ],
+      "depth": 3
+    }
+  ]
+}

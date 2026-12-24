@@ -336,7 +336,7 @@ class CodeforcesRemoteJudge:
 
     def _submit(self, problem: CFProblem, submission: CodeSubmission) -> None:
         self._ensure_logged_in()
-        submit_path = f"/problemset/submit/{problem.contest_id}/{problem.index}"
+        submit_path = _submit_path(problem)
         page = self._get(submit_path)
         form = _find_submit_form(_parse_forms(page))
         language_id = self.forced_language_id or _choose_language_id(form, submission.language)
@@ -370,7 +370,7 @@ class CodeforcesRemoteJudge:
         except ImportError as exc:
             raise RuntimeError("Playwright 未安装，无法使用浏览器兜底提交。") from exc
 
-        submit_path = f"/problemset/submit/{problem.contest_id}/{problem.index}"
+        submit_path = _submit_path(problem)
         login_url = _absolute_url("/enter?back=%2F")
         submit_url = _absolute_url(submit_path)
 
@@ -948,12 +948,19 @@ def _pending_result(submission: dict, message: str) -> RemoteJudgeResult:
     )
 
 
+def _submit_path(problem: CFProblem) -> str:
+    if problem.is_gym:
+        return f"/gym/{problem.contest_id}/submit"
+    return f"/problemset/submit/{problem.contest_id}/{problem.index}"
+
+
 def _submission_url(submission: dict) -> str:
     submission_id = submission.get("id")
     contest_id = submission.get("contestId") or (submission.get("problem") or {}).get("contestId")
     if not submission_id or not contest_id:
         return ""
-    return f"{CODEFORCES_BASE_URL}/contest/{contest_id}/submission/{submission_id}"
+    category = "gym" if int(contest_id) >= 100_000 else "contest"
+    return f"{CODEFORCES_BASE_URL}/{category}/{contest_id}/submission/{submission_id}"
 
 
 def _absolute_url(path_or_url: str) -> str:

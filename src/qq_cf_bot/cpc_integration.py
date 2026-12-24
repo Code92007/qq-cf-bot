@@ -92,6 +92,7 @@ class WallConnection:
                 continue  # Entire raw snapshot is retained for future catalog versions.
             local['code'] |= external['personal'] or external['team']
             local['attempted'] |= external['attempted']
+            local['validation'] = local.get('validation', False) or external.get('validation', False)
             local['onsite'] = external['onsite'] and onsite_valid
             local['wallPersonal'] = external['personal']
             local['wallTeam'] = external['team']

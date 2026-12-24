@@ -26,6 +26,10 @@ _USER_AGENT = (
 )
 
 
+def _vjudge_problem_id(problem: CFProblem) -> str:
+    return f"{'Gym' if problem.is_gym else 'CodeForces'}-{problem.cf_id}"
+
+
 class VJudgeSubmissionError(RemoteSubmissionError):
     """VJudge rejected or could not complete a submission workflow."""
 
@@ -166,7 +170,7 @@ class VJudgeRemoteJudge:
             return False
 
     def _resolve_language_id(self, problem: CFProblem, language: str) -> str:
-        page = self._get(f"/problem/CodeForces-{problem.cf_id}")
+        page = self._get(f"/problem/{_vjudge_problem_id(problem)}")
         languages, submit_methods = _extract_problem_submit_context(page)
         if submit_methods and not bool(submit_methods[0]):
             raise VJudgeSubmissionError("VJudge 当前未开放默认账号提交 Codeforces 题目。")
@@ -180,7 +184,7 @@ class VJudgeRemoteJudge:
         )
 
     def _submit(self, problem: CFProblem, submission: CodeSubmission, language_id: str) -> int:
-        path = f"/problem/submit/CodeForces-{problem.cf_id}"
+        path = f"/problem/submit/{_vjudge_problem_id(problem)}"
         response = self._post(
             path,
             {
@@ -190,7 +194,7 @@ class VJudgeRemoteJudge:
                 "source": submission.source,
                 "token": "",
             },
-            referer=f"/problem/CodeForces-{problem.cf_id}",
+            referer=f"/problem/{_vjudge_problem_id(problem)}",
         )
         payload = _decode_json(response, "VJudge 提交接口")
         run_id = _as_int(payload.get("runId")) if isinstance(payload, dict) else None

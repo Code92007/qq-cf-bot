@@ -5,7 +5,16 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",
 function renderMath(element){
   if(window.renderMathInElement)renderMathInElement(element,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false},{left:"\\[",right:"\\]",display:true},{left:"\\(",right:"\\)",display:false}],throwOnError:false,trust:false});
 }
-function difficultyClass(r){return !r?"difficulty-unknown":r<1200?"difficulty-brown":r<1600?"difficulty-green":r<1900?"difficulty-cyan":r<2100?"difficulty-blue":r<2400?"difficulty-purple":r<2700?"difficulty-orange":"difficulty-red";}
+function difficultyClass(r){return !r?"difficulty-unknown":r<1200?"difficulty-gray":r<1400?"difficulty-green":r<1600?"difficulty-cyan":r<1900?"difficulty-blue":r<2100?"difficulty-purple":r<2400?"difficulty-orange":r<2600?"difficulty-red":r<3000?"difficulty-red-dark":r<3200?"difficulty-red-legendary":"difficulty-gold";}
+// Fill upward in whole-hundred steps, including the lowest score in each tier.
+function difficultyFillClass(r){
+  if(!Number.isFinite(r)||r<=0)return "rating-fill-0";
+  const ranges=[[800,1100],[1200,1300],[1400,1500],[1600,1800],[1900,2000],[2100,2300],[2400,2500],[2600,2900],[3000,3100],[3200,3400]];
+  const [lower,last]=ranges.find(([,last])=>r<last+100)||ranges[ranges.length-1];
+  const steps=(last-lower)/100+1;
+  const step=Math.max(1,Math.min(steps,Math.floor((r-lower)/100)+1));
+  return `rating-fill-${Math.round(100*step/steps)}`;
+}
 function difficultyText(d){
   if(!d)return "难度未评级";
   let text=`难度 ${d.rating} · ${d.source}`;
@@ -27,7 +36,7 @@ function regionalMedalReference(contest, release, difficulty) {
   const sorted = complete ? [...ratings].sort((a,b) => a-b) : [];
   const threshold = count => count > ratings.length ? '题数不可达' : `${count}题 · ${complete ? sorted[count-1] : '未评级'}`;
   const groups = stats.medal_reference_groups?.length > 1 ? stats.medal_reference_groups : [stats];
-  return groups.map(group => `${groups.length > 1 ? `<small class="medal-group">${escape(group.label)}组</small>` : ''}<div class="medal-grid">${['gold','silver','bronze'].map((medal, i) => {
+  return groups.map(group => `${groups.length > 1 ? `<small class="medal-group">${escape(group.label.replace(/组$/, ''))}组</small>` : ''}<div class="medal-grid">${['gold','silver','bronze'].map((medal, i) => {
     const boundary = group.medal_boundaries[medal];
     const safe = group.medal_safety?.[medal]?.safe_solved;
     const higher = ['gold','silver','bronze'].slice(0,i).find(key => {
@@ -59,7 +68,7 @@ function draftKey(pid){return `regional-draft:${model.user}:${pid}`;}
 function completed(p){return Boolean(model.view==="oral"?p.oral:model.view==="code"?p.code:p.oral||p.code||p.onsite);}
 function attempted(p){return model.view==="oral"?p.oralAttempted:model.view==="code"?p.attempted:p.attempted||p.oralAttempted;}
 function visible(p){return $("filter").value==="all" || ($("filter").value==="unfinished"&&!completed(p)) || ($("filter").value==="draft"&&p.draft) || ($("filter").value==="oralOnly"&&p.oral&&!p.code);}
-function persistFilters(){localSet(`regional-filters:${model.user}`,JSON.stringify({year:$("year").value,series:$("series").value,search:$("search").value,filter:$("filter").value,view:model.view,order:$("problemOrder").value,medals:$("medalReferenceToggle").checked}));}
+function persistFilters(){localSet(`regional-filters:${model.user}`,JSON.stringify({series:$("series").value,search:$("search").value,filter:$("filter").value,view:model.view,order:$("problemOrder").value,medals:$("medalReferenceToggle").checked}));}
 function regionalSourceLinks(problem,contest){
   const links=(problem.aliases||[]).flatMap(key=>{
     const [oj,id]=key.split(':');
@@ -85,6 +94,7 @@ function renderWall(){
   $("medalHelp").hidden=!showMedals;
   const medalHead=showMedals?'<th class="medal-reference" scope="col">奖牌参考<small>手速线 / 稳牌线（题数 · Rating）</small></th>':"";
   const max=Math.max(1,...rows.map(c=>c.problems.length));
+  $("wallColumns").innerHTML=`<col class="contest-column">${showMedals?'<col class="medal-column">':""}<col class="progress-column">${'<col class="problem-column">'.repeat(max)}`;
   $("wall").querySelector("thead").innerHTML=`<tr><th scope="col">比赛 / 赛站</th>${medalHead}<th scope="col">我的进度</th>${Array.from({length:max},(_,i)=>`<th scope="col">${$("problemOrder").value==="rating"?i+1:String.fromCharCode(65+i)}</th>`).join("")}</tr>`;
   let done=0,total=0;
   $("wall").querySelector("tbody").innerHTML=rows.map(c=>{
@@ -94,8 +104,8 @@ function renderWall(){
       solved+=Number(ok);tries+=Number(tried||(model.view!=="code"&&status.draft));
       const marks=model.view==="oral"?(status.oral?"口":status.draft?"草稿":status.oralAttempted?"需修改":"") :model.view==="code"?(status.code?"AC":status.attempted?(status.verdict||"已提交"):"") :[status.oral?"口":"",status.code?"码":"",status.onsite?"现":""].filter(Boolean).join("")||(status.draft?"草稿":tried?"尝试":"");
       const diff=problemDifficulty(p);
-      const title=`${difficultyText(diff)}\n${c.name} ${p.index} · ${p.name}\n口胡：${status.oral?"通过":status.oralAttempted?"已尝试":"未通过"}；代码：${status.code?"AC":status.attempted?(status.verdict||"提交过"):"未提交"}${status.onsite?"；现场所在队伍通过":""}${status.wallTeam?"；含绑定团队线上通过":""}${status.draft?"；有草稿":""}${p.unmapped?"；平台题号待核验":""}`;
-      return `<td><button class="tile ${difficultyClass(diff?.rating)} ${ok?"done":status.draft&&model.view!=="code"?"draft":tried?"tried":""} ${show?"":"filtered"} ${p.unmapped?"unmapped":""}" data-problem="${esc(p.id)}" title="${esc(title)}" aria-label="${esc(title)}"><i class="rating-circle" aria-hidden="true"></i>${esc(p.index)}<span class="tile-rating" aria-hidden="true">${diff?esc(diff.rating):"—"}</span><span class="tile-mark" aria-hidden="true">${esc(marks)}</span></button></td>`;
+      const title=`${difficultyText(diff)}\n${c.name} ${p.index} · ${p.name}\n口胡：${status.oral?"通过":status.oralAttempted?"已尝试":"未通过"}；代码：${status.code?"AC":status.attempted?(status.verdict||"提交过"):"未提交"}${status.onsite?"；现场所在队伍通过":""}${status.wallTeam?"；含绑定团队线上通过":""}${status.validation?"；含题解验证提交，不计个人进度":""}${status.draft?"；有草稿":""}${p.unmapped?"；平台题号待核验":""}`;
+      return `<td><button class="tile ${difficultyClass(diff?.rating)} ${ok?"done":status.draft&&model.view!=="code"?"draft":tried?"tried":""} ${show?"":"filtered"} ${p.unmapped?"unmapped":""}" data-problem="${esc(p.id)}" title="${esc(title)}" aria-label="${esc(title)}"><i class="rating-circle ${difficultyFillClass(diff?.rating)}" aria-hidden="true"></i>${esc(p.index)}<span class="tile-rating" aria-hidden="true">${diff?esc(diff.rating):"—"}</span><span class="tile-mark" aria-hidden="true">${esc(marks)}</span></button></td>`;
     }).join("");
     done+=solved;total+=c.problems.length;
     const editorial=model.data.editorialContests?.[c.id];
@@ -103,7 +113,7 @@ function renderWall(){
     return `<tr><th scope="row"><a class="site-name" href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer"><span class="series-badge">${esc(c.series)}</span>${esc(c.year)} · ${esc(c.site)}${c.stage==="final"?"":"站"}</a>${download}</th>${showMedals?`<td class="medal-reference">${regionalMedalReference(c,model.data.ratingRelease,model.data.difficulty)}</td>`:""}<td class="progress-cell">${c.catalog_status==="pending_problem_list"?"题单待核验":model.view==="code"?`AC ${solved} / ${c.problems.length}<br>提交过 ${tries}`:`完成 ${solved} / ${c.problems.length}<br>尝试过 ${tries}`}</td>${cells}${"<td></td>".repeat(max-c.problems.length)}</tr>`;
   }).join("")||`<tr><td colspan="${max+2+Number(showMedals)}">没有匹配的比赛，试试其他年份或赛站。</td></tr>`;
   $("summary").textContent=`${rows.length} 场比赛 · ${model.user?`${done} / ${total} 题完成`:`${total} 题已收录`}`;
-  $("coverage").textContent=`目录核验于 ${model.data.verifiedAt||"—"}。来源：Codeforces、QOJ 等公开目录；虚线题格表示平台映射待核验。账号历史未回填完时，未着色不代表从未做过。`;
+  $("coverage").textContent=`目录核验于 ${model.data.verifiedAt||"—"}。来源：Codeforces、QOJ 等公开目录；虚线题格表示平台映射待核验。账号历史未回填完时，未着色不代表从未做过。题解验证提交保留记录，不计个人进度。`;
   document.querySelectorAll("[data-view]").forEach(b=>{b.classList.toggle("selected",b.dataset.view===model.view);b.setAttribute("aria-pressed",String(b.dataset.view===model.view));});
   renderDifficultyProgress();
   persistFilters();
@@ -132,7 +142,9 @@ async function boot(){
   }
   $("year").innerHTML=model.data.years.map(y=>`<option>${y}</option>`).join("");
   let saved={};try{saved=JSON.parse(localGet(`regional-filters:${model.user}`)||"{}");}catch(_){}
-  for(const id of ["year","series","filter","search"]){if(saved[id]!==undefined&&(!(id==="year")||model.data.years.includes(Number(saved[id]))))$(id).value=saved[id];}
+  // Every visit starts at 2026, even if an older year was saved previously.
+  $("year").value=String(model.data.years.includes(2026)?2026:model.data.years[0]??"");
+  for(const id of ["series","filter","search"]){if(saved[id]!==undefined)$(id).value=saved[id];}
   $("medalReferenceToggle").checked=saved.medals!==false;
   if(["oral","code","union"].includes(saved.view))model.view=saved.view;
   if(["index","rating"].includes(saved.order))$("problemOrder").value=saved.order;
@@ -168,7 +180,7 @@ async function openProblem(pid,prepareStatement=false){
   renderMath($("statementBody"));
   $("sourceLinks").innerHTML=regionalSourceLinks(d.problem,contest);
   if(diff?.standings_url)$("sourceLinks").innerHTML+=` <a href="${esc(diff.standings_url)}" target="_blank" rel="noopener noreferrer">赛时榜单 ↗</a>`;
-  $("attempts").innerHTML=d.attempts.map(a=>`<div class="attempt"><strong>${esc(a.verdict)}</strong> <small class="muted">${esc(new Date(a.created_at).toLocaleString())}</small><p>${esc(a.reason)}</p><details><summary>查看当时的${a.kind==="oral"?"做法":"代码"}</summary><pre>${esc(a.body)}</pre></details></div>`).join("")+d.evidence.map(e=>`<div class="attempt"><strong>${esc(e.verdict)}</strong> · ${esc(e.platform)} · ${esc(e.handle)}<br><small class="muted">${e.submitted_at?esc(new Date(e.submitted_at*1000).toLocaleString()):"时间未知"} · ${e.origin.startsWith("import:")?"导入记录":"账号同步"}</small></div>`).join("");
+  $("attempts").innerHTML=d.attempts.map(a=>`<div class="attempt"><strong>${esc(a.verdict)}</strong> <small class="muted">${esc(new Date(a.created_at).toLocaleString())}</small><p>${esc(a.reason)}</p><details><summary>查看当时的${a.kind==="oral"?"做法":"代码"}</summary><pre>${esc(a.body)}</pre></details></div>`).join("")+d.evidence.map(e=>`<div class="attempt"><strong>${esc(e.verdict)}</strong> · ${esc(e.platform)} · ${esc(e.handle)}<br><small class="muted">${e.submitted_at?esc(new Date(e.submitted_at*1000).toLocaleString()):"时间未知"} · ${e.origin.startsWith("import:")?"导入记录":"账号同步"}${e.purpose==="editorial_validation"?' · <strong>题解验证，不计个人进度</strong>':""}${e.submissionId?` · <a href="https://qoj.ac/submission/${encodeURIComponent(e.submissionId)}" target="_blank" rel="noopener noreferrer">#${esc(e.submissionId)}</a>`:""}</small></div>`).join("");
   if(!d.attempts.length&&!d.evidence.length)$("attempts").textContent="还没有练习记录。";
   $("saveStatus").textContent=model.dirty?"本机恢复，尚未同步":d.draft.updated_at?"草稿已保存":"自动保存";
   $("wallView").hidden=true;$("practiceView").hidden=false;$("resume").hidden=true;

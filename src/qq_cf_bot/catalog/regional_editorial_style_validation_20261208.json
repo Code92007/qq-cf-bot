@@ -1,0 +1,2682 @@
+{
+  "generated_at": "2026-12-07T17:10:15.161589+00:00",
+  "online_judge": false,
+  "checks_by_problem": {
+    "ccpc-2026-长春:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "c59f5a84fe112ada639fb247a20694016e528257b8fceb0a619680cccaac4a20",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "3534083071c0be4a683c20516e680adb3312c60c320a4ce0c310d35f4a259c56",
+      "baseline_sha256": "2edf3190357641ae90518be80ab9fc861f7ffe9eab97f951f662da4acbe40600",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 144,
+      "content_sha256": "4c0eca61d52eb4f662bb40f39ef6c9e780a087d6107f11c9ad0f6a607fd5efcf",
+      "previous_online_validation": {
+        "submission_id": 3453089,
+        "url": "https://qoj.ac/submission/3453089",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 44,
+        "memory_kb": 7880,
+        "submitted_at": "2026-11-14T11:12:01+08:00",
+        "source_sha256": "2edf3190357641ae90518be80ab9fc861f7ffe9eab97f951f662da4acbe40600"
+      }
+    },
+    "ccpc-2026-长春:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "4a981086e0ce9e54ad36f4b79b4c92d2f9489512fd7ec0ec08e23d16c348d29b",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "ad68fb6eb57f990f6d60d7b6b26d996d48ed5755e9540ca997b74fc3a3818cba",
+      "baseline_sha256": "cee4fa967697303521702feba2fa52def19c5eb9c6917fa574998e186760661f",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 200,
+      "content_sha256": "530adaad7a5ff56ac70bde06e87968d096c47fb8d5c26985386b275e49eb769d",
+      "previous_online_validation": {
+        "submission_id": 3453105,
+        "url": "https://qoj.ac/submission/3453105",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 3292,
+        "memory_kb": 9396,
+        "submitted_at": "2026-11-14T11:13:52+08:00",
+        "source_sha256": "cee4fa967697303521702feba2fa52def19c5eb9c6917fa574998e186760661f"
+      }
+    },
+    "ccpc-2026-长春:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "ba81fa65c6741ae011aac546ecdbb7a726281ab1c54dd856b9b93290de656d51",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "88f7d8a00c4c782b89e4ac7a99217dadd9e2713587d1fa4b571f8b4bad002f32",
+      "baseline_sha256": "54cc82622aea67c3d3796f0e7455ecc049af950682e60cff1542ade0484ffa5f",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "afb04e9ee59e446131c6ee4a0f0782daf9a52f12223bcf4d993abbf6176039e1",
+      "previous_online_validation": {
+        "submission_id": 3453162,
+        "url": "https://qoj.ac/submission/3453162",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 8,
+        "memory_kb": 4520,
+        "submitted_at": "2026-11-14T11:24:22+08:00",
+        "source_sha256": "54cc82622aea67c3d3796f0e7455ecc049af950682e60cff1542ade0484ffa5f"
+      }
+    },
+    "ccpc-2026-长春:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "581d45b0c222dc4d7febe0f828a1ce8d736e289f6805f6112ec29578fd1d8f33",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "1476765c56ddd7412c223ad5d2472a119069f95773ab0dd87e04b856d93f80f2",
+      "baseline_sha256": "a5884b8233ea5e9e81bab85881078770ad6dd4ed08b67014d5deca60c606eb09",
+      "matched_samples": 0,
+      "interactive": true,
+      "checker_cases": 189,
+      "content_sha256": "f737bc0f8f03e958cdaa45150885d939ee4436bf1d7da50ad182fdd220b480db",
+      "previous_online_validation": {
+        "submission_id": 3453173,
+        "url": "https://qoj.ac/submission/3453173",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 147,
+        "memory_kb": 4244,
+        "submitted_at": "2026-11-14T11:26:01+08:00",
+        "source_sha256": "a5884b8233ea5e9e81bab85881078770ad6dd4ed08b67014d5deca60c606eb09"
+      }
+    },
+    "ccpc-2026-长春:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "518ff3d6624fff093e86bc7aaa73dbe16697fb0ccfe5699573ad832788689a58",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "37f5f861559968e75ced61284b8e42fddf76e3c3abd2894d4348f4f11f41bf1d",
+      "baseline_sha256": "58dafd42ba862065b9f3705ee0fcdf46190be1b2ab2e6d14ececbd72e0e17500",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 4876,
+      "content_sha256": "472105589517b6a063d6777c25827d81b90f8ea0eeda7efc85f6b6692449acc2",
+      "previous_online_validation": {
+        "submission_id": 3453191,
+        "url": "https://qoj.ac/submission/3453191",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 19,
+        "memory_kb": 6268,
+        "submitted_at": "2026-11-14T11:29:07+08:00",
+        "source_sha256": "58dafd42ba862065b9f3705ee0fcdf46190be1b2ab2e6d14ececbd72e0e17500"
+      }
+    },
+    "ccpc-2026-长春:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "8b0b2a98eb472f2fbb8811c0b6e43b7c2724c57a0a2dd3b10b8814cde53b83a0",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "22dd45df81f7e76f77c307f5af4869f0397f431ea30d9cfa1c0e61f2c4cf373c",
+      "baseline_sha256": "4d2ff75eca486c57bf99766aeeaded18efd48919f9990c0612f82ad27ffb5ba2",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 210,
+      "content_sha256": "a7ee5ed881551ed46d3155a67c56d6632c26ba956e03c7c8d89aac4d22aee255",
+      "previous_online_validation": {
+        "submission_id": 3453217,
+        "url": "https://qoj.ac/submission/3453217",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 155,
+        "memory_kb": 5292,
+        "submitted_at": "2026-11-14T11:32:45+08:00",
+        "source_sha256": "4d2ff75eca486c57bf99766aeeaded18efd48919f9990c0612f82ad27ffb5ba2"
+      }
+    },
+    "ccpc-2026-长春:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "a0a97e23bb288193e4e91ad166d9c609307aa01c8c4c7bee20a467cd722f8dd3",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "8eb6243e4934458c8eba0152987ff6fad7039c0c20c04c1e478986934f329a56",
+      "baseline_sha256": "3536fac421417e6f3195d54f52eeb0bc40c393a3ec9dd77713a1f62b42f97bd7",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "a551264051a449bb85f8d369d3f74ac2b8955f798bdacb30d2deea714899b76c",
+      "previous_online_validation": {
+        "submission_id": 3453229,
+        "url": "https://qoj.ac/submission/3453229",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 59,
+        "memory_kb": 21352,
+        "submitted_at": "2026-11-14T11:34:59+08:00",
+        "source_sha256": "3536fac421417e6f3195d54f52eeb0bc40c393a3ec9dd77713a1f62b42f97bd7"
+      }
+    },
+    "ccpc-2026-长春:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "b3697f6c6ea10660c456d3edb48d5cb242f609046f618ca21ad4043404ce7350",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "c7a304ec64b17f78a3697a0cf0edcf00881f721b8075dacdf9c592a25b41027c",
+      "baseline_sha256": "a4213c0d9517e0e571ae1e72df31ce7ae0451e59282ef723df9f5bcd8ab3e8ff",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 66,
+      "content_sha256": "6984d5993722c66d600158bc34278a8e61cabb164e55db843e67f1bbec854523",
+      "previous_online_validation": {
+        "submission_id": 3453249,
+        "url": "https://qoj.ac/submission/3453249",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 9,
+        "memory_kb": 3876,
+        "submitted_at": "2026-11-14T11:37:18+08:00",
+        "source_sha256": "a4213c0d9517e0e571ae1e72df31ce7ae0451e59282ef723df9f5bcd8ab3e8ff"
+      }
+    },
+    "ccpc-2026-长春:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "acab16887156ad82356da7cd20fa1cc0003bd45bf17aae17a7a3c513a23c254e",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "f89193d0fd0e2553b88baa439563b9b11cf4e57e1b509a9fc7ed7a63ad133ab7",
+      "baseline_sha256": "4ed42c6d7733be5a6dd870aa4909596d804c982929ad7630ddd93e232c1f40f0",
+      "matched_samples": 0,
+      "interactive": true,
+      "checker_cases": 8190,
+      "content_sha256": "59fadc41fcb66a38e956d3b17ce7732e724708314d606347a5714b8daa4c2ea2",
+      "previous_online_validation": {
+        "submission_id": 3453256,
+        "url": "https://qoj.ac/submission/3453256",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 68,
+        "memory_kb": 6044,
+        "submitted_at": "2026-11-14T11:39:11+08:00",
+        "source_sha256": "4ed42c6d7733be5a6dd870aa4909596d804c982929ad7630ddd93e232c1f40f0"
+      }
+    },
+    "ccpc-2026-长春:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "c50d1db28e20a7a59c9d6f735fe55543e5de8d458d4175a1d6b5a24e113df5b8",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "b945a9e009c3fee79237adb11607c26aac85b65d9c3cd5a8634769a9b646fc81",
+      "baseline_sha256": "f1487da608ced50288cf5b54bfc1508b5fbf79fe68b39b85d4c97f09c76ef5a5",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "4082ba2b34dfdec05f7dc019a79ccd214210db02981a72767b95ae62dc9a84d1",
+      "previous_online_validation": {
+        "submission_id": 3453273,
+        "url": "https://qoj.ac/submission/3453273",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 101,
+        "memory_kb": 10176,
+        "submitted_at": "2026-11-14T11:41:39+08:00",
+        "source_sha256": "f1487da608ced50288cf5b54bfc1508b5fbf79fe68b39b85d4c97f09c76ef5a5"
+      }
+    },
+    "ccpc-2026-长春:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "cb0abdde507e04804d43ccb610368f191b718015eb4cae5a993724ef0a5e4caa",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "67d697e4a95d23e5d4b3e5ba6e2fd282286f7108008da797296a596488570276",
+      "baseline_sha256": "4163fd3ca9c31660f32ef66c4ba4dfb634adacfa403d775f4c93b1108c678ac9",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 200,
+      "content_sha256": "3639fa2a34932ddb4e4d9390e4b6a64943a203781ab71cff95932c2eb6094583",
+      "previous_online_validation": {
+        "submission_id": 3453280,
+        "url": "https://qoj.ac/submission/3453280",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 153,
+        "memory_kb": 32348,
+        "submitted_at": "2026-11-14T11:43:56+08:00",
+        "source_sha256": "4163fd3ca9c31660f32ef66c4ba4dfb634adacfa403d775f4c93b1108c678ac9"
+      }
+    },
+    "ccpc-2026-长春:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "2ea867c11ec12280b05a8f13861ba56b6b986d8371690d60560826e169f45698",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "8f8c891000719d36c6f15ccbc2289ba9ecb2c7c3f22a8f5e69948f8187abcbd5",
+      "baseline_sha256": "214d30b0176ebabf767d7feb23811ebbfe7ed446a2bc64879c6d0f65bf66c31e",
+      "matched_samples": 7,
+      "interactive": false,
+      "checker_cases": 65534,
+      "content_sha256": "ad76739ad939662ec7352c076ac80ec1d83a8698dd3ac82b1460b92155351c26",
+      "previous_online_validation": {
+        "submission_id": 3453292,
+        "url": "https://qoj.ac/submission/3453292",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 13,
+        "memory_kb": 9492,
+        "submitted_at": "2026-11-14T11:46:13+08:00",
+        "source_sha256": "214d30b0176ebabf767d7feb23811ebbfe7ed446a2bc64879c6d0f65bf66c31e"
+      },
+      "maximum_length_cases": 5,
+      "direct_prefix_dp_checks": 32766,
+      "segment_tree_dp_checks": 65534
+    },
+    "ccpc-2026-长春:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation.json",
+      "baseline_editorial_sha256": "2df149069c6b8a8b414882f503731ea3285129ddec7ff5f463bfc119f47f1916",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "c7bee89bcc4c05d000d0982e684f6dd21b37518de9f849f5052fed7dcc0d81f1",
+      "baseline_sha256": "9989809ad2303a048b55fb65640a050add68003c0c48573a3bb71ea579363c7f",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 200,
+      "content_sha256": "6438efe0771dd30008d60aa11e8d2a5c75178599a316924ee9e2bac500a45e5a",
+      "previous_online_validation": {
+        "submission_id": 3453314,
+        "url": "https://qoj.ac/submission/3453314",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 206,
+        "memory_kb": 7680,
+        "submitted_at": "2026-11-14T11:48:43+08:00",
+        "source_sha256": "9989809ad2303a048b55fb65640a050add68003c0c48573a3bb71ea579363c7f"
+      }
+    },
+    "icpc-2025-上海:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "ff743586d17acfc5b098419708592846592dd4c5c2f7ea29b9e37484af0acdb2",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "661253f4a7382cff4083d9e26c3d03a368db427d594676f7123af9fbe7da2b21"
+    },
+    "icpc-2025-上海:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "1086192bc7768b579f76cc50a7b933b6e1d8ae07e709c42d5f5d941d696a8e2e",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "123d6f6fc8d386da7abd71f0a272bfba53e743a93e0c2006a0bf15a0697e8478"
+    },
+    "icpc-2025-上海:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "5fdb1be8a17e851af4dc017f52290a2dcd597c2a0fdea7490ffc36fddb9e737a",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "9f186c29965755a972387689eab885fae5f5ff25a81fed2d1ed4e681f0be66e2"
+    },
+    "icpc-2025-上海:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "3ae7616fb7823f3e1dcd27b013bdcf7291d150218e4f419a96d2972ec5d2e1ce",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "311636291b81652ff6e784c55f9721800a307c9929c08c1add43b1f774981d8d"
+    },
+    "icpc-2025-上海:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "c2e882af04f353eb15c75f6316ff846ef96fdff5285dc7172c2732429fe23969",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "ec103606417709cf3eeeea9d2825a2c05f1b1d7e476a692c0eefe7376bf4fb8b"
+    },
+    "icpc-2025-上海:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "91bb55e2cb63ffa337575289e28a3bde35882f024fb8e4a0aed12e5b8c9724c8",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "70e5a6666201fdb9a9d969d1ec397b4884546cdb74390aa723cd6f40d838acca"
+    },
+    "icpc-2025-上海:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "ddd8eace5e7c94a2f291bbeac60b3e742dce27e58e4406bf18a26c57ca2fe155",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "e2870dd4066ab5ef45dcf6b7491bc8a8aeac374340d1ff589b9e64cb366cb12f"
+    },
+    "icpc-2025-上海:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "9e3f9ce9a390251303401dc9a2fab495181cb14199eba81a66d0723850084d51",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "5a2c35cff87a5434e28d01866c2947c6f982e2871df09a59169341c65a268d06"
+    },
+    "icpc-2025-上海:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "a061f4d83d175a891ce97aedaca693c92ab5a78974f4994bfa1612820416ed44",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "84daacf43b3e246a4b1b51b3bc923b40b9c681b5a24eb03cea0f9c58d258fc19"
+    },
+    "icpc-2025-上海:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "a5e89913d2e6ded3dce2862bab83f7f2f0d266ff0b9f2595b44b2d2a60e36c98",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "cb0f485d6f03315adc155140a63dd52735cf42eaafeecdf83565c5f75ee61740"
+    },
+    "icpc-2025-上海:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "11611454be6a5776b462eccce479d4ad924964f6d6d64ed89a9f7fbd46c57c63",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "c6934fa4314ffbb3aa7f6717beb184b84c6287c1144205fe2095b620959a593b"
+    },
+    "icpc-2025-上海:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "da195d5db543bd12a45a50102a27a9cf5d8373b7c7cc33a04a56447aa95a383b",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "685e0920c4528d4b4f14e9d66320ca6c0096e6c37326c187dab6e5043f92830d"
+    },
+    "icpc-2025-上海:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shanghai_2025.json",
+      "baseline_editorial_sha256": "6234342048c25906aa321f8e93dc75d2c6b53483c1fce4ea86dc65ab1388cc88",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "e0a8114c0038011348adb2b31b2193b7fb70a9a7f465ff3e1ea46d33855a77ca"
+    },
+    "icpc-2025-南京:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "28a754c2786b863f93a18c81887db4abe87f15cad7f9736799e41ce3abd81875",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "1546b4371d50460ce225f9b9ef526b45764752d96f3efd57512b621c6a40eeeb"
+    },
+    "icpc-2025-南京:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "e766f748e3e9699489483a8d40341e1e76dd20d924108721cec8c218394c2324",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "d19641b57dde2d97e9771da6c217f1d9a6ff964b598dbc3c33d0e95f171d7c16"
+    },
+    "icpc-2025-南京:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "1e80505a51f04d6ade217bdf78acc4c94bd3eb66c144f51e34e05026063a9b0b",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "e9d063a8e957cc1c3631bac57792f8b59fbb6feb48b95e7f90c7830590bebb6a"
+    },
+    "icpc-2025-南京:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "098bec1876a5ae966dfb17ff387915785ef51db4d0e79295202df20a2c1e1d8c",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "a920378b529f7420cfc672e43662a64cdcb6a5900a34a795158ebd767ec32aed"
+    },
+    "icpc-2025-南京:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "1a3cb094e05255367dba1309acbb29c2f22f10ae7a6991920e51d8ef9bc6d91e",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "82345a183a00fc454dbc665c1adbe1ad23170335d83698518160971e74996f11"
+    },
+    "icpc-2025-南京:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "c9e5d810540ff056e9bba4569e9e2c98ac8476b00929a383a32e853f20019233",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "31a01c95c3ca6414cbc24b9ac111d896565195863b69cdc2441d4acaafb676eb"
+    },
+    "icpc-2025-南京:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "440778fec54aa31723372acb2a02f424dfa70412d2e58bf89f9f2a8132cccd16",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "5e64cef63ffef5852cc2e45a4669d79a7e8f7444febccef0eada5dd2ddaacf50"
+    },
+    "icpc-2025-南京:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "29d35b7d4f168e2089e7594c3b471494bba40f40fc7cfd555bf732196348f79d",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "13099d7165f60de9e41ec29ad7f6d89cb48a0a68d013682481460f26b0b9d053"
+    },
+    "icpc-2025-南京:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "b6f6e3c3001868581b9b39674fd1490b6b1344253560fc9242e376e02898582d",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "d3f6ae34547cfa1db9e3cb4ffa5c16b1440e56ee3d06dd1afefeb5aebe082847"
+    },
+    "icpc-2025-南京:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "4d3df9e4d2ca1ea184a9c5ad65f5ad9efceaa41d1179df5382f4e7aeff09d464",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "9a8e09c7671e86ebc6a69cc7bc5db08f8803e44d41467fb2f82e0b0c97e756c1"
+    },
+    "icpc-2025-南京:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2025.json",
+      "baseline_editorial_sha256": "3c64ec8ee99b3887e38371d03af988cc3063faa950c520d74578ddf3ad183dac",
+      "previous_revision": "2026-10-24.1",
+      "content_sha256": "6fa5eaa6e096061bdb62513bb2d25ffd9f12a272dd78c7bc597061b1791958e8"
+    },
+    "icpc-2025-南京:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_golf_2025.json",
+      "baseline_editorial_sha256": "dfa3a9560a8e4102505dfc5bb6c5b8e31f20d9a7359c58c6ce4da8600080ead3",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "811482dde1ed62366adab780df7eab58dd0d12221496c54cbe9193f1b923169a"
+    },
+    "icpc-2025-南京:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_geometry_2025.json",
+      "baseline_editorial_sha256": "a7388db3ea22b4ed0ecc4059a1f1711d1351798cbfdf21eb620f24286a290b6d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "0bbdb2e32082a9b226c3df5eebad4993ca01a4774926db34120b30b543a432b3"
+    },
+    "icpc-2025-成都:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2025.json",
+      "baseline_editorial_sha256": "4579bf9212004ef9dc6f0217b3d25146e85f8222b3bb627b83024f291f589340",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "9c48c607c311947a344deb3ab94d68690848818ffab3a78c2f5bc4a6066f79da"
+    },
+    "icpc-2025-成都:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2025.json",
+      "baseline_editorial_sha256": "27b655077d53be6173c77955b0d34b840bebb092f75f6b8890f52365eb622dc0",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "4db8a8fa3267e858bcb003932fcbfb6f63125f59256717428f84178121ffa578"
+    },
+    "icpc-2025-成都:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2025.json",
+      "baseline_editorial_sha256": "3c3f4b5c06d1d09072c1ed5dddcde462c92ebb51377f6feb0363dbc9749813f2",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "e60c61992a1d2c1909a06bbac923d08dae9917fd271e53fd6a7a67732f189ccf"
+    },
+    "icpc-2025-成都:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2025.json",
+      "baseline_editorial_sha256": "e644dfdc5db48c2cd2ea6b614df29bcb6e64ed2b48e2982bcbbf182ab30c9b5a",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "1a906ad08f7443bf72e25b3594869889797df0704efd153712039b99f42ea734"
+    },
+    "icpc-2025-成都:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2025.json",
+      "baseline_editorial_sha256": "a2c6affd287667ea2d40d92a5078c1a681d8c1f198381d46ebef9dbe2795c408",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "70b94366eb9a41928ed49f8342cf5a62f99eec98f66629d2d1dd087b43d41f7a"
+    },
+    "icpc-2025-成都:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2025.json",
+      "baseline_editorial_sha256": "9cc1721abcb37f7833b44d1cdc4ecb18780ab73d65f04de20598fbf6071af890",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "080254599ffd1b0db64ebc0ecfdcf507ab36dbabe5c4949bf5fd7243c49c8762"
+    },
+    "icpc-2025-成都:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2025.json",
+      "baseline_editorial_sha256": "7089860532a06d0ef87fcfb52337d3fb31f40e099f67f99ece8d8994c82b1ca7",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "2a4661907227cc8d4532cf1cd4b7a4662b91126d5fa2b81cfeb10c2bb3368858"
+    },
+    "icpc-2025-成都:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2025.json",
+      "baseline_editorial_sha256": "c294800ed1de8dd47990efe1cc7333626dc7437f12634bdae14621e73e61106d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "e0a727fd38c137278d81ba6af2bfbed17ca0b5119ce08a646a1b4cbb3fb44b06"
+    },
+    "icpc-2025-ECFinal:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2025.json",
+      "baseline_editorial_sha256": "6c49a4f050b987fc6e0aa676652270c6a733a669b992681753e8e6ff1ca59b00",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "892a4b304fd5eea9c930729a507262aa825cbf8d09d835e32ecf1082c67234f0"
+    },
+    "icpc-2025-ECFinal:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2025.json",
+      "baseline_editorial_sha256": "cbbf40de81d6787e59ac09c9b98c2e21d2cbd2a432ec87c267dc2a6200c9b695",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "88f37c5189d6ffa2832d6458493d4493ae6270a0443a06e1c0ad38464186283e"
+    },
+    "icpc-2025-ECFinal:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2025.json",
+      "baseline_editorial_sha256": "57bf28585b1e859a4f8d7bc696d257e6207abd80393f9227546a7d2aab415816",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "a606760996460ef668821981525d94d8a8c9b36be5e7ecde75c109e45a64be9c"
+    },
+    "icpc-2025-ECFinal:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2025.json",
+      "baseline_editorial_sha256": "70157e0df9d4f56e67b29570f865a15f2c49172cc10b2ca6305d29127d377a4d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "38dc165c43689cd8eabc707973cfb7329700c2c5b0901585577029f5704e0e90"
+    },
+    "icpc-2025-ECFinal:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2025.json",
+      "baseline_editorial_sha256": "88063579d9e7bea5a4dca4e8ea76fba7006e8da2478312c4c13534b03d3e5aec",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "48fc6e1ecb024a97c68d977b29320924826da27ae5a4518f730d7497d1020745"
+    },
+    "icpc-2025-ECFinal:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2025.json",
+      "baseline_editorial_sha256": "c2bc9b037145a82f5b76a6ac564bdecce3453102f7e07d33d3b2d5682d78f654",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "2430afa0c2b6b5ccf2e75d2a5c0ebff56943973f6536ce486b7f017a12b2d098"
+    },
+    "icpc-2025-ECFinal:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2025.json",
+      "baseline_editorial_sha256": "f87f91cb4880797c5074bb1eddf8d49f68566465378e4aa0fb43694e675a0dbd",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "f19b745666cf9a874695989a36b1e3ec764e8d299c3f2ea8f6388a0a7daaf80e"
+    },
+    "ccpc-2025-Final:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_final_2025.json",
+      "baseline_editorial_sha256": "b6f53ef8c5cddd782d30774ed147187d3103a14afe5d649422fc8fa706efb0e5",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "d071cb77dba323bc026a176df9b3771ec7b961090a6c22c8d70aae4f862548d1"
+    },
+    "ccpc-2025-Final:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_final_2025.json",
+      "baseline_editorial_sha256": "53dad1e574eafcbf11ac294d3ccb9398ca3438da71a141e8930e9536277970f6",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "387b0385a35dc2806f8f2353c2ec8d43a43e8e4c5627e255326a5fc91d43f703"
+    },
+    "ccpc-2025-Final:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_final_2025.json",
+      "baseline_editorial_sha256": "51f37b2f00cc3f08e352fedaa576e8d4917fdaababe186244952386589b2410e",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "d14acb07be1ea6fdb12771081a27b2608eaea237266e4c97ee70e01264959ec3"
+    },
+    "ccpc-2025-Final:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_final_2025.json",
+      "baseline_editorial_sha256": "5a35a5c1b5bdf7e59648e008eb213fec8f0f077af32b45a0634f9bf5260301b9",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "277f9aa11fa0dacbf051f6dc9a5b78a504272482df135105228ec50dbd8653ac"
+    },
+    "ccpc-2025-哈尔滨:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2025.json",
+      "baseline_editorial_sha256": "225af98ee2ccc649181b0177db28be3370ad81c800c192a06b1a3b4024e7c462",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b04c0b9304f73bf98917fb67242c742c5d2e2a8cb206e5aed0bfcecd69bdd5b3"
+    },
+    "ccpc-2025-哈尔滨:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2025.json",
+      "baseline_editorial_sha256": "b6a97f89ad3cefac65ce9ff9fca64580d53cb6e82544405a77b50bab5f691b83",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "c94132656c402992d2be7628fb398f721390e67582143fc29ed27017171d39d7"
+    },
+    "ccpc-2025-哈尔滨:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2025.json",
+      "baseline_editorial_sha256": "edbfe7598b816a161cd6d183e02a912796e6d854cb0c754783800d8f654cf9c3",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "7dfba69f5709b699a4a625ffac28daa8423eef291a033ebd9ec494526e94df63"
+    },
+    "ccpc-2025-哈尔滨:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2025.json",
+      "baseline_editorial_sha256": "8af38994cd2ab465cdcb435f82a9e5f293175fe497c698f7765175a44ee2d2eb",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "de3526d29e75c15a78cbc5f381177ac6e0663ff2481d4b88f5a69d5217ff4f79"
+    },
+    "ccpc-2025-哈尔滨:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2025.json",
+      "baseline_editorial_sha256": "64a13e89ccf672658d823aff5b39b25ccd9d51eb5713d3a13a031b0ba295f2a3",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "a6890e2f2b54c4b8223cf400084e0b14b412f8abc0cd0e236068fab3b7b73de5"
+    },
+    "icpc-2024-杭州:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hangzhou_2024.json",
+      "baseline_editorial_sha256": "2d70badb6dda2f704524d7f21bbe8f3e08fc867b684583e8574baf2a88137c0e",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "e459f6db7250b065ea791dd2db40b51000387f84038ad6d2ee7decdfa9eead7e"
+    },
+    "icpc-2024-杭州:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hangzhou_2024.json",
+      "baseline_editorial_sha256": "bc9c054c56281d75737d211791e8848528082f176bb00dfac8cded4d1eb24202",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "4b8bb59b467d21bd255043fe37f4ce42c1f2b297ac25e3915a5667145914e15a"
+    },
+    "icpc-2024-杭州:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hangzhou_2024.json",
+      "baseline_editorial_sha256": "fe2d9c1a5553082c25e9e9a59a931b65ecc8625106ba445b73f5d80c95f15c8a",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "43765a7c13909071b196f7a043a23573d2336b446e7c0db2f6c20ef4a4c71c73"
+    },
+    "icpc-2024-杭州:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hangzhou_2024.json",
+      "baseline_editorial_sha256": "7d7a16ad24b2b9bf543c295492b88da9bfc8f3510e83a2a059432d2f70cbf412",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "7a9fd5c2158a06b4acbbf01bf122272375613f669baf72b634f6598d56a2291a"
+    },
+    "icpc-2024-杭州:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hangzhou_2024.json",
+      "baseline_editorial_sha256": "afcf7c60d76fdf2d43e1edbcbc4467282ae34c5e4f03509767e31e1dcff6f146",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "4433dd3a08ea4d025b251552408bcddb631f765ab05b643ac859e01c72dd321e"
+    },
+    "icpc-2024-杭州:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hangzhou_2024.json",
+      "baseline_editorial_sha256": "d18e01100372b6a3b4a43da8af7b3a51d91c0137f817f207a52512b953904e78",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b79a2c2c3f8753a08ba2bc7d300a0407b6985614017cada82fbe73cf1cd3432c"
+    },
+    "icpc-2024-杭州:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hangzhou_2024.json",
+      "baseline_editorial_sha256": "9f44f7395d552ecde1914d7c6ed2d0294b75d134a0ce6619904dcb6a306cb1aa",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b6af5ec2fede00720756fc74773c5af6883969e54b60782ff76130a817317303"
+    },
+    "icpc-2024-杭州:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hangzhou_2024.json",
+      "baseline_editorial_sha256": "ef004442aea8e75366ff73b25d074a171ba947c7ae85344995509f1d95c15505",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "70da1a375779c3c322054e40b509db06989e8626e1b3ee1f424b9b18a31f3e68"
+    },
+    "icpc-2025-香港:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2025.json",
+      "baseline_editorial_sha256": "40f8ae011f203bb7d2fb7cc22b7119da30bba8a26103f0a995cf0e777a2490e2",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "5277e807b64bf4b25fed1b40641fb652a92a941a48c399578765f51a3a0df75d"
+    },
+    "icpc-2025-香港:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2025.json",
+      "baseline_editorial_sha256": "70499d781d909706340658d393b89bc81a89edf8639fb49f516d644e3cf71915",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "5a8e23e631a9be8c9304c80e1737f7eb20e4ff59f68d40d87984e59aeebab54e"
+    },
+    "icpc-2025-香港:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2025.json",
+      "baseline_editorial_sha256": "6cea8214dd548de30b077e53fc78166f3476cd6cbf6811e86a6f6972768f8fb6",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "fe45115bc5681195ac7140085f318b95fbdf016ba243544df00988579f093d3a"
+    },
+    "icpc-2025-香港:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2025.json",
+      "baseline_editorial_sha256": "ab47890fa39ceead14463a239fa0d575f2bb68fca152b702be8ab119ada6e1a0",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "faa7034330a9b1c06f2222ae34747ad1795ad9b29eba90ea44e77529fe00a65f"
+    },
+    "icpc-2025-香港:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2025.json",
+      "baseline_editorial_sha256": "fe8d42e6edb46f2a490074fd909efbcbe81697bcb8a112267cfb1d0976a2a354",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "e4728c335d45ee05ccdee394fb71d5f79c4159cc2b0c73e0595c973d9dfb901a"
+    },
+    "icpc-2025-香港:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2025.json",
+      "baseline_editorial_sha256": "a76c448d00fd184deb7897dcace2f32018cc9583d075a571efcd8410ff272ce9",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "ba9de5190f6cdf956b892d2b8d35732deffb746fe52e6933bc333a92c870a96d"
+    },
+    "icpc-2025-香港:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2025.json",
+      "baseline_editorial_sha256": "cbed6f98e1169cb37c41aa5a353d1822f54969bb3fa671341a0bcb4967a04105",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "efe87e98954ac5c43d026192f4a67f52b3f70cae3c6c46f704e2c25460b05fcf"
+    },
+    "icpc-2025-西安:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2025.json",
+      "baseline_editorial_sha256": "4bff08faf499ffa5cb4c7f15023cd57d8aba8ff135101a73b7db2071914200db",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "7284172876fa1883f679240d8709d167da2c02bd83b258df91faced459d3cb0f"
+    },
+    "icpc-2025-西安:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2025.json",
+      "baseline_editorial_sha256": "341602493c2a36a0f306077da500a4182e96609e7fe6dfb347df027452b83da8",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "1b214f0d01d0854d8c8e65b2d39114b95968270dadd69bf7325b123e233111dc"
+    },
+    "icpc-2025-西安:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2025.json",
+      "baseline_editorial_sha256": "ec335706ec4789f57cd101908afe5b7087924fabf6eefdf046836738edd58046",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "a82fb4052d4e4385febafd187d13ee62e27bf063eb6eb5f1197e5af60564154b"
+    },
+    "icpc-2025-西安:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2025.json",
+      "baseline_editorial_sha256": "74e9a927a893efc6d7db4f544c889a409b6ec0359eb0be567c0acd6f89aba1c9",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "78d48da472d15a3e208879f3826ec37d81dc43ddd98b6889f941a16713d41574"
+    },
+    "icpc-2025-西安:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2025.json",
+      "baseline_editorial_sha256": "78236377667c0a109e032cab3745bf0c75b0637c0e92c7a66f6b91b6561fc83d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "f86c9fd2d2a3ef4c0c6c3d060f7566747f254775050206e6526b8f0e0e00a5c8"
+    },
+    "icpc-2025-西安:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2025.json",
+      "baseline_editorial_sha256": "38d42d71be60cda17a0f8c7122f2958165b64c7dd578646424098455c962c855",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "9de505422dc8e9fbc2c5b6b322f8c25e190be975d52b22981df4c94c0e964e73"
+    },
+    "icpc-2025-西安:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2025.json",
+      "baseline_editorial_sha256": "90f6ff30d83afe92497d31c3d54b7279da1abb83126987af1b77831979217764",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "16e42e550203dba18c853739b09a40abdd12aeb4640a1a06a0a3b8e5c9f383ba"
+    },
+    "ccpc-2025-Final:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_final_2025.json",
+      "baseline_editorial_sha256": "67cd6bc06455839fe497e429f600484c723c1464c86ce448ed22505cb137c86c",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "4f96a6e38b80f9109cfb98f2c9e89d2d39b6faa9978191ab9350aa2a22f2d97f"
+    },
+    "ccpc-2025-Final:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_final_2025.json",
+      "baseline_editorial_sha256": "1549e3c562666fb8a0cc4293820f5e64d46cd1e88ea1def78929f5b2b14b032d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "78b852df9ed99a3c3ef8e9994c7d337e473191c9c3c25a391c7e769a2da64184"
+    },
+    "ccpc-2025-济南:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "bf8514d607a3a4ecb839bcfa45dc2b16cb35bd6f617334ce57762cf617ae263d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "7449419eacb39da5733f22bf1737275b2d6fb051a4604cecdf6c10d7e8b7f24b"
+    },
+    "ccpc-2025-济南:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "91bc1645e1944c910e2b08a9eda35f50fb13f28e0cd1c2966340a733478a2531",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "1665422b9ed6fa05ee28cb243cd1db4fbe387ab2d8d6aa6cd0c73d0a3e1849e1"
+    },
+    "ccpc-2025-济南:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "486137d50ae036bf4baa2a004bccee83c750582abcff35c8a9a060947bb4d6b4",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "c4561279659d189ed368e6e1210eb262b415b82404a4148c9f89ef01fcd6a04e"
+    },
+    "ccpc-2025-济南:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "dde50d506a2c7ad96a9b5332844e2f1ff3f4f098e434b53d60cae8bb5770365d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "bd6738bf898ffa4e475dd187bd695b75bf24e48325b76da24d4efa0e173aa7c9"
+    },
+    "ccpc-2025-济南:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "256f61fb51733548fb898cc8e956a7d3358a93e478984eaf04918c0be8f099c3",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "a4536a07a904dfe5889b2b7924b85c1ef76c64c8b91e31b16148d67fa986d227"
+    },
+    "ccpc-2025-济南:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "c496dbe26f8bef86950f44205ed664a8eb7ec26fb012760f841642583d2f3d6e",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "cf6f707d6fb352988da5f57f118ab6cdbbef22d523a1c3d75694d80729e1daed"
+    },
+    "ccpc-2025-济南:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "b91b3fb8c1a278adf275b7cc7fb530bf632abf68f9049148a82e546a117121c3",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "00d1cee1c9d82e9508cf11b0f538ae95ee6afecbd3b6eacbbbeaf87870a7adfc"
+    },
+    "ccpc-2025-济南:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "6f9bb4a6913f2f07b21e08d6a9c6cd032be9a39e0c5a5bc164e74eaa111e0780",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "1f7afb65f32244eac84157d009d8e41d1ea74e25f951660f2a3365ac1b6b4c01"
+    },
+    "ccpc-2025-济南:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "7a62f868a6bac27a40713bd710917b85c76e5d0ab382b4fa0567354808c9b486",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "a30c0022eadb59c01f2db3ca366bb67a65c5e050213e2dd6a0805b138e37c8ef"
+    },
+    "icpc-2025-沈阳:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "727fab4f8a4bd9b05e94043de0d83c350b3e01ddbced6f34a9f0b0b4feaaac8d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "c4e8c431f5e3284005341cc00212db7323250e51d58f8d85bc2595ce8247a916"
+    },
+    "icpc-2025-沈阳:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "28930180118cf597d2a77d0fb6f08e4890d87a86168746f40b563a44c5197ae4",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "38217ea099637d11cbff5ebc75ca0960abdadfc8b2a1afe090201b5b271a2fb1"
+    },
+    "icpc-2025-沈阳:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "7ac143b3cd00184852ba11ba07bb64ebee01e586aec7bb416daecd4ecee41882",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "d204905234032fa6b3bb507f8b6d436bb8fbb99d9b585333c582ec11d1bf00bc"
+    },
+    "icpc-2025-沈阳:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "49760b110a0f371de854f8144f2c43db5572468bea3e14e8e9d360e6b4598797",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "c1d271068980559496008824227e17ac74961b59f9ad459e2330354ec34c326b"
+    },
+    "icpc-2025-沈阳:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "c1689218a2c40de75862ef11fc6d781d8b073076ceb4f4626ef02a5bbd0fcc29",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "7895e70289632ea32c8f25ca18d33f8b9aa370c7366db3e6421e7aa7cf42ae8f"
+    },
+    "icpc-2025-沈阳:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "da7bc8a2fb0b7bdf4a47a412a4114420ce216df6d34256a55ca45aabe74dade3",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "8b97b9334e06e2def7e539578c49fc85bb40d4fb75aecd9c37cd6fbb06786beb"
+    },
+    "icpc-2025-沈阳:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "9bf1483497b611f39e85ef0c95f03505823e42638ad4eb23d52c5fabcca4eeaa",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "edca238b85fce1a61cfc73c065ff0ac6de4ea7464296fdda78c1eacbde3b9532"
+    },
+    "icpc-2025-沈阳:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "8d7304d4de734663387b1cb4c76c30c0f3d5855b31a4c7d5a2ccef64f86ce0a5",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "c6b6317a443b11c985ce64a8d3685d71e8ca4f32559d96bdf74e270d3ea70184"
+    },
+    "icpc-2025-沈阳:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "88509daf1593ab2fcf0c574de3de08ba050f5c94dbd7c66150c90e126858513b",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "5645a8cdad27f3b26935cf75098f4fd6417a55e7005ea695fe42ad21945fe708"
+    },
+    "icpc-2025-沈阳:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2025.json",
+      "baseline_editorial_sha256": "efd07807fcb91d0b0b8299c0f1b2427a208620021e1ababcec43805a8057e89b",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "a9f36387ff6f69d3bccdc3946c8a1398c017445d9121212f000c29b442e4e8f0"
+    },
+    "ccpc-2025-郑州:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_zhengzhou_2025.json",
+      "baseline_editorial_sha256": "fb2e452afa4b8cff9463ae40d24296117d212a6f15bbd261bf6c6e71ed72bef9",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "ccd39d66025abb9e329880ad1be8297cbd20f39e6964771de216ce0710342181"
+    },
+    "ccpc-2025-郑州:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_zhengzhou_2025.json",
+      "baseline_editorial_sha256": "e31abff73b511df70bc2bb810fb5f89f0184020ba8dcd960e31d57e6ce844d19",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "9023fe84d72030bc1962c88c0c07ab6f61d44dd49015cb08a67c819897ac7abc"
+    },
+    "ccpc-2025-郑州:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_zhengzhou_2025.json",
+      "baseline_editorial_sha256": "b30f346c8eb44752ad41d712ba35606ea7aa5e5e0f9824183f9c27a5305d1a3d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "83d6789c39e513623f0979e8be2e77fa1f901f08ab32c3b5ce6243a2c8a2c01e"
+    },
+    "ccpc-2025-郑州:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_zhengzhou_2025.json",
+      "baseline_editorial_sha256": "79add804ee90d6a74372511f0c35159d0cf98cbea1d53b3859ee146eabda879a",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "0aefef74b103fdc00ad81c6184af4c18c39b1649b5a8010a96a3bae29bc35fe1"
+    },
+    "ccpc-2025-郑州:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_zhengzhou_2025.json",
+      "baseline_editorial_sha256": "4b83ad026226ec9cb21ea63e07f048310ca783e1c71590d5e134dd29e6df399b",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "bc226f3583b1dfd4c2055f4c9561d1d6b7e9b01df3c1abc1ffa53122c4a45dae"
+    },
+    "icpc-2024-南京:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2024.json",
+      "baseline_editorial_sha256": "214f3b404251ac5ffdc4da66453ec264e80e792ea3e1359f9cfac243a0c2ec6f",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "e74486dd2e4050efadb5a676f1facc688a9b84c9eb9dde035d5fdce17d80173a"
+    },
+    "icpc-2024-南京:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2024.json",
+      "baseline_editorial_sha256": "385470f99266664595d76bec41088451a9dc164aa9d27b9e0e1c66910dfa2c35",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b796d1ec7cfeb76f11b37dca1e6506b5bf06430351362851143752ca73b7bb29"
+    },
+    "icpc-2024-南京:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2024.json",
+      "baseline_editorial_sha256": "4ecd8a39cd0151b19f6922e879f87b1077249e7d885c22f809d7d190495f99f5",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "3a452def2e6fed2c9ee1c28dd3fa0fe267cde84828c392323101ddf77e5e291a"
+    },
+    "icpc-2024-南京:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2024.json",
+      "baseline_editorial_sha256": "20d3b0793d7eba22889e1e6c6ac71af4def1a47b8ae7dcc981dde8574c40aee2",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "d31b0dcd25bd28e69ab0771bd201005fdcdb0ff3e8193ecca0f70c592d14949f"
+    },
+    "icpc-2024-南京:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2024.json",
+      "baseline_editorial_sha256": "f602f7dd62a8e0ace1c5d2ea21b359f58b1eede4a4456d669bac369853792a7f",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "fa5d987c95e5c2199467b8cf8be2eb972790c854382e0e01b412401c8e392773"
+    },
+    "icpc-2024-南京:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2024.json",
+      "baseline_editorial_sha256": "a5eaeb5c6901d4941b3726acc049a514611bd1c700f346ed580f6852616182d8",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "eb885e16799af92e38dc9a7186ef8bd5221d1630d1e7a14bd7e9408781541e94"
+    },
+    "icpc-2024-南京:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2024.json",
+      "baseline_editorial_sha256": "d17fdc0b9e335dc10785e9d4eeda9e64557956d77b75fbcc54b523cc0ad08fd9",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "ec5871d76e6636c999c20b674dd3c05e3cdff2dcd4fda61e82a88204a4dda29d"
+    },
+    "icpc-2024-南京:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2024.json",
+      "baseline_editorial_sha256": "0cbfa8d949f325e76bd1c23ef50d3d812dfbbd35722ab24b56fe2da518881f7e",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "bd26b53de2a6216611024892f8b83e1b49fee8d933ee04fe479835929d98af16"
+    },
+    "ccpc-2025-哈尔滨:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2025.json",
+      "baseline_editorial_sha256": "889a062b2ec4e14185fc15aff29d9e98c71d7f5b0500190188519c31db6ce5e1",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "554715130687310f8c20407940e9d057ffa91e81c1d6f1c86679563adbe59f58"
+    },
+    "ccpc-2025-哈尔滨:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2025.json",
+      "baseline_editorial_sha256": "d5fdb95f0a5542bf80a582025c5bdba9b159028775e2158f9f01ab8df707d785",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "7f2a8d16446296522f3f5bce822ca293228c2bfa2b377d65b58953d986a8f6d9"
+    },
+    "icpc-2025-武汉:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2025.json",
+      "baseline_editorial_sha256": "2d46278d651bdf328824ce823e5c355d6f74b6af779fccbdfdc8d4a11988a075",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "2e6d40a953615d2de7d0394a35e3e5b72fa6b84598cf4bfe70d0836068c1b9c3"
+    },
+    "icpc-2025-武汉:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2025.json",
+      "baseline_editorial_sha256": "ea1b950c3b0c2e35004b951206bcc415eae2098107db70ee9eea2c29868a3703",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "66021b7a705dc22f0895837c6fe50d81867c2e77495f047c1938e96ca605f91f"
+    },
+    "icpc-2025-武汉:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2025.json",
+      "baseline_editorial_sha256": "cf357a74e2e4350451342b6e3fa325b868c9f590b201d5dc05d4bd4c70ae56af",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "1aadefeeb8f45480f7122a989c6fa525203de156c460f9b0dc6f3e7a3963ef51"
+    },
+    "icpc-2025-武汉:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2025.json",
+      "baseline_editorial_sha256": "659d6ee799d48b74787c72f40555c5f410472fb8fada4acbbc48bb6bdc19a495",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b10276fdde88c2bf4782696f2820dcc40ec05ffc9f57a83c4618e011a912a6be"
+    },
+    "icpc-2025-武汉:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2025.json",
+      "baseline_editorial_sha256": "3c7b7ed8bddace781ed10b9db4d17cc6279835415b8a8d4f7312a04222cc3c92",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "d147823207760ceb610754ab3d8f21e8b139b1a5711764dc646d951f7b2df3bb"
+    },
+    "icpc-2025-武汉:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2025.json",
+      "baseline_editorial_sha256": "9d58ce95787ed227216f97c8b32da1c40977d545b86ec7b316e8251f636663bb",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "3ead325ad5e582c08ce8bddc9fcea754da68fc6f0baf44f5efd3c4d2325a0c3f"
+    },
+    "icpc-2025-武汉:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2025.json",
+      "baseline_editorial_sha256": "e1493e40ea547b742e619045b1eb113c6a4b5de4a00aad574dc35ef09ba3206f",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "07601e8e6f164f7db97d724464720c406174a3a0212834a520f38430b9b01934"
+    },
+    "icpc-2025-武汉:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2025.json",
+      "baseline_editorial_sha256": "639c35ea0205c8081daf93a1eb593e692f0b7da2542cbe0c23996c153b2c001b",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "068ee0fc4db959945e9f47ab596fecc64cd8629ec6a3604d6c0d9d986a2d050f"
+    },
+    "icpc-2025-武汉:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2025.json",
+      "baseline_editorial_sha256": "c22feebb70f07837d0833c70eb386f076ea68be3421c53675b96c582c9795f51",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "6ca525020f993814ba99135f3706985dfbec328dc6871a35c6527634d3c6db4a"
+    },
+    "ccpc-2025-济南:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_jinan_2025.json",
+      "baseline_editorial_sha256": "3c03f85ccb6d4e06652c098a5c0ee95360190c56f5093f7e234fbf2e26612eef",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "0c77be543babf5ea90ed769517396db9405609c09af0e4799f2e0d0ef6b49ace"
+    },
+    "icpc-2025-成都:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2025.json",
+      "baseline_editorial_sha256": "5280b53d3d3ef59914d04630526f9e41329dbe7acbe53cdd458c460d5501b897",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "062b0b278ca97121340bffd4bd02a3e2bcd8bb0e3309b55823aef18ace3c3569"
+    },
+    "icpc-2024-成都:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2024.json",
+      "baseline_editorial_sha256": "d19ba47b947f040b085f83b5e3ba137cd8a6a8287b686d71bc060aed20a72a67",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "834723300214c4556dbd61f213c5f7ea6c9ba2a694393ffa17cc5b80c72baf5f"
+    },
+    "icpc-2024-成都:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2024.json",
+      "baseline_editorial_sha256": "375ef2ed5805f39503e5e8e0b576e49d51d2f7e909fdddbfbfa1731492adb1ee",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "6208e410514f1b72069801637cc16871c7b940a76edf7d57b70056b1a7ce0745"
+    },
+    "icpc-2024-成都:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2024.json",
+      "baseline_editorial_sha256": "acd8f9a506c2f2b4027d0122a261ea7e38b60f6f4b75b4620ffa2c50e25a30c3",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "03d50df1066babb277d9ce88c6841e6d49ba7a0daa7242e69b93e325641b8b1b"
+    },
+    "icpc-2024-成都:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2024.json",
+      "baseline_editorial_sha256": "745ebcb6d6f66ce48d9907f1766bbdaa6716c276bb6c91e51d528c865fec6d44",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "1b4d794ef0b82537eff96830ec786efac0f6362c9afdad6f001a7e0f25479240"
+    },
+    "icpc-2024-成都:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2024.json",
+      "baseline_editorial_sha256": "6bea18a87c7a96fdfed8dc9e1a391527b5e1ea2ddfcdde2bd75e433db1e69426",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "bf5b8156bccf75e2d96371d01ee7cfafd4f0010820694beb6fae41df177ab7f9"
+    },
+    "icpc-2024-成都:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2024.json",
+      "baseline_editorial_sha256": "c97bc326ea22b6016d45fc1644b93e09e5459c5417dd59d1a796d28a9578deeb",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "0303656cc9b6ab7392536bf6a0df3d40d04f886e506cd3a85e2b7c61866aed68"
+    },
+    "icpc-2024-ECFinal:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2024.json",
+      "baseline_editorial_sha256": "174e914aacdd87d4af92f6615984d2e003b0ceebcdbd2dea77a0c6278ecd434a",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "a0b2ebde7c45f140abbc7a32e304f7b22655afd87588bd857802418cec137807"
+    },
+    "icpc-2024-ECFinal:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2024.json",
+      "baseline_editorial_sha256": "b908eea1085461de1985bc5ae813a1c0ddf7531879963a2542863a077c30d6a2",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b0b2394d8f0517e9e5999c4f30137b2fbecca019a3c3ac083012c43bb537a1a1"
+    },
+    "icpc-2024-ECFinal:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2024.json",
+      "baseline_editorial_sha256": "0056a2c0629343d7bcbac2dfbf08b2d464eb320df3071f7ecefba11348d1a256",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "1d3c7231b4e7d56930f3e479909c22ede642da6fb93f4d691895fce56e92c4d7"
+    },
+    "icpc-2024-ECFinal:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ecfinal_2024.json",
+      "baseline_editorial_sha256": "6058f88f30e26c5dca2edf7d731ac4d12615c908685e68884b386e87785ec410",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "5e8cfdaf5f2b5f82f64cd853da7452a13da610a059d3529430832ad0f73bbf6d"
+    },
+    "ccpc-2024-重庆:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "a56856e258ce24a07ce4779fe6666cc3b4a32f39cca106d3a9fdcb3d84d08bb9",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "5127e49f2ee5ca5f074f8fa7022c8e0cfaa01f8375b6a4aa1734ee2ac3329296"
+    },
+    "ccpc-2024-重庆:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "e83793a6e9e9cbf69fe6eebaf90a44c23ae4de09c8c16ff2e224629298858dae",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "2ca1456bd74cd79ed5fdc317ac291345273f3154d7717849084e7d9eea2c9ac8"
+    },
+    "ccpc-2024-重庆:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "5a6e5d4bfd566bc416ec6740ae2764aa6cf7afb46665befa4bd85e2240a3de7e",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "c0c5cdac1edab656cb1e1aa26aff6cefa784aa369ac75f4c26181e670b50765d"
+    },
+    "ccpc-2024-重庆:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "27bca43cdb71a0fb0dc8d8f5a6eb9cb07f5e676f3a3390fea43a1d05a57f8185",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "53c5e723de1f17c36cb6649931b502473b54da86b81d78e8903190f599c2abf9"
+    },
+    "ccpc-2024-重庆:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "19505c90e204e3aa1384c02f93b3b16456700341459c2dffca615c9f94721f7e",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "efb892867d6690fdd30fd1fa64a37a1686493989a14c3cfa799f19c9cfe36755"
+    },
+    "ccpc-2024-重庆:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "aab4735200e79d8b15544918ef64e09c16352dfe6eb6589364ce852a8261543d",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b9cc0bff070be3df9dba6bf39990e4cdb32909161dc992ccfc23c11de8b2dec3"
+    },
+    "ccpc-2024-重庆:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "daad0d4e7663ab55d5ac19a0c3476c632b71e7c67e7bbfb67ea19a46c9bf2cbc",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "5bb2a5a31d75e1846f27379761901f5c9c9d532d41bc2bcaf5e5dafb60bedc59"
+    },
+    "ccpc-2024-重庆:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "44fcf9056dc2570777ab61fce21452fac9792b6575f2d78102e9989e615c6d4c",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b201d790ce07c2e6bbc337e11e0cdedb269f0c0efa4f273703fadc02fa1009ff"
+    },
+    "ccpc-2024-重庆:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "1f0f1074e7945ae03ebf5349e3235afa53b05e4c2e606af52f41ec84c4c92d9b",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "50caace46a9cf7d9b6d9167ddb18e1ba66de7f2ea900f4ba0e1da129e27e9937"
+    },
+    "ccpc-2024-重庆:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "18907a5cef5d48aa9532ccee04eb8e5c85f66c47b9ef4435f5691fa383f47e51",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "decefc83c6f8491f816df90fbe58a88a07e491ff7225b9708f7fae4085a7f99d"
+    },
+    "ccpc-2024-哈尔滨:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "e91dd2af3e5c2ef86a5192f5ed220141c213ebbba850fa374129ec2986abe498",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "564bddcba5b47178e10516dd1bd062150fe42e48b9f63b24775450d0b3755559"
+    },
+    "ccpc-2024-哈尔滨:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "46c6abae872e557768ed2ace52185b1b81f3a9a3abc1640c5f2569eaa88ad6a1",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "0f0e7f28bc7f63d96518ed22cfea69097088540bc0e22ea358134b38596089b4"
+    },
+    "ccpc-2024-哈尔滨:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "e0385f214ac3df0a4ac45657e44480e40abf7153e079b1eb562aadf924a65688",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "725bde0eb25ae72e4a1e6cc396e77874f8e89d96cafbf77275bb4eeab2e451e6"
+    },
+    "ccpc-2024-哈尔滨:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "d1a8ab225e6b68ac7d541b484e6bd0a6347f7ca072649a60ba0bdfac067f737c",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "1b6f878f589b8dc85c26794c312a9d8072d0986b49ce4f0248ef36bacf6cc607"
+    },
+    "ccpc-2024-哈尔滨:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "7f2ad30be960f743719b48f08003d75b795fff4812002ae974c5f2ff274ede98",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "594922a639a91f6fe35573ca7977ebe07b09bc49b1f68ea8615d3548eaa8d2e4"
+    },
+    "ccpc-2024-哈尔滨:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "dfcf1a8066eddb73d68cfa6c7c84573856f1ede0fb9634def6a534ad51675465",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "58a8ecad3f46bff6cdf0bf7ce3b461c35755205f34811b8551b771d9e7b64cb6"
+    },
+    "ccpc-2024-哈尔滨:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "355aab9c9a15dc5e13c39c65b0e6c9bb0114e6b5bea4f039a5f231fc69b3d817",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "00b97e81bedb96072ffd97a35b6f92c8a983705c1bdadb6fc5a75ede2176de91"
+    },
+    "ccpc-2024-哈尔滨:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "526c5ec15c2642592e87030a862ccc10f06ae62267677088e48ba25eafcdac9e",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "c729341ee5177c8867a40b1c6ad2cd33f46f7e43468aae7442808196ee00b382"
+    },
+    "ccpc-2024-哈尔滨:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "e9d2ce3903f239873d2be41dc17131877fd67bfee5461cf3e7ac79976e71a8aa",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "486f16e54d8e526f2bfb08fdfa60bd40f0ce3fd831fdd2d6227f55b74a0e6e0b"
+    },
+    "ccpc-2024-哈尔滨:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "a3d25ba5ecea1749064a9db7a5e8f822e3bb02216c244904be1184742f704297",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "ebf2aff9317f214bc1597111629b712d51d2746368fe06eb89e20568b12b814b"
+    },
+    "ccpc-2024-哈尔滨:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_h_2024.json",
+      "baseline_editorial_sha256": "fac27565602d7ff0d6f7a01e2715de3cab6ded58e2f74817eac8439116f3aa4e",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "19a837da742d3317474366778d217d8f5c299edff3b9d4d0850d167e7ebee8b1"
+    },
+    "ccpc-2024-重庆:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "8087a777a88c2b468c687f65f87157368a7f19ed9348c0296a57e8944c1e925b",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "fedcfe2c1ac8afafc789aef956019caa85b63467e0c315d23e8f4567b7b7b4a4"
+    },
+    "ccpc-2024-重庆:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "7ffab4f0496b237fe1fe5afce86d94b5dc6cb66db853e062e7e2f1a44b0c8fe6",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "e7b5ad6a3ce6c334973c5cdb6bfdb5c6a932238d337d49e15a145960d6bff852"
+    },
+    "ccpc-2024-重庆:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_ccpc_chongqing_2024.json",
+      "baseline_editorial_sha256": "933d8078b3cbb7217f38a195cff858ff05dfc5b8c5661adad2888ca403377390",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b333a8b98a6f840bb7912506242eedb0d4f8908e81eb4f9b0c5e1c665dd071e8"
+    },
+    "ccpc-2024-哈尔滨:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_2024.json",
+      "baseline_editorial_sha256": "fe646852fa52677f5e60128aafe16fbc00d3bcfaf61667dbeb2ffe04c8f692f1",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "51604e432ae55a043df05579e739d21f5171ef32df26d9fb6e80b42f3c185cac"
+    },
+    "icpc-2024-香港:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "8058c8819b624ffebbc0d5c5c40163416018c12002ed9cce7a0ec49806d2f34a",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "e42dac25cf6ea066a87aaf7f0c83cbe5603169ad5dd5f588bb3ccd1c0d43a23f"
+    },
+    "icpc-2024-香港:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "8a019a4b22a4fd9a4f05bb8cf5406fc6166f1ccfda9c8cb036c47b5f5ac9f0c0",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "bde3f8f11cc174426b2646426757a2e6d8f0af8ceeb897434ef3c0daa4de4b06"
+    },
+    "icpc-2024-香港:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "fdff792fc1c435acfaed074ebdf943449b7d0eec9f90e368f7e25826b0e0e12e",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "f312281628f61f92d24cf27ea9bba1ae3e1a49f2d4ee25ea5454977f0420dc8f"
+    },
+    "icpc-2024-香港:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "5d8c2596eff8f453a8087e55e6ee7810b125dc94972e4765e612a29d18304519",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "cd6491302e8517e523f2b0b22b70ebe98eee22df75a97533a9f5bdc45591d336"
+    },
+    "icpc-2024-香港:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "8a5f5616dc72bbb9548c998e2da4ed377a68a8bbf9a72c7a3a868687b7f39ad6",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "366430c23cdc2a1c0a0c4e6b95b2755782d9db3c357e39c363dcff9651383dfe"
+    },
+    "icpc-2024-香港:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "aece68791b382643b823670acbf6d9a24f5c7de4c0d656460617b8452154b122",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "5eb23a629ce3c9a9e355051b240b443ab51953dce253e0638d609b204e083fc8"
+    },
+    "icpc-2024-香港:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "48a139d6b80aa3f1763cc3ff51b02ea773e234ad556096c80de953ec929a1f5a",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "b39b2a49e07ac4ae5b449dd6514f93318abea915129094c12fffb13677cd18ba"
+    },
+    "icpc-2024-香港:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "0a5493c61951966f7d96711cad21fdf6b47e515f5aa06e2417e0960746e266cb",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "56b46702489a87c30ed6c059438a91b145ab3644e2541beadb515ac2893d00ea"
+    },
+    "icpc-2024-香港:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "09189de1ddc41c95f25e4b0e286b08799aecb07d735efb9d91ebb3dba3c7e889",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "25a30807ee98f850b3d502714d358dc2fc14b67dc3444c65862814ab80a896ee"
+    },
+    "icpc-2024-香港:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "75cfb6432d77e9a20a6d27da44f09e577df02c4a6531dc46403c086e87e678a6",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "e7fb633ebe6f5736f904acce5840ec0435a73403ccdfeccd5514f1ba476f9f44"
+    },
+    "icpc-2024-香港:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "06d9b7d66fb39b8a3490f7bbf509381d0c985c89198e231a6913cd43ee171056",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "fa346f0a7ac380d6ce6fad35e1470eb2714aadbd16bbb222f20ac6927dfe0d70"
+    },
+    "icpc-2024-香港:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_2024.json",
+      "baseline_editorial_sha256": "d3eac83e635566ef5fd5cb7e5feea4d2141e84232b71ef16ff3894677820f938",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "5da76661fe6152ee227548e3606a7abb95ff54eacdfa23ba3388b9035f3a8a26"
+    },
+    "icpc-2024-香港:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_hongkong_m_2024.json",
+      "baseline_editorial_sha256": "8c3530bb11853379dcf59dd5e040b44292471b414a8de9f2132f6cd575a5f585",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "76bff9fc69eae877f8ce853e7f8ddc77b673bf28738e0f37413047ab0a879232"
+    },
+    "ccpc-2024-哈尔滨:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_haerbin_galaxy_2024.json",
+      "baseline_editorial_sha256": "c483d95df305b96ed0894002f8814d58d78afc43aa0183d45a345f443f9d738f",
+      "previous_revision": "2026-10-25.1",
+      "content_sha256": "7e3d0f330a61e176e190e1e20bf3f36683f57813052b707a83778fb63cdb2942"
+    },
+    "ccpc-2026-乐山:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "4e053dee85c935097a75b151132565288e6cc0f8397ec7baf4e7aaac817f7ee8",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "b144491bd7c75455b63635e1535e9f70da9acee9eda0b828023b8e444231f131",
+      "baseline_sha256": "0937fe6f78a311ac773ef8b66f09ab66b21bf6416fbc472a7f28c03e13afef01",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "f8453f2623580aa738e27a833d8966019cd86eb002a5979e8e8782bb7acdf902",
+      "previous_online_validation": {
+        "submission_id": 3452919,
+        "url": "https://qoj.ac/submission/3452919",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 37,
+        "memory_kb": 4160,
+        "submitted_at": "2026-11-14T10:31:02+08:00",
+        "source_sha256": "0937fe6f78a311ac773ef8b66f09ab66b21bf6416fbc472a7f28c03e13afef01"
+      }
+    },
+    "ccpc-2026-乐山:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "f66df7c68bd3946839c6159a5d2b5a1894d739c1982181df3a3dd7608d994781",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "12786efe0623ffd4f0ab59d6ae6521fce5819701e5f9bf3a985085e980831429",
+      "baseline_sha256": "321e840273cdf0c93dc017a8bcf23a5deff9dcad25a128bb336c35db5b71d666",
+      "matched_samples": 3,
+      "interactive": false,
+      "content_sha256": "2288d4aac81ed670f77803d97d14c499d7fe44c7a59fd88f908e7339fa4bfc3e",
+      "previous_online_validation": {
+        "submission_id": 3452971,
+        "url": "https://qoj.ac/submission/3452971",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 183,
+        "memory_kb": 67152,
+        "submitted_at": "2026-11-14T10:45:46+08:00",
+        "source_sha256": "321e840273cdf0c93dc017a8bcf23a5deff9dcad25a128bb336c35db5b71d666"
+      }
+    },
+    "ccpc-2026-乐山:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "3b4005199c36bc6b0b7501b00655b25c62edc2aec5e7fda11a0118e60bfbcd0a",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "6a82ecb34548372fe975e2433f445aa8c885094b697ce456812142507ff238b3",
+      "baseline_sha256": "c7328cb3ce31641584238286f75a5c46ec3119bb4bd8ad21f396fb54618e30cb",
+      "matched_samples": 3,
+      "interactive": false,
+      "content_sha256": "53629b9c342a0216b9540051ca160ee4c74aef856f11317dda5b871fc819b243",
+      "previous_online_validation": {
+        "submission_id": 3452949,
+        "url": "https://qoj.ac/submission/3452949",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 79,
+        "memory_kb": 13768,
+        "submitted_at": "2026-11-14T10:40:27+08:00",
+        "source_sha256": "c7328cb3ce31641584238286f75a5c46ec3119bb4bd8ad21f396fb54618e30cb"
+      }
+    },
+    "ccpc-2026-乐山:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "a0a0559f656c5cec64ac7d9ff656781f9c5c942b22c4bd3a7d162599ad73f378",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "5961fb0fae08b4fccc38c7723c030a9434a27a0443ade9887107e5e600da9002",
+      "baseline_sha256": "24f01698827f47b63de36f4723ccd6bcef345cba2687b5763d54835a5a7761c6",
+      "matched_samples": 3,
+      "interactive": false,
+      "content_sha256": "c5a4572a24d88f4a817d893a45296268ee4c9c8bc835fb4947a4ecca0a63b5fc",
+      "previous_online_validation": {
+        "submission_id": 3453051,
+        "url": "https://qoj.ac/submission/3453051",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 117,
+        "memory_kb": 4684,
+        "submitted_at": "2026-11-14T11:02:23+08:00",
+        "source_sha256": "24f01698827f47b63de36f4723ccd6bcef345cba2687b5763d54835a5a7761c6"
+      }
+    },
+    "ccpc-2026-乐山:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "9000912b3633b316b050ede829d9c57f79e291436cb6919bf38558612239fa79",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "c0ab7fd29a74b096846069a7228a43c6b1e65e43b8c39a356bbd6f41bc4d4716",
+      "baseline_sha256": "ef62d481bf7804bad0e4bdcf13c9a8867cdd8ffc289f75d61d92f76175f3bcac",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "db163c65718e43fabbc35b39aaf6971e3ef0c9c22f91b5117c09a3cd7979d141",
+      "previous_online_validation": {
+        "submission_id": 3452934,
+        "url": "https://qoj.ac/submission/3452934",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 20,
+        "memory_kb": 4808,
+        "submitted_at": "2026-11-14T10:34:28+08:00",
+        "source_sha256": "ef62d481bf7804bad0e4bdcf13c9a8867cdd8ffc289f75d61d92f76175f3bcac"
+      }
+    },
+    "ccpc-2026-乐山:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "4292305a7ef2e4d248a841f861186319dc33706422f9c9913210484403602c50",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "75715407d986e5b2dfd7f5c0b00c536c02c0648a79b940397e8dd64206088fbb",
+      "baseline_sha256": "33e529ed41f5af6b52e83bfe1f5c4530289507288ddf36be1897aee32607258f",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "9bb74551461145c9bddbf2449c3905face596eb99c1cd1c137c033b54c614dd4",
+      "previous_online_validation": {
+        "submission_id": 3452958,
+        "url": "https://qoj.ac/submission/3452958",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 61,
+        "memory_kb": 11724,
+        "submitted_at": "2026-11-14T10:42:45+08:00",
+        "source_sha256": "33e529ed41f5af6b52e83bfe1f5c4530289507288ddf36be1897aee32607258f"
+      }
+    },
+    "ccpc-2026-乐山:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "fda41cad8b70b07633b2a6705c442107e2a20cff616285df274ad644a8db336f",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "dd9116e19c19be381b71a639afb2afe84ba8fca6aad51fb9f7be2993cb6c3e1e",
+      "baseline_sha256": "2d34d53a6821f16f76de0403e892873714fbe83041defe6a12168f4be6a484a0",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "917a98d2411a24e7b2e43ad4b9958f7b0fb243470d9eb195eb7ff61fc404d52b",
+      "previous_online_validation": {
+        "submission_id": 3452945,
+        "url": "https://qoj.ac/submission/3452945",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 6,
+        "memory_kb": 12856,
+        "submitted_at": "2026-11-14T10:38:48+08:00",
+        "source_sha256": "2d34d53a6821f16f76de0403e892873714fbe83041defe6a12168f4be6a484a0"
+      }
+    },
+    "ccpc-2026-乐山:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "8615a1109f1592e072495e1a0db19612ea6fe786354a6ef512901ac84aaa9268",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "e7e7b4227fd7f39b1c659176328e3655852fba0054831779df7caa06e34f1730",
+      "baseline_sha256": "747d2f0ef486348b6f5f62cca4686714fd9b425df7c11f114ab1e3e4d1bc6f41",
+      "matched_samples": 0,
+      "interactive": true,
+      "content_sha256": "2b1d9c2205e1c1f42b347c154ad41a97c6bf8e03bfecaee07b84a4ebd139f520",
+      "previous_online_validation": {
+        "submission_id": 3453062,
+        "url": "https://qoj.ac/submission/3453062",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 412,
+        "memory_kb": 24640,
+        "submitted_at": "2026-11-14T11:04:09+08:00",
+        "source_sha256": "747d2f0ef486348b6f5f62cca4686714fd9b425df7c11f114ab1e3e4d1bc6f41"
+      }
+    },
+    "ccpc-2026-乐山:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "0c8fca552704d2a43adb1de94f72885cd6045193941e5392a5625e399b43d660",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "80cbd10eddd6ff9d4a7aadcb7c264d056d9f1cef154080f2ef38e8ddc40b3d37",
+      "baseline_sha256": "c14d53e9801bb87bd8e4bd2508ff58c07443aa4e122f07465a2ee34758b886d2",
+      "matched_samples": 2,
+      "interactive": false,
+      "content_sha256": "e821f9a5a3ed8c634e944f4a9bd3f1515c517633a61b7dd59b266a6955eb3a55",
+      "previous_online_validation": {
+        "submission_id": 3453201,
+        "url": "https://qoj.ac/submission/3453201",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 1335,
+        "memory_kb": 73152,
+        "submitted_at": "2026-11-14T11:30:53+08:00",
+        "source_sha256": "c14d53e9801bb87bd8e4bd2508ff58c07443aa4e122f07465a2ee34758b886d2"
+      }
+    },
+    "ccpc-2026-乐山:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "8108ff4bc243ec3d9af1481a35491c761440fccb1d7f786ac808e586e98663e0",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "b0231836e252d1a93588968b729b3fcda82abc73c82462dd826b1bcd3737ff63",
+      "baseline_sha256": "22369e5978d64274df73975f29ee896f840318ee4137e3606045de4eeb794d3e",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "94f284469dadae1647be14293c30a47dd7d2eb99139a3cabbf7ba16ecb482349",
+      "previous_online_validation": {
+        "submission_id": 3453001,
+        "url": "https://qoj.ac/submission/3453001",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 5116,
+        "memory_kb": 57084,
+        "submitted_at": "2026-11-14T10:52:11+08:00",
+        "source_sha256": "22369e5978d64274df73975f29ee896f840318ee4137e3606045de4eeb794d3e"
+      }
+    },
+    "ccpc-2026-乐山:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "4f8d3340220716774ee88c4b172ce154246efc8d87a38f889e0ffb01c8f6c7b3",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "4b48af6542f9bacdced8192a95d746429a9ca4c5344269682c1674d9dfa48ae4",
+      "baseline_sha256": "2f6a1f180b815c14d6e9930e14b8d9c3b8b5954053efd255abe46190bc68784c",
+      "matched_samples": 0,
+      "interactive": true,
+      "content_sha256": "0f6c24d10565aeae64b6dfd9bff8dfbffa631b5deee088b4664d0d71e8782c44",
+      "previous_online_validation": {
+        "submission_id": 3452810,
+        "url": "https://qoj.ac/submission/3452810",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 19,
+        "memory_kb": 4192,
+        "submitted_at": "2026-11-14T09:52:33+08:00",
+        "source_sha256": "2f6a1f180b815c14d6e9930e14b8d9c3b8b5954053efd255abe46190bc68784c"
+      }
+    },
+    "ccpc-2026-乐山:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "18c17ae40946fae678ca5ecb05b166a7497817c6ab03542b13baca46440873ad",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "2f48a586e573b2c32bac64c8811a64403392980eba6ae60def435cfe30fa7afd",
+      "baseline_sha256": "1226c1ce5bdc23132484def392b34add345c738114f6ebc5fbaa101bbea6e053",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "1c3fc08b2a56b31e4cffad6ffb57c4c5749e2ef97a0655b992385dd9ff8ee855",
+      "previous_online_validation": {
+        "submission_id": 3453009,
+        "url": "https://qoj.ac/submission/3453009",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 101,
+        "memory_kb": 20092,
+        "submitted_at": "2026-11-14T10:54:01+08:00",
+        "source_sha256": "1226c1ce5bdc23132484def392b34add345c738114f6ebc5fbaa101bbea6e053"
+      }
+    },
+    "ccpc-2026-乐山:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_leshan_2026.json",
+      "baseline_editorial_sha256": "5e2fd51f33c2bccc0324a7a40b8585a5b9b310479062b8322895dec7dc5c840f",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "d729d475d65fa7396999dbb5dcd58d33d87fe3696d1b6db966f7690286fd09e4",
+      "baseline_sha256": "36a77a1956da6721333856667ee77b195285a11d7632e7f37274bf8713715790",
+      "matched_samples": 0,
+      "interactive": true,
+      "content_sha256": "7ff26120138bcee2e6472d7f27281b7eb7fefb9ff4696bd3352eaef0f6ef8e77",
+      "previous_online_validation": {
+        "submission_id": 3453041,
+        "url": "https://qoj.ac/submission/3453041",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 97,
+        "memory_kb": 19520,
+        "submitted_at": "2026-11-14T11:00:14+08:00",
+        "source_sha256": "36a77a1956da6721333856667ee77b195285a11d7632e7f37274bf8713715790"
+      }
+    },
+    "icpc-2026-南京:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "b1e6978f2dc1e5f2fb1b3bdc42d000ec4c99d4c2c18ed066b0dba755f98f71ef",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "d5c3a36e4b87f649e8eb106cbeb40f867edf57da7014d7faea42667b6e37f063",
+      "baseline_sha256": "c3d9ead89f2adfbd1064ea6f085838614bd3b47abd83d4ae0dcb395e533d55c7",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 134,
+      "content_sha256": "bfe86e63d6505d111094b6f2edfc77fee144d3192460b454124b01b926ae72f8"
+    },
+    "icpc-2026-南京:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "6337add7c904a791def2f3db5ff57b5a51a1757f9995a22be48cd64754ccb6ef",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "c16f28bb8f264ef6ba52f45943eb2d65072216e9c9df4a7b45d69066af6c6809",
+      "baseline_sha256": "29546c9cb42610bd2aeef8ab2db1b8c5304f8c7993230b6f69836313167950bd",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 1942,
+      "content_sha256": "329fdda6b7194d38bba4b8315943b8104c70939d5b88739e9f4ef90fb4ba5530"
+    },
+    "icpc-2026-南京:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "bcceea25574869130c6bad6cfc8a3a0e0392383d0644aed239b2752210ba47a4",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "d0d51e83fde8b26fdfe52f782b3ace97ed958164fbdca2263d421264d36b9e28",
+      "baseline_sha256": "0dd43ee43862cc8d906a56100f34e7eb1b22ef99a68542d555cf036f15736213",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "d26c2f44cf615424e1ea0a70ae7d09e85e40a9c193f90634a643ecd96d811e7c"
+    },
+    "icpc-2026-南京:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "b52072ddd684fc0ba726f1a1dd645aeb8dbf6899a530a499c6b6d623ba38065c",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "4bec55a044b202d14e14a0f8ce1f1ca6bc0fae9f99db1e613873c5b2e24f7187",
+      "baseline_sha256": "a7b526cab36c9bcf983a9500e4d10906f1179b87d6c2948eb9a8d7017528c611",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "eb35b019951a0feab9401ccd2838e3fc6228b8093d790d5e7bf7393767d001c1"
+    },
+    "icpc-2026-南京:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "6196d1352d7b2f1983c8effdf163fcf6288b8cce46fc36823b2835fd464b6f85",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "e7c011315a7526df9d41dc35c8a7729c6dcdbf46d5b044f1b9137afe2cb9384e",
+      "baseline_sha256": "24c232b1848734576b5ff9ae82a97791c793ef1206681013f0cab92f2f37dc2c",
+      "matched_samples": 4,
+      "interactive": false,
+      "checker_cases": 3001,
+      "content_sha256": "aba33c24a9f8757f1efacdf6e65c238c404e613a3a4a46631cf15d46eb09a0d1"
+    },
+    "icpc-2026-南京:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "14d9bb5cfb32e94c2e54c5a19ab88d009892fbaa8201767044512eee45120b3b",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "a6a758fb936f69b39adc30c9ffb0451bf1aa8cbeee195a9246e6aaed20261326",
+      "baseline_sha256": "81f560d3d5e324702f7c03da48ad20c69fcb71cbf7b0b2dfe4889fa6edfde3a1",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "c6d3f3d9ed8b08e649a2e3ac458c3d3a3ba87fa98f69d943eba39878d3509045"
+    },
+    "icpc-2026-南京:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "03cc2741994c2201b2b110e36674a45ae085dab4c86932721af44f4a570d586d",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "caafa195f2d95ea5d6caba7366d900d4a1c58d7ae8b2e90c5e4029b31f52c802",
+      "baseline_sha256": "baf6da5238241888e55e5ad6c762cd380eaaf61856394563a49e9d3e67acafd3",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 17646,
+      "content_sha256": "c710592e127510d8968f76d4e8bcc76d54654eed89822f1c95385cf51d45860e"
+    },
+    "icpc-2026-南京:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "00c4907b38e09af5fecdc02c2e0d3e3c06995ba1b8939283f4d93c4dcb08762b",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "c60758e52247b66aace0246a4aa885d8cf4522c6a0acc19a6a836165fadf88a6",
+      "baseline_sha256": "947a49bfb12767434243d78fbe731563b446c2db90c7c117be7dc051aa130270",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "f4a4c20b105338716acbedcd87fc02c2141e3fdbeb8e1e84c20cfe06f31739bc"
+    },
+    "icpc-2026-南京:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "73898ac42f087e27a27e07b4574d91390c66d07c30de27080a05c40a8e1dad54",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "26c522f6e85d549b472a3beee8aaa8a0862df7884cc7781f45c64b9e94bb41b7",
+      "baseline_sha256": "bbd795086eaab8db6b65c11f780e6900143fa2382ca502e4de393a887cb613d0",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "2289b4ad66d04a4c979b599e8f9e531de9e52ab37e4cf86d2169cdc0ba0cdbea"
+    },
+    "icpc-2026-南京:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "29e34181c93115cf433e196849eff9ad65d81e27f2facc5afb8397cc08401a21",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "64a6cc32a3c19bf10f0e48ddd4cd90e337bc9ecce346dceb0e51cb2180239354",
+      "baseline_sha256": "e396a7a487ecec19b6a7297c58d59dbd9563a531e3bf409efba77f07202fd586",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "ee38fb72a1da234c90258d6c4b44ddcc6bc488826d3b4d964d00f835a73c4a23"
+    },
+    "icpc-2026-南京:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "8330a7c149b9e18274a7aa8c841e7777c8bcde538fe2ed812027a1585fd39276",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "b27d23dcffc33c0ddfab1553c1a105999f79f4aa43432cc5a02a5435c07ed160",
+      "baseline_sha256": "c5548f8f8cbfec8b4f0acee14e9d5ed940481e6bcc9c34d574ccee431c4924a7",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 300,
+      "content_sha256": "e79dc9924d2eb26237db71461ab61fd506bcd03d5cd8729bf240d4c546af6b73"
+    },
+    "icpc-2026-南京:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "0776f3fb5a27f35e31647a0f1500400f252106b84fd41ab8fc247fb8c36efe46",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "f22295b0b3464e1f184ddb5905f09b27f9e2100c669f36ac738880205423cd4a",
+      "baseline_sha256": "cddd77dc45d339c347894db020c6bc75ffe776216308df210519f8c9d38153f6",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 150,
+      "content_sha256": "132d78499979624066b8b043adcbd481243e3727242f6f6589d44190d07ce08e"
+    },
+    "icpc-2026-南京:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_nanjing_2026.json",
+      "baseline_editorial_sha256": "fdd5a5b7ef6635713e281f01f5ba3453a94987cbb509f3b95bcb71bc1955d777",
+      "previous_revision": "2026-11-14.2",
+      "compiled": true,
+      "source_sha256": "43e0f49be5c690871d82b016250e6ac7bf7cc80c5684f8619edf0326176712a2",
+      "baseline_sha256": "a941936466bf1201bb920a21bfbbe92399f9f4a090cf87e0e620c90666faaa5f",
+      "matched_samples": 0,
+      "interactive": true,
+      "checker_cases": 1225212,
+      "content_sha256": "fda9980308fa6483cb44962ca40ff903bee0a37d23af8544d68bec295b6048b6"
+    },
+    "icpc-2026-武汉:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2026.json",
+      "baseline_editorial_sha256": "4a989787b7902f7b755d1c3593da5e1117f4c14b907612dfd07e07603fe105ec",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "dfaa1cc631aa455ba9ad7285f978fad7dfeea671486a08892006f5cf581cb7a5",
+      "baseline_sha256": "dcaf5eae6c9ae4970a1d58377fd4b8af8d6d9b58e45284d3f5e09f1997bf59ef",
+      "matched_samples": 2,
+      "interactive": false,
+      "checker_cases": 2,
+      "content_sha256": "0ce6beb987c97667840e2d215557b85c38f297d7d90a69a85029da5775045660"
+    },
+    "icpc-2026-武汉:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2026.json",
+      "baseline_editorial_sha256": "b1ee71e58b843d0b2cb09bc2b8020ddae11722d46dcf6452228f95424285f782",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "15e0feaea741785a6207ab2d586f961a364236463447d5400971e56f583841e9",
+      "baseline_sha256": "ef1b6425ac8471f6c58623549d407cb9dc8aa4adfb525e0a9d2db87474a9127c",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "81cf4eed0d56065d02e5147a9caffb091ed894d4ba2532640dad38042558878d"
+    },
+    "icpc-2026-武汉:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2026.json",
+      "baseline_editorial_sha256": "94a6daea5504a53e1df48926fff919d597c6f948d8e78becc3c850bba0888d6e",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "87a8a2921f4e913b4b3aff7a9cc4ce3fbc6574e739dfc01bdf5445b38d9e93d3",
+      "baseline_sha256": "47fad566cbbdbea8e4059e2fc7e6c1af3ca2396f7be9ada6ee5630cca8517c4c",
+      "matched_samples": 2,
+      "interactive": false,
+      "checker_cases": 4104,
+      "content_sha256": "83a5dde83cb2d4a73e6d2c1a1318bd0861a749e79302f652fe0b3883b1df4be5"
+    },
+    "icpc-2026-武汉:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2026.json",
+      "baseline_editorial_sha256": "8dd73065f7af8442b6f5fdfff0b303d966582ff166d23b1d8ba2c4cc1e95d115",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "092704d878efebcc82e2dba0048e710b34667aee960fc7c7f15a8a39b87380a7",
+      "baseline_sha256": "e0fb89ece4668e521b03371cfa903b21fb3cf7460b102b1aed34555c55797ccd",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 100,
+      "content_sha256": "3615443ecd38e4450061cc773ab667fb7a857d7b86c447533e616c7d38221c57"
+    },
+    "icpc-2026-成都:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2026.json",
+      "baseline_editorial_sha256": "f9a6c174b850b59434d27ef5f10a4cd13f5c804a738af4ba094b0bdedf7e0bf6",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "8e8334d08418a26784b9bc164956e11f865a27d9a8633435cae78887f5497e3f",
+      "baseline_sha256": "69c1a6cec6b8de3fbc58535235a41476e0f33e84e0e8c1dcfe402bd5bf2dc7f9",
+      "matched_samples": 2,
+      "interactive": false,
+      "checker_cases": 3600,
+      "content_sha256": "cc38445c40a1d0a3941fe5db446158f09bc31d922a171831e1a7fbb78ee18936"
+    },
+    "icpc-2026-成都:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2026.json",
+      "baseline_editorial_sha256": "66b4a01f42111a5a255a1a041b80f1247495fb1de8d3017a17f231c0f85198cb",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "b55bd39e6f1249913c5bfdf123f0b68cf0feb82faa10e18f1cc2b973c18108fb",
+      "baseline_sha256": "692932f3dabf9951699d9e6a745eda8fff17d7a99a0d0908b0de1bedbd14c970",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "2e7e61f72e4a09e20007de115f360e72a2b05158ee5430c41e7c5c4daf21606f"
+    },
+    "icpc-2026-成都:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2026.json",
+      "baseline_editorial_sha256": "38fe278f3e0f00de74518549dbeb9b93450f5705cf5ffdaf79e9eb69a092d934",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "65bdcecc52ea3496552b986ebc9219893e5039da03c81d3a375b42473f1c7041",
+      "baseline_sha256": "4ec71286eedde588c3d82f1d406e3b3e4f50ffd93e9e9fb84b3366a0076ccf0a",
+      "matched_samples": 0,
+      "interactive": true,
+      "content_sha256": "c07ba495715a28a54378b03f98f9aefce3c213ef28fe35b352f9cd4fad6827db"
+    },
+    "icpc-2026-成都:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2026.json",
+      "baseline_editorial_sha256": "1b7d1bb6b046d678e32163cc04ab946dafd7793b248a168d7d7ccdcf1a4a8228",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "3379ddfef538b7c697f1a250c1ef299c1a3b3f074c8bb6cbe8efd38491d67fc2",
+      "baseline_sha256": "505066526251a80f04229dca9ab0afe5ca82f27485d8d65669d1cd3cd47fc7ff",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 800,
+      "content_sha256": "10b61a24f470b17b0d3214c7cab046ba2ace421d8b84947022808b04ac641918"
+    },
+    "icpc-2026-成都:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2026.json",
+      "baseline_editorial_sha256": "641fd13f30540306fb4e51c2c568ad3c475b1fb53c8de509c6acdec46db44d51",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "da0e1af50dbe325e813e53c131c1d9d11d2baab5d6ccc0a1fd82337650cd5dc4",
+      "baseline_sha256": "b05f4f5ad11e94fceefb84babdf8065ee3f456639c86e9205a702ca64bbbada6",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 600,
+      "content_sha256": "8301bf08fa15ea26ee273703558daf68158bbf88905e29d93976de24c089a77f"
+    },
+    "icpc-2026-西安:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2026.json",
+      "baseline_editorial_sha256": "d419db5f1878834fabd2ac2a99564bb434ad5e9c2136672c1a84c1f2f13b322d",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "9b389d7c6da0c16fa6d577023d9090e9d02e4fbf2e036a9fe76c1953d2081232",
+      "baseline_sha256": "d4d0b46c39ceef0435f81fe0c5efa832ec207cdf436be49b6d2ede2300bcf079",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 604,
+      "content_sha256": "403df94a1b07ba9101e61fa8fdba2a72206e29a1376aec5b152c3d8e76a31b8d"
+    },
+    "icpc-2026-西安:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2026.json",
+      "baseline_editorial_sha256": "c57ce1da1b1fa4e098b619eb9db0837c6b81c046b878d61ea8f9845f3fc5ca36",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "188088d141c60c241c1b25cd74804b7e0e44e8c57fd1acf08f8808d0df337b83",
+      "baseline_sha256": "e13ece833edf5f30b5784ddd28cc620e3642f7908d96250593ed55fb5c501b55",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 3000,
+      "content_sha256": "cba0eb264d569a488f656cb927ad5e1aa329abeb15d2b48ece74cd3bf16b88a0"
+    },
+    "icpc-2026-西安:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2026.json",
+      "baseline_editorial_sha256": "5db8e11c6d39d61ca847cf1f28a3527b9e7797a0b9272073be26f3edb00e99ad",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "88b84e28bae8116664c080b7a3b2292ba32065089c90000dfa7b4e4a8e1f941f",
+      "baseline_sha256": "f7ecc2bade87de79d752f5c4ff1cb3d8ee69462a7b224663984b4fa17f519cc3",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 11463,
+      "content_sha256": "8149186f855796d6378e1e97241e3bd79071fa713704d4020cef51a84533c411"
+    },
+    "icpc-2026-西安:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2026.json",
+      "baseline_editorial_sha256": "e3b4e86f624ed544a282843e55d20eed3dbf57eade899688265ffcc8ad7ecadf",
+      "previous_revision": "2026-11-14.1",
+      "compiled": true,
+      "source_sha256": "3a01291f3d5d0de4159bdb49b4dbad8ac4e6946369f765aa7d026159b65dc091",
+      "baseline_sha256": "e029baab35797a3374701d1ad8fb69042649fb6cb8797f7ebbfdfa3f2a805f14",
+      "matched_samples": 0,
+      "interactive": false,
+      "checker_cases": 3,
+      "content_sha256": "bef9af25e62c88e287e1a90db0607f17b567746869d7a1e34c02afe0ada83f63"
+    },
+    "ccpc-2026-荆州:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "ff04b900cec8837521a719375ea17f33faa318eb98d9bc74a725322a5291960f",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "0e4071fa4cd64fa46ad9e48f673af51e6535af625425bd43512b7bad5d266b5a",
+      "baseline_sha256": "132900fe4f7b7338d97437784877690c55e0b05512f6fff74cceb6f1fb08aabb",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "8d754e1f2e82419867c31b770e2ab8388620212f89a7f84cdeb4ce99985f1604"
+    },
+    "ccpc-2026-荆州:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "a1c389ff4b0c09fdcb299822070b1179b02e66bda84447b7f3c9bd3baf55e9a5",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "1566ef1cc8281b0ad93367fa229a2c6bf438832b31bbab44c1a4f1144285527a",
+      "baseline_sha256": "689d93da58b952e8e5db82709cee5138efe36da8ad30550851b8e55753e65d86",
+      "matched_samples": 3,
+      "interactive": false,
+      "content_sha256": "7ab9e7e95d790ae6e92906217d3ebe98840a149a422779e00cad4388da1dec46"
+    },
+    "ccpc-2026-荆州:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "957c3001444494f9620e2e47feeaa84c1a5fdbd1d39d8210b1428961d40b206c",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "225802e4a4a3b442716bece26fdb0cb222ba8a6227081bf350e463fbe9164022",
+      "baseline_sha256": "b12b2df2e44f6c0a6db253b99961ebd4f0a336cb5fed7d1fa90c9485994a0d98",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "1461a1fdc5b92390e968c04b455bfd57de3dbce062ebc3354f8d633596dfa673"
+    },
+    "ccpc-2026-荆州:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "d1ab72a6b7be9ea592d7093d54a09ecbf20aa65e1fa5e2fb9e7d3afeb87984c4",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "2bc422b4805f5a836ebba6f8fdd329eeb6732f05004d3a7cdcb866c876fe21df",
+      "baseline_sha256": "46bf8fb20a1561667c976f322a83be93a1ef519d9cacf2e86711eb5f2c53f566",
+      "matched_samples": 2,
+      "interactive": false,
+      "content_sha256": "6b6911124537ea2a14e07a487495414bd44046200a9b8e0c322485e59e747cf0"
+    },
+    "ccpc-2026-荆州:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "435f4dfbdf04310940e14fb1fda8809937bf7a4eb4911f385098f01a955d7fe0",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "e2fd8081b3a0823182c6a426c40d7360571e3820a96d32e7e172d3a7c7795616",
+      "baseline_sha256": "5bc248123cb21084af4c18b22f780f221ea41789271f98f2d62029a7575336cf",
+      "matched_samples": 0,
+      "interactive": true,
+      "content_sha256": "415d5d10d0030c4ae88f230cf421d28d695fbcbd138e7a8a3519bfa5432f7008"
+    },
+    "ccpc-2026-荆州:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "d70bbd1e85d36b0d05da1af1244ac573808104fbad1c69ecc4c4443837a1cbc8",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "82e3b344dda1e78979068963ff243d7e5d705a4eaf06a968c9378d598595b990",
+      "baseline_sha256": "857eac75ebc54fabdd1cb1aca4907fbabd8cdbfe0d8b4e74a74a555df12292a5",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "cd84dff09601becd854269cc926b95503be2934a6e3264eaa92d99172a02f4fc"
+    },
+    "ccpc-2026-荆州:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "2e5215669eec6d8f1467f6d42acdad952e1d5d57e22f385b01fa6f797f27b00e",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "ffb4f7a1ca0eaa7fe3134a5c8724a0b2eeaddff9a0a088007474c282dd824e5f",
+      "baseline_sha256": "a6854e1b67d72b9882063f5f19e1813ca6352d8d10e2a34d390c48529b5f2a47",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "3121c112c3d6021c88511a59d1afcf6c818f6d3c5fd871f4155550694234736c"
+    },
+    "ccpc-2026-荆州:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "6a42fd7fa7e3f5e7d82da4678832ca4eaf0b02fc50873f2be02b50835d2e95a3",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "9b30e26a6ce7bee99ca02d74aea148b864bb8263af9f35e265223e5fd7b38011",
+      "baseline_sha256": "efbf68843a6db4bd2df61ca5a800c6b840cea0c4ad7979ea4d356189605b30f9",
+      "matched_samples": 3,
+      "interactive": false,
+      "content_sha256": "87702409c02d836db1740b724c375e312410ab651b9e286a50336a35525efd11"
+    },
+    "ccpc-2026-荆州:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "5c59a97ba3c3fe9c3631336de464bd9373201671a80f755aaf311dba5b6588ad",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "84fb3f8cafaa5e6a9cd25273926cdc07b1797c5e7c6ce2bc3a8c7eb8c0a3f107",
+      "baseline_sha256": "c5e4545d61415b4debea78fce582bbbbe355b649627e6c025e43d684d2dcb071",
+      "matched_samples": 2,
+      "interactive": false,
+      "content_sha256": "91042289dc91e8be0e7ac3e9ae8188432ba494386e7f817ff51fa75b97027945"
+    },
+    "ccpc-2026-荆州:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "4cbd9ca0b8f66def7af68a4cb8f828c5d20d71482ab8eff004816273bd781557",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "acc71f3a8671521bb106fb1556923a5307e9cfdfacf12167d5e4d408a592c0b6",
+      "baseline_sha256": "ee2b70d5b77d1db5705aa38a490baa1f5227a71184c4e0aab587eec7b55e47a0",
+      "matched_samples": 2,
+      "interactive": false,
+      "content_sha256": "dd038581c8d48d1efa2e0d0aef15d80eca4d7ce2d9d408c7079380476011dd53"
+    },
+    "ccpc-2026-荆州:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "5ec21e6f56b13047ad6ea4c91752a87f0ff42672899e61c0be12cc1938032089",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "9b19a17caa8e7dab07ebeed44a6f274b26cf68caeccc8d0beaf2b694a32c80f3",
+      "baseline_sha256": "dc842ec15d456462a39c18bce1f4b770550d974ebc42e9eeefe306d972ab2d69",
+      "matched_samples": 2,
+      "interactive": false,
+      "content_sha256": "24a0246469c0907aae980dad4ccd970fb9cd8568ff182867fbe1a9c0a3cc9f4e"
+    },
+    "ccpc-2026-荆州:N": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_jingzhou_2026.json",
+      "baseline_editorial_sha256": "d34bd8658becb1d61f633e088a6dbd0ef5ae6d5e17b2db7ee27a2882b402cf4d",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "5a095acc3027f9fda3e90bc78c1fa4cd6ce6bd1ba2e50c39cca1121088e0dd87",
+      "baseline_sha256": "22e5f74e0248f27dfb8b810dfa49557edc3d745975be44dd539e5cc8f7cb5f08",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "d2fe6700bbf8b2e2020eb0210d7b7175de41a773fecb8981bf410caf9546e3cc"
+    },
+    "icpc-2026-沈阳:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "344fb160d2242f8dfb247005417fdcc61e5e4fc7d44d980248cf21559fd17486",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "8d09fb98d82e823583318aa703b9b3aae797ebd8220ac1c273d32eebbdf1dcdc",
+      "baseline_sha256": "fb9f3d15a9c018970a28db3f661a49bf4ae0cb3aa782c08bbdd2121854b18bea",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "abf5e81b01e3089df1571cd5aae6eb336cc3a01ab90cf9dcd74fb71d39683574"
+    },
+    "icpc-2026-沈阳:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "c7f71d81e8acf3833d017817c658de4412ef0a06eafeec09d76e217f41d03d14",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "39c11e7836891591d183ba6d53ed75a957192bbdec2fe30213eddbb24c4614a6",
+      "baseline_sha256": "cbd112585069f46faad855995da5b7e4f6f103d8b96fe06badfea07ccc353fa8",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "5b991ff217f1a6322c5c03d425ffb338d5168e2285710efa396dda1b9f03e91c"
+    },
+    "icpc-2026-沈阳:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "d31c5ed35b1755dc657794e7b0fdc5aff19bbb86383acd824e396d4834c7f6ba",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "af4e5ed68573d1af62e7bc58b1f212ab377cb38d9cb74c43c4593c380cd61b6d",
+      "baseline_sha256": "882d35df360b8ab990abdee854333d656c11f6ad5d02f8fb47a133ae8fc927c0",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "f4d31191a8031c6846d6a8d4925f3e4685d01da43710b5019c915d7c544386c2"
+    },
+    "icpc-2026-沈阳:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "4bae03045f9d010ad7c5b0298adc17f97eee184244f2f752fc24e97b9360e7f7",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "e3ae0f86204f7f571478acf4020bb4b66fb48b40c48fbf8f93201dcc85492040",
+      "baseline_sha256": "7e26866bfc5cc448c7f6f80ae5896b5111381c7d8f07f8b07311e3f91d4b11a5",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "ef593a7e3af719b7f117621a6facacfa6804021b10369cf9815d6fdd79070dd5"
+    },
+    "icpc-2026-沈阳:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "2f589d6b4401d5a894f684547e66672b8f858effa5ffe2a80222b2a405a86f63",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "1b7df58ba9312039f2e5ab1b82485c7db8845b13458dce66c836cbcf7b6560fd",
+      "baseline_sha256": "8fcb91799cf1f94726043b23bbd464b2fd395ffd3cee0dfe1b7499cebe82c3a7",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "844a26e378154aec681ba50f13a5e800fc4698ad6c711cae356ca6c8771fe38b"
+    },
+    "icpc-2026-沈阳:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "a04d1dcbf092e31a6cec25e5471f3cc0d041fa2c81ee001a9b9b7be4f6c44731",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "344b15c717cf0149e14fa4bd9ffbfa668d792e0f7762946c06a2d03704360762",
+      "baseline_sha256": "0eb1e7a96d7c46d89fecda273a96819930acae3124260834815bc21c7f6b0049",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "0490ab4416cc20d2c72fbfe8ba31509f252e2745df7a4d886376816629be02d3"
+    },
+    "icpc-2026-沈阳:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "fe77ba54d5fedbabf5eba8061bd4cd44c6789a8396be57f32a90753f8f6632e8",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "7ea2da74f17685c7bf39a10a7784af56f620b2d928a5e8ad933174ca2845e6da",
+      "baseline_sha256": "5cf1c8fc5d7cba9e76eae3efa048867d2f549cd13e631cf3803d2c370001cf11",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "9b5abd56c637b0576787ab56a11298c80949d3439ede2c0ffde18b338dea4658"
+    },
+    "icpc-2026-沈阳:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "fd750f7e675d51bc413ca131e0bd665ac58d4e50243b3fca2573db76e7fed2c6",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "b3e9cf56a1d0c4e2f05fded39685174a2fcf82da07fbc5c7dfe6a8e9982caed7",
+      "baseline_sha256": "48fd78cf49d1237b51ab5074d977202875076e01854f8ad5f42f16016ef4f100",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "b9b4f420fbb7cba5bdfae6fc9a89d1885646dfb65ce15432c45df8e066568c37"
+    },
+    "icpc-2026-沈阳:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "125df38c7f1bd2ebf67c183bf116046d0baa93e200a96b7dc037dcc940be8307",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "721252af0824320328e493599cf23f4dda921e10d3382fd455ea48907e311c88",
+      "baseline_sha256": "6f425b1a6eb1b44a96ea49708d62efce3cc6e682a0a8622adcc80baf6ecaa843",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "50f5ed6f12584bf37f05510cfc61464f223b4aba688f557440cf2b5f1c60d6ef"
+    },
+    "icpc-2026-沈阳:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "1fc6cfdd70985c7a60ba66429cc43390aa588671da8a8d9117409b46f28519c4",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "90df39ff74ad50ee836bf3dedad8b9e16808bac19dae113bf8fa4e400b788d3c",
+      "baseline_sha256": "116d59bea1070bb455eb3345a6e4c37a4778e21eb5f7b2ca558c6531cf0a6df9",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "945061ded8327ef6fa25837c0208b07ba4a9f0a911c18f3fb74cb3c16e4b11a8"
+    },
+    "icpc-2026-沈阳:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "2b7c6238954ef8c028ac484bc451d20203018fb353813feb4c2802438e052f52",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "9e2e85aadaa8fa1ee1ab9abf12ef8e0837997d744e1aa54557d34c4d4f15e381",
+      "baseline_sha256": "4e2209000a9d99171598acc3ffdecff0c108a49ee4112a0d3d0b8aaede527436",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "7e280a96c036c867ee5812e635ef03f1729e2f9a0a9bde21c477d942f295c89d"
+    },
+    "icpc-2026-沈阳:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_shenyang_2026.json",
+      "baseline_editorial_sha256": "810908f7de0e58242b6f925a028f47da279dfc21d0226e83e7467339022b8f75",
+      "previous_revision": "2026-11-17-independent-v1",
+      "compiled": true,
+      "source_sha256": "37a1bac0d235e5bd9d9ed53af8fb008eaa3b41b41784b8a776b200fe1fd88b67",
+      "baseline_sha256": "872e450585a2af21987c04c468256d8e59e6605d1715c5394a756259256c5711",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "9f566e664b25fc08b5bf7a8a664e5123a86258e4a4b70166f7e067673d196695"
+    },
+    "icpc-2026-武汉:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "c3144b635082a19cb4a18f241c783a7cc02801112397f113f98e27cffd4b4966",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "c8e577fd7e4ca6cd0999021c23e596cc5eeff8b32c7f2f23c054f369e2e35fb8",
+      "baseline_sha256": "1ff1be5d93b9568a36a7795de9075c3e7b6ee10ad8363ea0166c4ef405c3e0bf",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "fb78c37d7b453f8873179966d1b54eb4c2d9ad8153b4545fa66b80e1c5e32592"
+    },
+    "icpc-2026-武汉:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "296ccf31f678f861aff8a6328b00218785392571b8025ee271e4644046c9ae1e",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "c748aa75b16e5e38adadbd42aeca862343982de575a49ee6bb5d4f5657afb41b",
+      "baseline_sha256": "41e0295fd7907523c089da2388d9061715c810e25d225f9c6cde68d68eb7f845",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "a5678c94b6db2a6da992f3ed1004b2f8c80721a07ec0b7e1b80075fec806a9d4"
+    },
+    "icpc-2026-武汉:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "fb3336fe19478e0a81b51020e433442bd90715e2c8b4ae78579e56cc147cd525",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "4499a98727f0e5391f055de6c1047cba575fd2affb9f90c07beecc4e56a6dddb",
+      "baseline_sha256": "1924641bb46040a82c525708be2d0c81ec76e2529a41b8dd91ba93142e7b7734",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "c895a707c6c30dcee1d806cbb3d41e76af4016d625c8d48848a71d2855a1e429"
+    },
+    "icpc-2026-武汉:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_wuhan_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "44ab9661ddcab910164a57a5cd691c17e05c3ff1a516b985e783e45e821e351f",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "4c1b49c5875ede311c8b2f8e7f2cc35fa50ffb7634269bf7413793d650d3a437",
+      "baseline_sha256": "e3d9aeeefea98a2b0e1809014b4d98f5517a79e6a08e8d24a32b53a266e21990",
+      "matched_samples": 0,
+      "interactive": true,
+      "content_sha256": "df8e03273936fe2ee4271f21ba2ec5f12bafd44ad2bb333a74ba8bf27b323e01"
+    },
+    "icpc-2026-成都:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "73f3fd7709870716050b93407366c53bee6e31f421791fc1cb7b57dec42ab01f",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "dda4c4700706ac72b5ad0d9d9f76d437061dfe5968ad69a930adee595f217ca9",
+      "baseline_sha256": "3dc9b63316f5850740eab1032c646ad3287a83b302a6e605ea2a4bc27e326895",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "2292c92d8e9dc80d4f37dee3c947fc19109da70f30db9426971a280e88168b29"
+    },
+    "icpc-2026-成都:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "878d60f4fb536380b0141010fadca59c2d479f853a017b4c9ac9168ebfa131c8",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "3205c4d46d9811b24d212f21de39625e53c362488b91453834b290ebd8559486",
+      "baseline_sha256": "de83aae32f97ecdcec6724694a22fd1f8d30be2bc449b431372d45bf54bc822b",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "f1908c3ed826b8286857ca5a84b0e54a05e405c6819c6361379e11c8558a0a05"
+    },
+    "icpc-2026-成都:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "27d89f4d9ba5cc7bd04088fac5b19cc553337c3f4ff59280536d106cbee0c746",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "8409cf0f9b47d776448d1fbf4bbb622f9ad051cd41dd40e6f34fd3b3bbcf50ad",
+      "baseline_sha256": "054be5e00381d072fcb9fa0f5c21477c712fc256f12b9b3390b072fc61044355",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "6d29419be8a223366ec3ee0a7ced85b0bcdadde3c37587383ff35ceec065f9e2"
+    },
+    "icpc-2026-成都:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_chengdu_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "f936f0bde2bd4d9507880fc865bea645593af7773c0ace0b04b9823d35ad14f0",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "da7ef2f79e3b8847d740b69e0431f460575ec109335cfccd4e2da3899830fe39",
+      "baseline_sha256": "cde1cba48660493fae670e594b4ccdf5f4ae5f47578b498f0ae1a9b330c85904",
+      "matched_samples": 0,
+      "interactive": false,
+      "content_sha256": "1d68adb37b9a9603f2191558b355948d981187738598a9c774e7f735cba1bc04"
+    },
+    "icpc-2026-西安:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "f545c7d207a2f31347154a338bd844ffd8a1a7cceb276c0927d91c3b4ffaa450",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "86837d3c456ae1d125a46c5d5beb87c11eab39fa1959e442048a48a550bc6d30",
+      "baseline_sha256": "fafcc7ef779012a801ab84e580eb8e62a60142923551cc69ea2566ec29b27994",
+      "matched_samples": 1,
+      "interactive": false,
+      "content_sha256": "0842edbed4f4649ca0d3a3c4f3cab3c7936bb015d8209d0eafef81533e56de41"
+    },
+    "icpc-2026-西安:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xian_2026_additional_20261117.json",
+      "baseline_editorial_sha256": "17691350f7e8f8058d6d387e78783612e6b5137a080426aa81b0c0e64af0014d",
+      "previous_revision": "2026-11-17-additional-v1",
+      "compiled": true,
+      "source_sha256": "4cc6783a98e6d11ed14815be621b0d67d565cfaae298880b9ab6b2eb2e7a52c0",
+      "baseline_sha256": "8c9a3df953fbb765120d4f760c50154074308c664fbec19466991bf9ba193eb3",
+      "matched_samples": 0,
+      "interactive": true,
+      "content_sha256": "eb9f715ef3d276eda92d9d346fc7502ab37d70e13be39de5d51abd8b63a90dc5"
+    },
+    "ccpc-2026-厦门:A": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "cfa07a3f35c96333a78f9cde0f7e31606531c5e08e297e50c8241cf07ce0df44",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "14ca53e206b43a05653b88c372f8bbbe7ab42b99e5a490b6887bdd7147763428",
+      "baseline_sha256": "bc9206597b0db5ca7b992074d3e4757c436d879e878dcc4bc3095346a349d12f",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 1,
+      "content_sha256": "6b4261a433098a794c9d44ead621ae7933789e44558035d27d0b2a18bfc44306"
+    },
+    "ccpc-2026-厦门:B": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "0df12f67aa313b1bf34245ceb504b6da8a63517c848ac7260407635b0961f407",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "1a046704a93c5a88d7e2a30f197b8d3f2e52c615e0c84fd9738dc093aefd86cf",
+      "baseline_sha256": "dab5a184c3720d5c35a9f7512d964062037464e8579f434904b3d3f05c19fdd7",
+      "matched_samples": 2,
+      "interactive": false,
+      "checker_cases": 2,
+      "content_sha256": "db9167d65d24214b0f08e294d78de2f7bceec68786a4150d0a4af87328e4f818"
+    },
+    "ccpc-2026-厦门:C": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "df8dfd891c850c98ecf32ab5f40506bc4f232179bec094cd026cc47a44024c74",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "72163d185e385999d4a83a4cf19917e2375c5a47583be7e98742e731475403c2",
+      "baseline_sha256": "cc13d784427ffa41f8f7a48678eea5140416b5bddea4a1bb2b8661e5e5744e8b",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 1,
+      "content_sha256": "271cfe9453c279247f275a996c589c2ecc85762337d93177715fa41bad0c7c1e"
+    },
+    "ccpc-2026-厦门:D": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "c1aaf3a6cd58cb7f150b04288678f332e879bbd1991cdfeb040cbf12813d15ba",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "c627b108d9c1ebbd65f813ccdab881536edbb5eb3c30f18920762d224db00aa2",
+      "baseline_sha256": "8572e2f68ffbbcb9f8b3eced2df13f963da8d4825e76108fa2942c847f4e9981",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 1,
+      "content_sha256": "e3b62f05f222a0d5e07cb6d31120dbf75359f7970123dc58ae30fc302ba613ab"
+    },
+    "ccpc-2026-厦门:E": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "9a244f546ea3b7c312d6e877e791f79a5b1406dbb58855e98822e6b9fb04fad6",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "d326707837cbe1ab4f36ef2239e3323e03ee72da08530855c08ef7536e77be14",
+      "baseline_sha256": "4ebcd6b6f3fe34bd9f085f1823abba34c3d4bb8f15ab11023cc43cf849f7a798",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 301,
+      "content_sha256": "4f60344ab541997dc503f755e2f04e6657d58e236fd9ba9168354c0a9b78e80f"
+    },
+    "ccpc-2026-厦门:F": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "3086fd043e14e30477e2d373eb16e0fafd53f574d6488d9a2cb3ab50977823ae",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "7d8c54a539456edebe8cc04ac539aefe362f22037f65110d0de9e495a93eec43",
+      "baseline_sha256": "5a14c09dcc563fcde1da4c8a23659a5d6f2d8b7e16260fe6fe7dd22a98975bc4",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 1,
+      "content_sha256": "28bdba7381b2bda3363717894697531d25f9a93d9666385f87314275ad88e554"
+    },
+    "ccpc-2026-厦门:G": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "1fcb30cff25dfc224e03048a493c1b6d941d4f30f776e30b3a9614f2d86c0c10",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "fe17db98433ef74ecfed16dacf08e3030780a14acdc7dbcf2e6185ad809c7194",
+      "baseline_sha256": "1ca6a1a7c77c72e89d7ce9ba50226b4a3a03ab5d28428552cad2e5d3b2947e24",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 301,
+      "content_sha256": "f9cd45f037614eeaae8b6494880d9fbf3ca03fc85ad938856bb212ced2e9a547"
+    },
+    "ccpc-2026-厦门:H": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "048e76313fc622a04fef26ee579f883773115e07efe169e2ca11c8c90400419d",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "1ff791ad35ed752315280d8974e7e46a5503a7b35a0cc538fbf14b02c7e31d7b",
+      "baseline_sha256": "0ba31a7e13b345a52f2be6c440237e9c6e527f8c5802eb9453cff16f8a6aac95",
+      "matched_samples": 2,
+      "interactive": false,
+      "checker_cases": 2,
+      "content_sha256": "de48d4ac7cd20215f7c896cdc415c368b6342ef9df076081c0b62bdfad5e7190"
+    },
+    "ccpc-2026-厦门:I": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "2d40ae65d95bad19ceed7cf6fc0a370edc7d68e6bd1bbe4f7340dd380cddb26f",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "0bee5276b43f2c7fe682e4abe192df6fcb6b81e3ad16cd8be7da160fb58f12c2",
+      "baseline_sha256": "5fc0ca3db4ef3e167cef0d5c33fa5b00c109c4dac241f1d1e5d29537c6beb4c6",
+      "matched_samples": 4,
+      "interactive": false,
+      "checker_cases": 4,
+      "content_sha256": "4735bee6ed09448cd485221157e1bb902ac900561346b83c52e4d8a719892d21"
+    },
+    "ccpc-2026-厦门:J": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "f832399f64f820113654533c777c8b899ba7b6a11307d24fb5a25ba5936415ef",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "f8db77d1ca014782517a132863f58761dfdd7a724ad4f45162b67731a18dec93",
+      "baseline_sha256": "a47dd13dea79167aafc6b994ee5ac8dac24d06a6e26253289f1e91f1178c0a9f",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 301,
+      "content_sha256": "c1d9712876062078ef497addba266df2a355df42ff2c93b0602d72711b43fdb3"
+    },
+    "ccpc-2026-厦门:K": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "92a8f3a7a85d965dc3cb1a75f12acf765a20856f8d4136b92bac72a487d020cf",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "f637104a00d2c6e0bd6c419334534ba7c91800db9575decdda007c838b465dff",
+      "baseline_sha256": "e0e2d2a55e072c4a854d2768586e2a69357d586d71d4fdc20a78b54b928623e7",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 1,
+      "content_sha256": "24ab0d2d2d066e48af46e4181d9a838efd713f5688e524652b53f9c3bd69e85e"
+    },
+    "ccpc-2026-厦门:L": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "94b4f1f5d035ebc4addfdd1b68152628c34f52450a9ae5598eb85963a6d10cbe",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "6b87c26449c46d2694d7d7769d42d1a16e099ce58c38c68c112feba59323fab9",
+      "baseline_sha256": "9a2791a5a31c75017d15398fc58fddedea335758bb878161958e4284fb844201",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 1,
+      "content_sha256": "8a346f5a67ea8112f7ca1a58378b35a264793ed7661445e06a70a18fa40b9e7c"
+    },
+    "ccpc-2026-厦门:M": {
+      "passed": true,
+      "baseline_report": "regional_editorial_validation_xiamen_2026.json",
+      "baseline_editorial_sha256": "c064900814e3cfc4c220e8667fd28a0de81cbb756c722ea93931841ff9e12fc6",
+      "previous_revision": "2026-11-23-independent-ac-v1",
+      "compiled": true,
+      "source_sha256": "8a9d004f507831c603625feec048506cb0ba668762201f008a5cb65951e90406",
+      "baseline_sha256": "2af3eaa6234d92db5cce1c167c02ec90b49bc8f59b6ffcf954c3c88ad5b7c4ee",
+      "matched_samples": 1,
+      "interactive": false,
+      "checker_cases": 301,
+      "content_sha256": "333cf85bdac449dde6ed258508738946b68a2a1e44f767d13d9c0839fdc9abbc"
+    }
+  }
+}

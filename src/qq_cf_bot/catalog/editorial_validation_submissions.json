@@ -1,0 +1,1046 @@
+{
+  "schema_version": 1,
+  "description": "Exact QOJ runs submitted by Codex to validate editorials; retained as records, excluded from personal practice progress.",
+  "submissions": [
+    {
+      "platform": "qoj",
+      "submission_id": "3452201",
+      "problem_key": "qoj:24856",
+      "problem_id": "icpc-2026-南京:C",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452218",
+      "problem_key": "qoj:24859",
+      "problem_id": "icpc-2026-南京:F",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452245",
+      "problem_key": "qoj:24861",
+      "problem_id": "icpc-2026-南京:H",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452260",
+      "problem_key": "qoj:24864",
+      "problem_id": "icpc-2026-南京:K",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452268",
+      "problem_key": "qoj:24865",
+      "problem_id": "icpc-2026-南京:L",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452269",
+      "problem_key": "qoj:24866",
+      "problem_id": "icpc-2026-南京:M",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452271",
+      "problem_key": "qoj:24862",
+      "problem_id": "icpc-2026-南京:I",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452272",
+      "problem_key": "qoj:24854",
+      "problem_id": "icpc-2026-南京:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452273",
+      "problem_key": "qoj:24855",
+      "problem_id": "icpc-2026-南京:B",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452283",
+      "problem_key": "qoj:24857",
+      "problem_id": "icpc-2026-南京:D",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452285",
+      "problem_key": "qoj:24858",
+      "problem_id": "icpc-2026-南京:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452286",
+      "problem_key": "qoj:24860",
+      "problem_id": "icpc-2026-南京:G",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452293",
+      "problem_key": "qoj:24863",
+      "problem_id": "icpc-2026-南京:J",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452304",
+      "problem_key": "qoj:24860",
+      "problem_id": "icpc-2026-南京:G",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_nanjing_2026_code_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452810",
+      "problem_key": "qoj:24843",
+      "problem_id": "ccpc-2026-乐山:C",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452919",
+      "problem_key": "qoj:24844",
+      "problem_id": "ccpc-2026-乐山:D",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452934",
+      "problem_key": "qoj:24850",
+      "problem_id": "ccpc-2026-乐山:J",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452945",
+      "problem_key": "qoj:24852",
+      "problem_id": "ccpc-2026-乐山:L",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452949",
+      "problem_key": "qoj:24847",
+      "problem_id": "ccpc-2026-乐山:G",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452958",
+      "problem_key": "qoj:24851",
+      "problem_id": "ccpc-2026-乐山:K",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452971",
+      "problem_key": "qoj:24846",
+      "problem_id": "ccpc-2026-乐山:F",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3452996",
+      "problem_key": "qoj:24841",
+      "problem_id": "ccpc-2026-乐山:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453001",
+      "problem_key": "qoj:24842",
+      "problem_id": "ccpc-2026-乐山:B",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453009",
+      "problem_key": "qoj:24845",
+      "problem_id": "ccpc-2026-乐山:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453035",
+      "problem_key": "qoj:24841",
+      "problem_id": "ccpc-2026-乐山:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453041",
+      "problem_key": "qoj:24848",
+      "problem_id": "ccpc-2026-乐山:H",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453051",
+      "problem_key": "qoj:24849",
+      "problem_id": "ccpc-2026-乐山:I",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453062",
+      "problem_key": "qoj:24853",
+      "problem_id": "ccpc-2026-乐山:M",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453081",
+      "problem_key": "qoj:24841",
+      "problem_id": "ccpc-2026-乐山:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453089",
+      "problem_key": "qoj:22910",
+      "problem_id": "ccpc-2026-长春:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453105",
+      "problem_key": "qoj:22911",
+      "problem_id": "ccpc-2026-长春:B",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453111",
+      "problem_key": "qoj:24841",
+      "problem_id": "ccpc-2026-乐山:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453162",
+      "problem_key": "qoj:22912",
+      "problem_id": "ccpc-2026-长春:C",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453173",
+      "problem_key": "qoj:22913",
+      "problem_id": "ccpc-2026-长春:D",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453191",
+      "problem_key": "qoj:22914",
+      "problem_id": "ccpc-2026-长春:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453201",
+      "problem_key": "qoj:24841",
+      "problem_id": "ccpc-2026-乐山:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453217",
+      "problem_key": "qoj:22915",
+      "problem_id": "ccpc-2026-长春:F",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453229",
+      "problem_key": "qoj:22916",
+      "problem_id": "ccpc-2026-长春:G",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453249",
+      "problem_key": "qoj:22917",
+      "problem_id": "ccpc-2026-长春:H",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453256",
+      "problem_key": "qoj:22918",
+      "problem_id": "ccpc-2026-长春:I",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453273",
+      "problem_key": "qoj:22919",
+      "problem_id": "ccpc-2026-长春:J",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453280",
+      "problem_key": "qoj:22920",
+      "problem_id": "ccpc-2026-长春:K",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453292",
+      "problem_key": "qoj:22921",
+      "problem_id": "ccpc-2026-长春:L",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3453314",
+      "problem_key": "qoj:22922",
+      "problem_id": "ccpc-2026-长春:M",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3458830",
+      "problem_key": "qoj:23656",
+      "problem_id": "icpc-2026-武汉:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3458844",
+      "problem_key": "qoj:23659",
+      "problem_id": "icpc-2026-武汉:D",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3458863",
+      "problem_key": "qoj:23666",
+      "problem_id": "icpc-2026-武汉:K",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3458883",
+      "problem_key": "qoj:23595",
+      "problem_id": "icpc-2026-成都:D",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3458906",
+      "problem_key": "qoj:23602",
+      "problem_id": "icpc-2026-成都:K",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3458926",
+      "problem_key": "qoj:23604",
+      "problem_id": "icpc-2026-成都:M",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3458947",
+      "problem_key": "qoj:20053",
+      "problem_id": "icpc-2026-西安:C",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3458964",
+      "problem_key": "qoj:20058",
+      "problem_id": "icpc-2026-西安:H",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3458977",
+      "problem_key": "qoj:20060",
+      "problem_id": "icpc-2026-西安:J",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3459005",
+      "problem_key": "qoj:20063",
+      "problem_id": "icpc-2026-西安:M",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3459021",
+      "problem_key": "qoj:23657",
+      "problem_id": "icpc-2026-武汉:B",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3459053",
+      "problem_key": "qoj:23600",
+      "problem_id": "icpc-2026-成都:I",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3459065",
+      "problem_key": "qoj:23596",
+      "problem_id": "icpc-2026-成都:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_three_sites_2026_online_validation.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3525877",
+      "problem_key": "qoj:27923",
+      "problem_id": "ccpc-2026-厦门:C",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3525903",
+      "problem_key": "qoj:27932",
+      "problem_id": "ccpc-2026-厦门:L",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3525931",
+      "problem_key": "qoj:27921",
+      "problem_id": "ccpc-2026-厦门:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3525947",
+      "problem_key": "qoj:27922",
+      "problem_id": "ccpc-2026-厦门:B",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3525953",
+      "problem_key": "qoj:27924",
+      "problem_id": "ccpc-2026-厦门:D",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3525959",
+      "problem_key": "qoj:27926",
+      "problem_id": "ccpc-2026-厦门:F",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3525972",
+      "problem_key": "qoj:27928",
+      "problem_id": "ccpc-2026-厦门:H",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3526063",
+      "problem_key": "qoj:27930",
+      "problem_id": "ccpc-2026-厦门:J",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3526080",
+      "problem_key": "qoj:27925",
+      "problem_id": "ccpc-2026-厦门:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3526093",
+      "problem_key": "qoj:27931",
+      "problem_id": "ccpc-2026-厦门:K",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3526109",
+      "problem_key": "qoj:27927",
+      "problem_id": "ccpc-2026-厦门:G",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3526127",
+      "problem_key": "qoj:27929",
+      "problem_id": "ccpc-2026-厦门:I",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3526137",
+      "problem_key": "qoj:27933",
+      "problem_id": "ccpc-2026-厦门:M",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_xiamen_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614277",
+      "problem_key": "qoj:25344",
+      "problem_id": "icpc-2026-沈阳:K",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614285",
+      "problem_key": "qoj:23658",
+      "problem_id": "icpc-2026-武汉:C",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614287",
+      "problem_key": "qoj:23660",
+      "problem_id": "icpc-2026-武汉:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614316",
+      "problem_key": "qoj:23661",
+      "problem_id": "icpc-2026-武汉:F",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614330",
+      "problem_key": "qoj:23663",
+      "problem_id": "icpc-2026-武汉:H",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614350",
+      "problem_key": "qoj:23663",
+      "problem_id": "icpc-2026-武汉:H",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614354",
+      "problem_key": "qoj:23668",
+      "problem_id": "icpc-2026-武汉:M",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614357",
+      "problem_key": "qoj:23593",
+      "problem_id": "icpc-2026-成都:B",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614363",
+      "problem_key": "qoj:23601",
+      "problem_id": "icpc-2026-成都:J",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614364",
+      "problem_key": "qoj:23603",
+      "problem_id": "icpc-2026-成都:L",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614365",
+      "problem_key": "qoj:20051",
+      "problem_id": "icpc-2026-西安:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614372",
+      "problem_key": "qoj:20052",
+      "problem_id": "icpc-2026-西安:B",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614375",
+      "problem_key": "qoj:23597",
+      "problem_id": "icpc-2026-成都:F",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614390",
+      "problem_key": "qoj:20054",
+      "problem_id": "icpc-2026-西安:D",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614394",
+      "problem_key": "qoj:20055",
+      "problem_id": "icpc-2026-西安:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614398",
+      "problem_key": "qoj:20056",
+      "problem_id": "icpc-2026-西安:F",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614431",
+      "problem_key": "qoj:20061",
+      "problem_id": "icpc-2026-西安:K",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614459",
+      "problem_key": "qoj:20059",
+      "problem_id": "icpc-2026-西安:I",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614480",
+      "problem_key": "qoj:25407",
+      "problem_id": "ccpc-2026-荆州:C",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614482",
+      "problem_key": "qoj:25409",
+      "problem_id": "ccpc-2026-荆州:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3614649",
+      "problem_key": "qoj:25409",
+      "problem_id": "ccpc-2026-荆州:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_2026_completion_online_validation_20261208.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3643758",
+      "problem_key": "qoj:30054",
+      "problem_id": "icpc-2026-上海:L",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3644980",
+      "problem_key": "qoj:30045",
+      "problem_id": "icpc-2026-上海:D",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3644987",
+      "problem_key": "qoj:30042",
+      "problem_id": "icpc-2026-上海:C",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3644993",
+      "problem_key": "qoj:30050",
+      "problem_id": "icpc-2026-上海:H",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3645005",
+      "problem_key": "qoj:30053",
+      "problem_id": "icpc-2026-上海:J",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3645011",
+      "problem_key": "qoj:30046",
+      "problem_id": "icpc-2026-上海:K",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3645020",
+      "problem_key": "qoj:30048",
+      "problem_id": "icpc-2026-上海:I",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3645030",
+      "problem_key": "qoj:30052",
+      "problem_id": "icpc-2026-上海:M",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3645040",
+      "problem_key": "qoj:30051",
+      "problem_id": "icpc-2026-上海:G",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3645053",
+      "problem_key": "qoj:30044",
+      "problem_id": "icpc-2026-上海:F",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3645062",
+      "problem_key": "qoj:30047",
+      "problem_id": "icpc-2026-上海:B",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3645070",
+      "problem_key": "qoj:30043",
+      "problem_id": "icpc-2026-上海:A",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    },
+    {
+      "platform": "qoj",
+      "submission_id": "3645080",
+      "problem_key": "qoj:30049",
+      "problem_id": "icpc-2026-上海:E",
+      "purpose": "editorial_validation",
+      "reports": [
+        "regional_editorial_validation_shanghai_2026.json"
+      ]
+    }
+  ]
+}

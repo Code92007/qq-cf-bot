@@ -1,0 +1,297 @@
+{
+  "contest_id": "icpc-2026-西安",
+  "generated_at": "2026-12-08T03:33:05.520014+00:00",
+  "official": false,
+  "online_judge": false,
+  "checks": {
+    "D": {
+      "problem": "icpc-2026-西安:D",
+      "passed": true,
+      "exhaustive_constraint_n_max": 7,
+      "small_permutation_oracle_cases": 79430,
+      "official_samples": 4,
+      "stress": [
+        {
+          "case": "all-ones",
+          "n": 200000,
+          "seconds_including_checker": 0.338
+        },
+        {
+          "case": "simple-middle",
+          "n": 200000,
+          "seconds_including_checker": 0.21
+        },
+        {
+          "case": "random-permutation",
+          "n": 200000,
+          "seconds_including_checker": 0.201
+        }
+      ],
+      "source_sha256": "2cc05d3ef56a10346eb6fac0692ae1666fd42b409823ba30996902601b6311d1",
+      "scope": "All small permutations independently enumerate feasible prefix/suffix patterns; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "2cc05d3ef56a10346eb6fac0692ae1666fd42b409823ba30996902601b6311d1"
+    },
+    "A": {
+      "problem": "icpc-2026-西安:A",
+      "passed": true,
+      "exhaustive_constraint_n_max": 7,
+      "small_permutation_count_cases": 76430,
+      "direct_quadratic_dp_cases": 6,
+      "official_samples": 4,
+      "stress": [
+        {
+          "case": "all-free",
+          "n": 200000,
+          "seconds": 0.208,
+          "expected": 638474417,
+          "result": 638474417
+        },
+        {
+          "case": "all-ones",
+          "n": 200000,
+          "seconds": 0.013,
+          "expected": 2,
+          "result": 2
+        },
+        {
+          "case": "prefix-ones",
+          "n": 200000,
+          "seconds": 0.013,
+          "expected": 895248717,
+          "result": 895248717
+        },
+        {
+          "case": "one-prefix",
+          "n": 200000,
+          "seconds": 0.167,
+          "expected": 145418300,
+          "result": 145418300
+        },
+        {
+          "case": "overlapping-intervals",
+          "n": 200000,
+          "seconds": 0.167,
+          "expected": 885674639,
+          "result": 885674639
+        },
+        {
+          "case": "both-forbidden",
+          "n": 200000,
+          "seconds": 1.093,
+          "expected": null,
+          "result": 576778344
+        }
+      ],
+      "source_sha256": "bfca3016f055bfa5286126cd136cbf2fc85a260c1bca438ae8b9a06d81496343",
+      "scope": "Independent full small-permutation counts, quadratic DP comparison, exact factorial cases; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "bfca3016f055bfa5286126cd136cbf2fc85a260c1bca438ae8b9a06d81496343"
+    },
+    "F": {
+      "problem": "icpc-2026-西安:F",
+      "passed": true,
+      "independent_linear_program_cases": 1650,
+      "all_decks_n_max": 5,
+      "max_absolute_error": 4.994893387788579e-13,
+      "official_samples": 3,
+      "stress": [
+        {
+          "case": "all-low",
+          "n": 200000,
+          "m": 1000000000,
+          "seconds_with_io": 0.052,
+          "result": -0.0,
+          "expected": 0
+        },
+        {
+          "case": "all-high",
+          "n": 200000,
+          "m": 1000000000,
+          "seconds_with_io": 0.05,
+          "result": 1.0,
+          "expected": 1
+        },
+        {
+          "case": "alternating",
+          "n": 200000,
+          "m": 1000000000,
+          "seconds_with_io": 0.065,
+          "result": 0.4999975,
+          "expected": null
+        },
+        {
+          "case": "random",
+          "n": 200000,
+          "m": 1000000000,
+          "seconds_with_io": 0.1,
+          "result": 0.501001299475,
+          "expected": null
+        }
+      ],
+      "source_sha256": "23ecd0f14b132006cacc715254b734b2f3472287956907992a4c1facf1031099",
+      "scope": "Generic linear programming over each private-card action and both opponent replies; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "23ecd0f14b132006cacc715254b734b2f3472287956907992a4c1facf1031099"
+    },
+    "I": {
+      "problem": "icpc-2026-西安:I",
+      "passed": true,
+      "all_cycle_divisions_n_max": 16,
+      "independent_small_cases": 1620,
+      "official_samples": 8,
+      "stress": [
+        {
+          "case": "whole-cycle",
+          "cases": 100,
+          "max_n": 1000000000000,
+          "seconds": 0.013
+        },
+        {
+          "case": "large-random",
+          "cases": 100,
+          "max_n": 998198412963,
+          "seconds": 0.012
+        },
+        {
+          "case": "two-cuts",
+          "cases": 100,
+          "max_n": 1000000000000,
+          "seconds": 0.017
+        }
+      ],
+      "source_sha256": "c4f5f59fb7923f0f684302f886b956cf1888fcc927d66ca52b4dda5cfc4f3c3c",
+      "scope": "All small circle cuts and independent residue histograms with exact binomial coefficients; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "c4f5f59fb7923f0f684302f886b956cf1888fcc927d66ca52b4dda5cfc4f3c3c"
+    },
+    "B": {
+      "problem": "icpc-2026-西安:B",
+      "passed": true,
+      "source_sha256": "80d1c37895b9ece55d807adbd516fbfcd2d40bb4037d56975a05daf282281c8b",
+      "official_samples": 1,
+      "independent_reverse_bfs_checks": 148308,
+      "trees": 226,
+      "brute_seconds": 6.538,
+      "stress": [
+        {
+          "case": "zeros-path",
+          "n": 200000,
+          "result": 200000,
+          "expected": 200000,
+          "generation_and_run_seconds": 0.05
+        },
+        {
+          "case": "heavy-path",
+          "n": 200000,
+          "result": 400000,
+          "expected": 400000,
+          "generation_and_run_seconds": 0.055
+        },
+        {
+          "case": "isolated-star",
+          "n": 200000,
+          "result": 400002,
+          "expected": 400002,
+          "generation_and_run_seconds": 0.045
+        },
+        {
+          "case": "mixed-random",
+          "n": 200000,
+          "result": 349488,
+          "expected": null,
+          "generation_and_run_seconds": 0.181
+        }
+      ],
+      "scope": "Reverse BFS explores all original deletion, decrement and MEX transitions on tiny trees. C++17 compilation and local validation only.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "80d1c37895b9ece55d807adbd516fbfcd2d40bb4037d56975a05daf282281c8b"
+    },
+    "K": {
+      "problem": "icpc-2026-西安:K",
+      "passed": true,
+      "source_sha256": "b875b8f2604591e0ef7c7dd918ec7c313c0b2a7edca4ced36caeb42baa3aa1e2",
+      "official_sample_graphs": 1,
+      "exhaustive_graphs_with_fixed_valid_labeling": 530,
+      "random_graphs_with_shuffled_valid_labeling": 1200,
+      "stress": [
+        {
+          "case": "empty",
+          "n": 100000,
+          "m": 0,
+          "advice_bits": 100000,
+          "generation_and_run_seconds": 0.034
+        },
+        {
+          "case": "maximum_advice_and_edges",
+          "n": 100000,
+          "m": 500000,
+          "advice_bits": 500000,
+          "generation_and_run_seconds": 0.749
+        },
+        {
+          "case": "shuffled_dense_cross",
+          "n": 100000,
+          "m": 500000,
+          "advice_bits": 123536,
+          "generation_and_run_seconds": 1.498
+        }
+      ],
+      "scope": "Actual first and second runs in separate processes. Independent checker verifies binary length, vertex permutation, and all original edge bounds.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "b875b8f2604591e0ef7c7dd918ec7c313c0b2a7edca4ced36caeb42baa3aa1e2"
+    },
+    "E": {
+      "problem": "icpc-2026-西安:E",
+      "passed": true,
+      "source_sha256": "08c1b63e3662b36f9b558195e6e415f5d66fb2b1c19acb7d9a4b5064d89cbd0c",
+      "official_samples": 2,
+      "random_sequences": 500,
+      "random_query_answers": 59097,
+      "region_exhaustive_point_and_star_checks": 43508160,
+      "stress": [
+        {
+          "name": "alternating_centers_and_partial_sums",
+          "n": 200000,
+          "m": 200000,
+          "seconds": 1.037,
+          "linux_gcc_o2_seconds": 2.11
+        },
+        {
+          "name": "alternating_centers_with_partial_updates",
+          "n": 200000,
+          "m": 199998,
+          "seconds": 1.061,
+          "linux_gcc_o2_seconds": 2.016
+        },
+        {
+          "name": "large_histogram_remove_far_points",
+          "n": 200000,
+          "m": 200000,
+          "seconds": 1.531,
+          "linux_gcc_o2_seconds": 3.477
+        }
+      ],
+      "scope": "Direct per-position simulation, exact sample outputs, direct Hamming checks for intersections and worst-size exact probes.",
+      "linux_gcc_o2": "All sample, random and stress checks repeated in the isolated Linux test directory.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "08c1b63e3662b36f9b558195e6e415f5d66fb2b1c19acb7d9a4b5064d89cbd0c"
+    }
+  },
+  "content_sha256": {
+    "icpc-xian-D.md": "f4adce52b666536695b10758753d3b80ecb22d7dc068574007aaf508e09decf9",
+    "icpc-xian-A.md": "054f74541c13631b2dd986b0f8510e19bc7198ffe6f0cdd5b7006dc9ba73a95c",
+    "icpc-xian-F.md": "bb15822801b1b1c61f0483463a0eb8227840c65b7ff6ac8db6fe8b15ae5261cb",
+    "icpc-xian-I.md": "0ee0d898547368335a78ed24f40cae3051bf551f0ba4751686cb03f364c99cbe",
+    "icpc-xian-B.md": "8fe447c1741d617707cb12587a3e2f1afb750350b133a07523bad04f422698db",
+    "icpc-xian-K.md": "6c2569cc357974398c02567a70e7b34d4cea3ba90ed51189998fe60dc5f06bd3",
+    "icpc-xian-E.md": "99b67a7d9091f1f180843c794a84a07e01004d6c57e525cb44624038a83b50c3"
+  }
+}

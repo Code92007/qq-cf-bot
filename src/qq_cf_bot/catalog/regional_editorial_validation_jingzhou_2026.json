@@ -1,0 +1,416 @@
+{
+  "contest_id": "ccpc-2026-荆州",
+  "generated_at": "2026-11-17T12:59:11.380374+00:00",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "xhigh",
+  "official": false,
+  "online_judge": false,
+  "checks": {
+    "A": {
+      "sha256": "132900fe4f7b7338d97437784877690c55e0b05512f6fff74cceb6f1fb08aabb",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 600,
+        "method": "Enumerate every triangle; independent integer point-in-triangle test, including coordinates near 1e8."
+      }
+    },
+    "B": {
+      "sha256": "689d93da58b952e8e5db82709cee5138efe36da8ad30550851b8e55753e65d86",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        },
+        {
+          "index": 2,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        },
+        {
+          "index": 3,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 500,
+        "method": "Independent forward state DP enumerating every legal successor after each death."
+      }
+    },
+    "D": {
+      "sha256": "b12b2df2e44f6c0a6db253b99961ebd4f0a336cb5fed7d1fa90c9485994a0d98",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 800,
+        "method": "Enumerate all stamp permutations and every start modulo the LCM on small cases."
+      }
+    },
+    "F": {
+      "sha256": "46bf8fb20a1561667c976f322a83be93a1ef519d9cacf2e86711eb5f2c53f566",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        },
+        {
+          "index": 2,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 20000,
+        "method": "Direct simulation of each cyclic activation order, followed by direct range summation."
+      }
+    },
+    "G": {
+      "sha256": "5bc248123cb21084af4c18b22f780f221ea41789271f98f2d62029a7575336cf",
+      "status": "solved",
+      "compiled": true,
+      "samples": [],
+      "passed": true,
+      "scope": "Compiled and tested with independent local interactive harness; no online judge.",
+      "interactive": {
+        "passed": true,
+        "games": 1100000,
+        "inputs": [
+          {
+            "N": 1,
+            "K": 0,
+            "games": 100000,
+            "wins": 100000,
+            "optimal_probability": 1.0
+          },
+          {
+            "N": 1,
+            "K": 30,
+            "games": 100000,
+            "wins": 100000,
+            "optimal_probability": 1.0
+          },
+          {
+            "N": 2,
+            "K": 0,
+            "games": 100000,
+            "wins": 49815,
+            "optimal_probability": 0.5
+          },
+          {
+            "N": 3,
+            "K": 1,
+            "games": 100000,
+            "wins": 100000,
+            "optimal_probability": 1.0
+          },
+          {
+            "N": 10,
+            "K": 1,
+            "games": 100000,
+            "wins": 29880,
+            "optimal_probability": 0.3
+          },
+          {
+            "N": 100,
+            "K": 5,
+            "games": 100000,
+            "wins": 63147,
+            "optimal_probability": 0.63
+          },
+          {
+            "N": 1000000000,
+            "K": 0,
+            "games": 100000,
+            "wins": 0,
+            "optimal_probability": 1e-09
+          },
+          {
+            "N": 1000000000,
+            "K": 25,
+            "games": 100000,
+            "wins": 6839,
+            "optimal_probability": 0.067108863
+          },
+          {
+            "N": 1000000000,
+            "K": 28,
+            "games": 100000,
+            "wins": 53456,
+            "optimal_probability": 0.536870911
+          },
+          {
+            "N": 1000000000,
+            "K": 29,
+            "games": 100000,
+            "wins": 100000,
+            "optimal_probability": 1.0
+          },
+          {
+            "N": 1000000000,
+            "K": 30,
+            "games": 100000,
+            "wins": 100000,
+            "optimal_probability": 1.0
+          }
+        ],
+        "checks": [
+          "exact K query rows per round",
+          "S in-range integers per row",
+          "output flush and input synchronization",
+          "no final-answer feedback",
+          "score exceeds OPT minus 0.01"
+        ]
+      }
+    },
+    "H": {
+      "sha256": "857eac75ebc54fabdd1cb1aca4907fbabd8cdbfe0d8b4e74a74a555df12292a5",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 250,
+        "method": "BFS on every power-of-two composition of totals at most 10, minimizing the exact sum of shortest operation distances over all common targets."
+      }
+    },
+    "I": {
+      "sha256": "a6854e1b67d72b9882063f5f19e1813ca6352d8d10e2a34d390c48529b5f2a47",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 3586,
+        "method": "Exhaustive binary strings through n=8 and every k; enumerate all selected position subsets."
+      }
+    },
+    "J": {
+      "sha256": "efbf68843a6db4bd2df61ca5a800c6b840cea0c4ad7979ea4d356189605b30f9",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        },
+        {
+          "index": 2,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        },
+        {
+          "index": 3,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 200,
+        "method": "BFS over all reachable edge orientations, explicitly flipping only sinks, on connected graphs through n=6."
+      }
+    },
+    "K": {
+      "sha256": "c5e4545d61415b4debea78fce582bbbbe355b649627e6c025e43d684d2dcb071",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        },
+        {
+          "index": 2,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 350,
+        "method": "Enumerate every retained-rook subset and union its exact attacked cells, for boards through n=10."
+      }
+    },
+    "L": {
+      "sha256": "ee2b70d5b77d1db5705aa38a490baa1f5227a71184c4e0aab587eec7b55e47a0",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        },
+        {
+          "index": 2,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 12000,
+        "method": "Independent DP for maximum root length realizable by every binary cut-tree leaf count, over all splits of that count; real-valued lengths allowed."
+      }
+    },
+    "M": {
+      "sha256": "dc842ec15d456462a39c18bce1f4b770550d974ebc42e9eeefe306d972ab2d69",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        },
+        {
+          "index": 2,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 90,
+        "method": "Enumerate all bounded sequences for N<=7,M<=2 and N<=5,M=3; check every nonempty prefix of all N indexed cyclic shifts."
+      },
+      "capacity": {
+        "passed": true,
+        "seconds": 0.086,
+        "input": "2000 2000 1\n",
+        "memory_limit_bytes": 1073741824,
+        "scope": "One maximum-scale runtime check on local validation host; not an online judge time-limit guarantee."
+      }
+    },
+    "N": {
+      "sha256": "22e5f74e0248f27dfb8b810dfa49557edc3d745975be44dd539e5cc8f7cb5f08",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 500,
+        "method": "Interval DP over all triangulations for optimum; independently verify distinct triangles, edge multiplicities, no crossing diagonals, and total value."
+      }
+    }
+  },
+  "content_sha256": {
+    "ccpc-jingzhou-A.md": "ff04b900cec8837521a719375ea17f33faa318eb98d9bc74a725322a5291960f",
+    "ccpc-jingzhou-B.md": "a1c389ff4b0c09fdcb299822070b1179b02e66bda84447b7f3c9bd3baf55e9a5",
+    "ccpc-jingzhou-D.md": "957c3001444494f9620e2e47feeaa84c1a5fdbd1d39d8210b1428961d40b206c",
+    "ccpc-jingzhou-F.md": "d1ab72a6b7be9ea592d7093d54a09ecbf20aa65e1fa5e2fb9e7d3afeb87984c4",
+    "ccpc-jingzhou-G.md": "435f4dfbdf04310940e14fb1fda8809937bf7a4eb4911f385098f01a955d7fe0",
+    "ccpc-jingzhou-H.md": "d70bbd1e85d36b0d05da1af1244ac573808104fbad1c69ecc4c4443837a1cbc8",
+    "ccpc-jingzhou-I.md": "2e5215669eec6d8f1467f6d42acdad952e1d5d57e22f385b01fa6f797f27b00e",
+    "ccpc-jingzhou-J.md": "6a42fd7fa7e3f5e7d82da4678832ca4eaf0b02fc50873f2be02b50835d2e95a3",
+    "ccpc-jingzhou-K.md": "5c59a97ba3c3fe9c3631336de464bd9373201671a80f755aaf311dba5b6588ad",
+    "ccpc-jingzhou-L.md": "4cbd9ca0b8f66def7af68a4cb8f828c5d20d71482ab8eff004816273bd781557",
+    "ccpc-jingzhou-M.md": "5ec21e6f56b13047ad6ea4c91752a87f0ff42672899e61c0be12cc1938032089",
+    "ccpc-jingzhou-N.md": "d34bd8658becb1d61f633e088a6dbd0ef5ae6d5e17b2db7ee27a2882b402cf4d"
+  }
+}

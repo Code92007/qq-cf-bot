@@ -1,0 +1,259 @@
+{
+  "validated_at": "2026-12-08",
+  "account": "Yzm007",
+  "language": "C++17",
+  "contests": {
+    "icpc-2026-沈阳": {
+      "K": {
+        "problem_id": 25344,
+        "submission_id": 3614277,
+        "url": "https://qoj.ac/submission/3614277",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 2007,
+        "memory_kb": 301908,
+        "source_file": "solutions/icpc_shenyang_2026/K.cpp",
+        "source_sha256": "51b36d1f1e6b4dba0abf9c45bc8552ac7d2802d723089a86c2206bbfa2867996"
+      }
+    },
+    "icpc-2026-武汉": {
+      "C": {
+        "problem_id": 23658,
+        "submission_id": 3614285,
+        "url": "https://qoj.ac/submission/3614285",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 624,
+        "memory_kb": 82564,
+        "source_file": "solutions/icpc_wuhan_2026/C.cpp",
+        "source_sha256": "799c4171a7169e61ecce94703894ae071d77dd6a0e0cf3d9bf536d224cc4f49b"
+      },
+      "E": {
+        "problem_id": 23660,
+        "submission_id": 3614287,
+        "url": "https://qoj.ac/submission/3614287",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 86,
+        "memory_kb": 4340,
+        "source_file": "solutions/icpc_wuhan_2026/E.cpp",
+        "source_sha256": "ffcccd076773ab97dbe2fcc47f831def3391c014eec78a11ef7e1ec49b17aba4"
+      },
+      "F": {
+        "problem_id": 23661,
+        "submission_id": 3614316,
+        "url": "https://qoj.ac/submission/3614316",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 289,
+        "memory_kb": 7472,
+        "source_file": "solutions/icpc_wuhan_2026/F.cpp",
+        "source_sha256": "7051d2a77376a8edd033f4b7e2ddb51664496a8c12d16b6ea19859deb180c8bf"
+      },
+      "H": {
+        "problem_id": 23663,
+        "submission_id": 3614350,
+        "url": "https://qoj.ac/submission/3614350",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 72,
+        "memory_kb": 10428,
+        "source_file": "solutions/icpc_wuhan_2026/H.cpp",
+        "source_sha256": "a83b6bb1ce65535f93d158a12fa10a16e39bdc71833d9b6c9fbcd5da9bd3758c"
+      },
+      "M": {
+        "problem_id": 23668,
+        "submission_id": 3614354,
+        "url": "https://qoj.ac/submission/3614354",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 109,
+        "memory_kb": 5748,
+        "source_file": "solutions/icpc_wuhan_2026/M.cpp",
+        "source_sha256": "aec761b32a6109561cd1079d0b3e6af8070f148213cf63fc13b3ca5b11da190b"
+      }
+    },
+    "icpc-2026-成都": {
+      "B": {
+        "problem_id": 23593,
+        "submission_id": 3614357,
+        "url": "https://qoj.ac/submission/3614357",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 93,
+        "memory_kb": 4404,
+        "source_file": "solutions/icpc_chengdu_2026/B.cpp",
+        "source_sha256": "f3cd41d4327c03a71af3d57a47d25d9cf1cbf67a05ca3c73c94f186d9c32a00c"
+      },
+      "F": {
+        "problem_id": 23597,
+        "submission_id": 3614375,
+        "url": "https://qoj.ac/submission/3614375",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 382,
+        "memory_kb": 64924,
+        "source_file": "solutions/icpc_chengdu_2026/F.cpp",
+        "source_sha256": "96a527df59a6ef10856a31803cb22728dfc01454a92a28643c991fb6d0d4209d"
+      },
+      "J": {
+        "problem_id": 23601,
+        "submission_id": 3614363,
+        "url": "https://qoj.ac/submission/3614363",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 2114,
+        "memory_kb": 81672,
+        "source_file": "solutions/icpc_chengdu_2026/J.cpp",
+        "source_sha256": "60f81c0b79b344a5805ade656a621a3b34e98dafdd8fbd63384efbe68c74981f"
+      },
+      "L": {
+        "problem_id": 23603,
+        "submission_id": 3614364,
+        "url": "https://qoj.ac/submission/3614364",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 136,
+        "memory_kb": 24360,
+        "source_file": "solutions/icpc_chengdu_2026/L.cpp",
+        "source_sha256": "589df68d7f805dbce1986742353bcaf8e033c7d3f0f9790cd2a2eb05f42f4a0c"
+      }
+    },
+    "icpc-2026-西安": {
+      "A": {
+        "problem_id": 20051,
+        "submission_id": 3614365,
+        "url": "https://qoj.ac/submission/3614365",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 766,
+        "memory_kb": 28252,
+        "source_file": "solutions/icpc_xian_2026/A.cpp",
+        "source_sha256": "bfca3016f055bfa5286126cd136cbf2fc85a260c1bca438ae8b9a06d81496343"
+      },
+      "B": {
+        "problem_id": 20052,
+        "submission_id": 3614372,
+        "url": "https://qoj.ac/submission/3614372",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 76,
+        "memory_kb": 17024,
+        "source_file": "solutions/icpc_xian_2026/B.cpp",
+        "source_sha256": "80d1c37895b9ece55d807adbd516fbfcd2d40bb4037d56975a05daf282281c8b"
+      },
+      "D": {
+        "problem_id": 20054,
+        "submission_id": 3614390,
+        "url": "https://qoj.ac/submission/3614390",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 11,
+        "memory_kb": 6332,
+        "source_file": "solutions/icpc_xian_2026/D.cpp",
+        "source_sha256": "2cc05d3ef56a10346eb6fac0692ae1666fd42b409823ba30996902601b6311d1"
+      },
+      "E": {
+        "problem_id": 20055,
+        "submission_id": 3614394,
+        "url": "https://qoj.ac/submission/3614394",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 4605,
+        "memory_kb": 223812,
+        "source_file": "solutions/icpc_xian_2026/E.cpp",
+        "source_sha256": "08c1b63e3662b36f9b558195e6e415f5d66fb2b1c19acb7d9a4b5064d89cbd0c"
+      },
+      "F": {
+        "problem_id": 20056,
+        "submission_id": 3614398,
+        "url": "https://qoj.ac/submission/3614398",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 96,
+        "memory_kb": 5552,
+        "source_file": "solutions/icpc_xian_2026/F.cpp",
+        "source_sha256": "23ecd0f14b132006cacc715254b734b2f3472287956907992a4c1facf1031099"
+      },
+      "I": {
+        "problem_id": 20059,
+        "submission_id": 3614459,
+        "url": "https://qoj.ac/submission/3614459",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 13,
+        "memory_kb": 7228,
+        "source_file": "solutions/icpc_xian_2026/I.cpp",
+        "source_sha256": "c4f5f59fb7923f0f684302f886b956cf1888fcc927d66ca52b4dda5cfc4f3c3c"
+      },
+      "K": {
+        "problem_id": 20061,
+        "submission_id": 3614431,
+        "url": "https://qoj.ac/submission/3614431",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 105,
+        "memory_kb": 20924,
+        "source_file": "solutions/icpc_xian_2026/K.cpp",
+        "source_sha256": "b875b8f2604591e0ef7c7dd918ec7c313c0b2a7edca4ced36caeb42baa3aa1e2"
+      }
+    },
+    "ccpc-2026-荆州": {
+      "C": {
+        "problem_id": 25407,
+        "submission_id": 3614480,
+        "url": "https://qoj.ac/submission/3614480",
+        "language": "C++17",
+        "verdict": "AC",
+        "time_ms": 81,
+        "memory_kb": 17976,
+        "source_file": "solutions/ccpc_jingzhou_2026/C.cpp",
+        "source_sha256": "832eafdc355031273609c7dedd7b30d334418a67c9482a57683039feea7d1f10"
+      },
+      "E": {
+        "problem_id": 25409,
+        "submission_id": 3614482,
+        "url": "https://qoj.ac/submission/3614482",
+        "language": "C++17",
+        "verdict": "TLE",
+        "time_ms": 46,
+        "memory_kb": 13908,
+        "source_file": "solutions/ccpc_jingzhou_2026/E.cpp",
+        "source_sha256": "ee2a8953f66161a07b2f304f9ae7664a601bf069543f3a293785727f5202c5d8",
+        "first_failing_test": 77,
+        "passed_tests": 76,
+        "time_limit_ms": 2000,
+        "resource_usage_scope": "completed_tests"
+      }
+    }
+  },
+  "history": [
+    {
+      "contest": "icpc-2026-武汉",
+      "letter": "H",
+      "problem_id": 23663,
+      "submission_id": 3614330,
+      "url": "https://qoj.ac/submission/3614330",
+      "language": "C++17",
+      "source_file": "solutions/icpc_wuhan_2026/F.cpp",
+      "source_sha256": "7051d2a77376a8edd033f4b7e2ddb51664496a8c12d16b6ea19859deb180c8bf",
+      "source_problem_id": 23661,
+      "reason": "submitted_source_for_wrong_problem"
+    },
+    {
+      "contest": "ccpc-2026-荆州",
+      "letter": "E",
+      "problem_id": 25409,
+      "submission_id": 3614649,
+      "url": "https://qoj.ac/submission/3614649",
+      "language": "C++17",
+      "verdict": "TL",
+      "time_ms": 46,
+      "memory_kb": 13916,
+      "first_failing_test": 77,
+      "time_limit_seconds": 2,
+      "source_sha256": "3c5ee66add88db509112be4c8c7956a579900673dac7f99bfc68de335afe2995",
+      "note": "分块剪枝试验版本，第 77 个测试点超时。"
+    }
+  ]
+}

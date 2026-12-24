@@ -1,0 +1,56 @@
+{
+  "contest_id": "icpc-2026-西安",
+  "generated_at": "2026-11-17T14:12:52.968228+00:00",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "xhigh",
+  "official": false,
+  "online_judge": false,
+  "checks": {
+    "G": {
+      "sha256": "fafcc7ef779012a801ab84e580eb8e62a60142923551cc69ea2566ec29b27994",
+      "status": "solved",
+      "compiled": true,
+      "passed": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true
+        }
+      ],
+      "oracle": {
+        "passed": true,
+        "cases": 730,
+        "seconds": 0.105
+      },
+      "capacity": {
+        "passed": true,
+        "seconds": 0.056,
+        "case": "2^19 entries alternating 10^6 and 0; exact overflow-sensitive answer",
+        "memory_cap_mb": 1024,
+        "note": "local runtime measurement, not an online judge result"
+      }
+    },
+    "L": {
+      "sha256": "8c9a3df953fbb765120d4f760c50154074308c664fbec19466991bf9ba193eb3",
+      "status": "solved",
+      "compiled": true,
+      "passed": true,
+      "samples": [],
+      "interactive": {
+        "passed": true,
+        "games": 638,
+        "adaptive_games": 120,
+        "exhaustive_connected_cacti_n_max": 5,
+        "largest_n": 128,
+        "max_queries": 24003,
+        "max_cost": 855,
+        "limits_checked": "3n^2 queries and n floor(log2 n)+2n cost; all consistent small cacti checked at final answer; flushing",
+        "seconds": 30.094
+      }
+    }
+  },
+  "content_sha256": {
+    "icpc-xian-G.md": "f545c7d207a2f31347154a338bd844ffd8a1a7cceb276c0927d91c3b4ffaa450",
+    "icpc-xian-L.md": "17691350f7e8f8058d6d387e78783612e6b5137a080426aa81b0c0e64af0014d"
+  }
+}

@@ -214,7 +214,9 @@ class IcebergAchievements:
                 key = next(iter(p.get('aliases', [])), None)
                 if key:
                     rows.append({'key': key, 'title': p.get('name'), 'firstAt': row['created_at'], 'lastAt': row['created_at'], 'source': 'CF Bot 区域赛'})
-            for row in db.execute("select problem_key,submitted_at from regional_evidence where user_id=? and upper(verdict) in ('AC','OK','ACCEPTED')", (user,)):
+            for row in db.execute("select * from regional_evidence where user_id=? and upper(verdict) in ('AC','OK','ACCEPTED')", (user,)):
+                if self.store.submission_provenance.evidence_validation(row):
+                    continue
                 rows.append({'key': row['problem_key'], 'firstAt': row['submitted_at'], 'lastAt': row['submitted_at'], 'source': '账号同步 / 导入'})
             links = [dict(r) for r in db.execute('select problem_key,topic_id from iceberg_links where user_id=?', (user,))]
         records = merge_records([{**r, 'key': self.canonical.get(r['key'], r['key'])} for r in rows])

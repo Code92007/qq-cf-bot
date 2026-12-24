@@ -94,6 +94,92 @@ class WebApplicationTest(unittest.TestCase):
         self.assertEqual(logout.status, 403)
         self.assertEqual(logout.json()["error"], "invalid_csrf")
 
+    def test_rename_updates_profile_and_rankings_without_changing_progress(self):
+        register = _Handler({"username": "alice", "displayName": "Alice", "password": "password123"})
+        self.app.handle_post(register, "/api/auth/register")
+        auth = register.json()["state"]
+        user_id = auth["user"]["id"]
+        cookie = register.header("Set-Cookie").split(";", 1)[0]
+        store = self.app.service.store
+        other = store.create_web_user("bob", "Bob", "unused")
+        store.mark_solved(-1, user_id, "Alice", 1532.5, 1500)
+        store.mark_solved(123, user_id, "QQ 名字", 1600, 1500)
+        problem = CFProblem(1, "A", "Theatre Square", 1000)
+        store.record_submission(-1, user_id, "Alice", problem, "correct idea", True, "正确")
+        statement = ProblemStatement("CF1A", "剧院广场", "description", "input", "output", [])
+        store.set_active_problem(-(1_000_000_000_000 + user_id), problem, statement, [])
+        before = store.get_user_stat(-1, user_id, "Alice", 1500)
+        old_rankings = self.app.rankings.state()
+        self.assertEqual(old_rankings["oral"][0]["displayName"], "Alice")
+
+        rename = _Handler({"displayName": "  小明 🐱  ", "userId": other["id"]}, cookie=cookie, csrf=auth["csrfToken"])
+        self.assertTrue(self.app.handle_post(rename, "/api/account/display-name"))
+
+        self.assertEqual(rename.status, 200)
+        result = rename.json()["state"]
+        self.assertEqual(result["user"], {"id": user_id, "username": "alice", "displayName": "小明 🐱"})
+        self.assertEqual(result["me"]["displayName"], "小明 🐱")
+        self.assertEqual(result["leaderboard"][0]["displayName"], "小明 🐱")
+        self.assertIsNotNone(result["active"])
+        after = store.get_user_stat(-1, user_id, "", 1500)
+        self.assertEqual((after.solved_count, after.rating, after.solved_ratings),
+                         (before.solved_count, before.rating, before.solved_ratings))
+        self.assertEqual(store.get_user_stat(123, user_id, "", 1500).display_name, "QQ 名字")
+        self.assertEqual(store.get_web_user(other["id"])["display_name"], "Bob")
+        self.assertEqual(len(store.list_user_practice_history(-1, user_id)), 1)
+        for key in ("oral", "regional"):
+            expected = [{**row, "displayName": "小明 🐱"} if row["userId"] == user_id else row
+                        for row in old_rankings[key]]
+            self.assertEqual(self.app.rankings.state()[key], expected)
+
+        refreshed = _Handler(cookie=cookie)
+        self.app.handle_get(refreshed, "/api/state")
+        self.assertEqual(refreshed.json()["user"]["displayName"], "小明 🐱")
+        login = _Handler({"username": "alice", "password": "password123"})
+        self.app.handle_post(login, "/api/auth/login")
+        self.assertEqual(login.status, 200)
+        self.assertEqual(login.json()["state"]["user"]["displayName"], "小明 🐱")
+
+    def test_rename_supports_new_users_and_repeated_names(self):
+        register = _Handler({"username": "alice", "displayName": "Alice", "password": "password123"})
+        self.app.handle_post(register, "/api/auth/register")
+        auth = register.json()["state"]
+        cookie = register.header("Set-Cookie").split(";", 1)[0]
+        for name in ("新", "新", "汉" * 32):
+            with self.subTest(name=name):
+                rename = _Handler({"displayName": name}, cookie=cookie, csrf=auth["csrfToken"])
+                self.app.handle_post(rename, "/api/account/display-name")
+                self.assertEqual(rename.status, 200)
+                self.assertEqual(rename.json()["state"]["user"]["displayName"], name)
+                self.assertEqual(rename.json()["state"]["me"]["solvedCount"], 0)
+
+    def test_rename_rejects_invalid_names_without_changing_profile(self):
+        register = _Handler({"username": "alice", "displayName": "Alice", "password": "password123"})
+        self.app.handle_post(register, "/api/auth/register")
+        auth = register.json()["state"]
+        cookie = register.header("Set-Cookie").split(";", 1)[0]
+        for name in (None, 123, [], {}, "", "   ", "名字" * 17, "A\nB", "A\x00B", "A\x7fB", "A\x85B"):
+            with self.subTest(name=name):
+                rename = _Handler({"displayName": name}, cookie=cookie, csrf=auth["csrfToken"])
+                self.app.handle_post(rename, "/api/account/display-name")
+                self.assertEqual(rename.status, 400)
+                self.assertEqual(rename.json()["error"], "invalid_request")
+                self.assertEqual(self.app.service.store.get_web_user(auth["user"]["id"])["display_name"], "Alice")
+
+    def test_rename_requires_login_and_csrf(self):
+        anonymous = _Handler({"displayName": "新名字"})
+        self.app.handle_post(anonymous, "/api/account/display-name")
+        self.assertEqual(anonymous.status, 401)
+        register = _Handler({"username": "alice", "displayName": "Alice", "password": "password123"})
+        self.app.handle_post(register, "/api/auth/register")
+        cookie = register.header("Set-Cookie").split(";", 1)[0]
+        for csrf in ("", "wrong-token"):
+            rename = _Handler({"displayName": "新名字"}, cookie=cookie, csrf=csrf)
+            self.app.handle_post(rename, "/api/account/display-name")
+            self.assertEqual(rename.status, 403)
+            self.assertEqual(rename.json()["error"], "invalid_csrf")
+        self.assertEqual(self.app.service.store.get_web_user_by_username("alice")["display_name"], "Alice")
+
     def test_password_is_not_stored_in_plain_text(self):
         register = _Handler({"username": "alice", "displayName": "Alice", "password": "password123"})
         self.app.handle_post(register, "/api/auth/register")
@@ -329,6 +415,46 @@ class WebApplicationTest(unittest.TestCase):
         self.assertTrue(self.app.handle_post(invalid, "/api/challenges/share"))
         self.assertEqual(invalid.status, 400)
         self.assertEqual(invalid.json()["error"], "invalid_request")
+
+    def test_share_challenge_opens_unrated_gym_problem(self):
+        register = _Handler({"username": "alice", "displayName": "Alice", "password": "password123"})
+        self.app.handle_post(register, "/api/auth/register")
+        response = register.json()
+        cookie = register.header("Set-Cookie").split(";", 1)[0]
+        csrf = response["state"]["csrfToken"]
+        scope_id = -(1_000_000_000_000 + response["state"]["user"]["id"])
+        page = '<table class="problems"><tr><td><a href="/gym/105789/problem/A">Warmup</a></td></tr></table>'
+        statement = ProblemStatement(
+            "CF105789A", "热身题", "题面", "输入", "输出", [],
+            source_url="https://codeforces.com/gym/105789/problem/A",
+        )
+        with (
+            patch.object(self.app.service.cf, "fetch_problems", side_effect=RuntimeError("catalog unavailable")),
+            patch("qq_cf_bot.codeforces.fetch_codeforces_html", return_value=page),
+            patch.object(self.app.service, "fetch_statement", return_value=statement) as fetch_statement,
+        ):
+            for problem_id in ("105789A", "105789a", "https://codeforces.com/gym/105789/problem/A"):
+                with self.subTest(problem_id=problem_id):
+                    share = _Handler({"problemId": problem_id}, cookie=cookie, csrf=csrf)
+                    self.assertTrue(self.app.handle_post(share, "/api/challenges/share"))
+                    self.assertEqual(share.status, 200)
+                    active = self.app.service.get_active_problem(scope_id)
+                    self.assertEqual(active.problem.cf_id, "105789A")
+                    self.assertTrue(active.problem.is_gym)
+                    self.assertEqual(active.problem.rating, 0)
+                    self.assertFalse(active.ranked)
+                    self.assertEqual(active.problem.cf_url, statement.source_url)
+                    self.assertEqual(self.app.service.store.sent_ids(scope_id), set())
+                    self.app.service.store.clear_active_problem(scope_id)
+
+            missing = _Handler({"problemId": "105789Z"}, cookie=cookie, csrf=csrf)
+            self.assertTrue(self.app.handle_post(missing, "/api/challenges/share"))
+            self.assertEqual(missing.status, 404)
+            self.assertEqual(missing.json()["error"], "problem_not_found")
+            self.assertIsNone(self.app.service.get_active_problem(scope_id))
+
+        self.assertEqual(fetch_statement.call_count, 3)
+        self.assertTrue(fetch_statement.call_args.args[0].is_gym)
 
     def test_contest_session_keeps_problem_after_oral_ac_and_records_timeline(self):
         register = _Handler({"username": "alice", "displayName": "Alice", "password": "password123"})

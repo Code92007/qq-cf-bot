@@ -1,0 +1,48 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.join(__dirname, '../src/qq_cf_bot/web');
+const core = require(path.join(root, 'classics-core.js'));
+const data = JSON.parse(fs.readFileSync(path.join(root, 'classics-data.json'), 'utf8'));
+const nodes = core.validate(data);
+assert.equal(core.ready(nodes.get('prefix'), {}), true);
+assert.equal(core.ready(nodes.get('discount'), {}), false);
+assert.equal(core.ready(nodes.get('discount'), {'node:dijkstra': 'learning'}), false);
+assert.equal(core.ready(nodes.get('discount'), {'node:dijkstra': 'mastered'}), true);
+assert.equal(core.ready(nodes.get('weighted-interval'), {'node:binary': 'mastered', 'node:interval': 'mastered'}), false);
+assert.equal(core.ready(nodes.get('weighted-interval'), {'node:binary': 'mastered', 'node:interval': 'mastered', 'node:max-subarray': 'mastered'}), true);
+assert.equal(core.ready(nodes.get('weighted-interval'), {'node:binary': 'mastered', 'node:interval': 'mastered', 'node:max-subarray': 'new'}), false);
+const route = core.path('bounded-subarray', nodes, {});
+assert.equal(new Set(route.map(n => n.id)).size, route.length);
+assert.equal(route.at(-1).id, 'bounded-subarray');
+route.forEach((n, index) => n.prerequisites.forEach(id => assert.ok(route.findIndex(p => p.id === id) < index)));
+assert.deepEqual(core.path('prefix', nodes, {'node:prefix': 'mastered'}), []);
+const diamond = new Map([['a',{id:'a',prerequisites:[]}],['b',{id:'b',prerequisites:['a']}],['c',{id:'c',prerequisites:['a']}],['d',{id:'d',prerequisites:['b','c']}]]);
+assert.deepEqual(core.path('d', diamond, {}).map(n => n.id), ['a','b','c','d']);
+assert.equal(core.matches(nodes.get('prefix'), data, {}, {query: '1646'}), true);
+assert.equal(core.matches(nodes.get('prefix'), data, {}, {query: 'STATIC QUERIES'}), true);
+assert.equal(core.matches(nodes.get('prefix'), data, {}, {category: 'graph'}), false);
+assert.equal(core.matches(nodes.get('prefix'), data, {'node:prefix':'mastered'}, {filter:'ready'}), false);
+assert.deepEqual(core.cleanProgress(data, {'node:prefix':'mastered','node:missing':'mastered','node:binary':'done','problem:cses-1646':'done','problem:bad':'done'}), {'node:prefix':'mastered','problem:cses-1646':'done'});
+assert.deepEqual(core.cleanProgress(data, ['mastered']), {});
+assert.throws(() => core.validate({nodes:[{id:'a',prerequisites:['b']},{id:'b',prerequisites:['a']}]}), /循环/);
+assert.throws(() => core.validate({nodes:[{id:'a',prerequisites:['missing']}]}), /不存在/);
+console.log('Classics: prerequisite readiness, shared paths, progress reversal, search and untrusted storage passed');
+for (const category of data.categories) {
+  const graph = core.moduleGraph(category.id, data);
+  const ids = new Set(graph.nodes.map(n => n.id));
+  assert.equal(ids.size, graph.nodes.length);
+  const graphNodes = new Map(graph.nodes.map(n => [n.id,n]));
+  data.nodes.filter(n => n.category === category.id).forEach(n => assert.ok(ids.has(n.id)));
+  graph.nodes.forEach(n => n.prerequisites.forEach(id => assert.ok(ids.has(id), 'external prerequisite included')));
+  graph.edges.forEach(({from,to}) => {
+    assert.ok(graphNodes.get(from).level < graphNodes.get(to).level, 'edges advance one or more layers');
+    assert.ok(graphNodes.get(from).x < graphNodes.get(to).x);
+  });
+  graph.nodes.forEach(n => { assert.ok(n.x >= 0 && n.x + 202 < graph.width); assert.ok(n.y >= 0 && n.y + 64 < graph.height); });
+  for (const a of graph.nodes) for (const b of graph.nodes) if (a.id !== b.id && a.level === b.level) assert.ok(Math.abs(a.y-b.y) >= 90, 'nodes must not overlap');
+}
+const treeGraph = core.moduleGraph('tree', data);
+assert.ok(treeGraph.nodes.find(n => n.id === 'flood').external);
+assert.ok(!treeGraph.nodes.find(n => n.id === 'reroot').external);
+console.log('Classics module maps: full prerequisite closure, external modules, layer directions and node layout passed');

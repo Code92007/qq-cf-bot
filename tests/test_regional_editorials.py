@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+import zipfile
 from unittest.mock import patch
 from urllib.parse import quote, unquote
 
@@ -13,7 +14,70 @@ from qq_cf_bot.storage import SentProblemStore, _statement_to_json
 import test_webapp
 
 
+def archived_editorial_file(path):
+    repo = Path(__file__).resolve().parents[1]
+    archive = repo / 'artifacts' / 'regional-editorials-before-csp-20261208.zip'
+    with zipfile.ZipFile(archive) as z:
+        return z.read(str(path))
+
+
 class EditorialReleaseTest(unittest.TestCase):
+    def test_nanjing_independent_solutions_match_accepted_sources(self):
+        bank = RegionalEditorials()
+        catalog = json.loads((bank.root / 'regionals.json').read_text())
+        contest = next(c for c in catalog['contests'] if c['id'] == 'icpc-2026-南京')
+        self.assertEqual(bank.coverage([contest])[contest['id']], {'ready':13,'total':13})
+        text = bank.contest_markdown(contest)
+        self.assertIn('非官方', text)
+        self.assertIn('旧版验证记录。依据官方中文题面独立推导', text)
+        self.assertNotIn('对应 PDF 页码', text)
+        self.assertTrue(bank.metadata('icpc-2026-南京:L')['available'])
+        report = json.loads((bank.root / 'regional_nanjing_2026_code_validation.json').read_text())
+        for letter in 'ABCDEFGHIJKLM':
+            source = Path(__file__).resolve().parents[1] / 'solutions' / 'icpc_nanjing_2026' / (letter + '.cpp')
+            accepted = report['online'][letter]
+            self.assertEqual(accepted['verdict'], 'AC')
+            self.assertEqual(hashlib.sha256(archived_editorial_file(source.relative_to(source.parents[2]))).hexdigest(), accepted['source_sha256'])
+            content = bank.content('icpc-2026-南京:' + letter)
+            self.assertIn(source.read_text().strip(), content)
+            self.assertIn(accepted['url'], archived_editorial_file('catalog/' + bank.entries['icpc-2026-南京:' + letter]['file']).decode())
+
+    def test_other_2026_editorials_match_online_accepted_code(self):
+        bank = RegionalEditorials()
+        report = json.loads((bank.root / 'regional_2026_online_validation.json').read_text())
+        repo = Path(__file__).resolve().parents[1]
+        for city, series in [('长春', 'changchun'), ('乐山', 'leshan')]:
+            accepted = report['contests']['ccpc-2026-' + city]
+            self.assertEqual(set(accepted), set('ABCDEFGHIJKLM'))
+            for letter, record in accepted.items():
+                source = repo / 'solutions' / ('ccpc_' + series + '_2026') / (letter + '.cpp')
+                self.assertEqual(record['verdict'], 'AC')
+                self.assertEqual(hashlib.sha256(archived_editorial_file(source.relative_to(repo))).hexdigest(), record['source_sha256'])
+                pid = 'ccpc-2026-' + city + ':' + letter
+                entry = bank.entries[pid]
+                content = bank.content(pid)
+                self.assertIn(source.read_text().strip(), content)
+                self.assertIn(record['url'], archived_editorial_file('catalog/' + entry['file']).decode())
+
+    def test_three_site_first_batch_matches_online_accepted_code(self):
+        bank = RegionalEditorials()
+        report = json.loads((bank.root / 'regional_three_sites_2026_online_validation.json').read_text())
+        repo = Path(__file__).resolve().parents[1]
+        for city, series, letters in [('武汉', 'wuhan', 'ABDK'), ('成都', 'chengdu', 'DEIKM'), ('西安', 'xian', 'CHJM')]:
+            cid = 'icpc-2026-' + city
+            accepted = report['contests'][cid]
+            self.assertEqual(set(accepted), set(letters))
+            for letter, record in accepted.items():
+                source = repo / 'solutions' / ('icpc_' + series + '_2026') / (letter + '.cpp')
+                self.assertEqual(record['verdict'], 'AC')
+                self.assertEqual(hashlib.sha256(archived_editorial_file(source.relative_to(repo))).hexdigest(), record['source_sha256'])
+                pid = cid + ':' + letter
+                entry = bank.entries[pid]
+                content = bank.content(pid)
+                self.assertIn(source.read_text().strip(), content)
+                self.assertIn(record['url'], archived_editorial_file('catalog/' + entry['file']).decode())
+        self.assertGreaterEqual(report['observed_minimum_submit_interval_seconds'], 90)
+
     def test_release_is_complete_mapped_and_matches_validation(self):
         bank = RegionalEditorials()
         catalog = json.loads((bank.root / 'regionals.json').read_text())
@@ -22,19 +86,36 @@ class EditorialReleaseTest(unittest.TestCase):
         self.assertTrue({'icpc-2025-上海:'+x for x in 'ABCDEFGHIJKLM'} <= set(bank.ready()))
         for pid, entry in bank.entries.items():
             report = json.loads((bank.root / entry.get('validation_report', 'regional_editorial_validation.json')).read_text())
-            self.assertIn(pid, problems)
-            if bank.release['sources'][entry['source']].get('kind') != 'independent':
-                self.assertTrue(problems[pid]['qoj_id'])
+            self.assertTrue(problems[pid]['qoj_id'])
             content = bank.content(pid)
-            self.assertIn('## 先学什么', content)
+            self.assertEqual(entry['layout'], 'csp-v1')
+            self.assertIn('## 题意', content)
+            self.assertIn('## 题解', content)
+            file = bank.root / entry['file']
+            if 'checks_by_problem' in report:
+                check = report['checks_by_problem'][pid]
+                expected = check['content_sha256']
+                old_md = archived_editorial_file('catalog/' + entry['file'])
+                self.assertEqual(hashlib.sha256(old_md).hexdigest(), check['baseline_editorial_sha256'])
+            else:
+                check = report['checks'][pid[-1]]
+                expected = report['content_sha256'][file.name]
+            if 'source_file' in entry:
+                self.assertIn('## 代码', content)
+                source = Path(__file__).resolve().parents[1] / entry['source_file']
+                self.assertIn(source.read_text().strip(), content)
+                self.assertEqual(hashlib.sha256(source.read_bytes()).hexdigest(), check['source_sha256'])
+                if report['online_judge']:
+                    run = report['online'][pid.rsplit(':', 1)[1]]
+                    self.assertEqual(run['verdict'], 'AC')
+                    self.assertEqual(run['source_sha256'], check['source_sha256'])
             self.assertGreater(len(content), 300)
             self.assertEqual(len(entry['hints']), 3)
             self.assertTrue(all(entry['hints']))
-            file = bank.root / entry['file']
-            self.assertEqual(hashlib.sha256(file.read_bytes()).hexdigest(), report['content_sha256'][file.name])
-            self.assertTrue(report['checks'][pid[-1]]['passed'])
+            self.assertEqual(hashlib.sha256(file.read_bytes()).hexdigest(), expected)
+            self.assertTrue(check['passed'])
             self.assertIn('<h1>', bank.read(pid, 'full')['html'])
-        self.assertFalse(bank.metadata('icpc-2026-西安:A')['available'])
+        self.assertFalse(bank.metadata('ccpc-2025-重庆:A')['available'])
 
     def test_markdown_is_sanitized_without_losing_headings_and_code(self):
         value = render_editorial('# Heading\n\n<script>alert(1)</script>\n\n[bad](javascript:alert)\n\n```text\na < b\n```')
@@ -100,7 +181,8 @@ class EditorialAPITest(unittest.TestCase):
         text = handler.wfile.getvalue().decode('utf-8')
         self.assertIn('13/13',text)
         self.assertEqual(text.count('<a id="problem-'),13)
-        self.assertIn('### 先学什么',text)
+        self.assertIn('### 题意',text)
+        self.assertIn('### 题解',text)
         self.assertIn('qoj.ac/download.php?',text)
         self.assertLess(text.index('## A ·'),text.index('## M ·'))
         self.assertNotIn('password',text)
@@ -108,8 +190,26 @@ class EditorialAPITest(unittest.TestCase):
         with self.app.regionals.store.connect() as db:
             self.assertEqual(db.execute('select count(*) from regional_editorial_reads').fetchone()[0],0)
 
+    def test_shanghai_editorial_requires_a_training_session(self):
+        path = '/api/regionals/editorials.md'
+        url = path + '?contest=' + quote('icpc-2026-上海')
+        guest = test_webapp._Handler()
+        guest.path = url
+        self.app.handle_get(guest, path)
+        self.assertEqual(guest.status, 401)
+        self.assertNotIn(b'3643758', guest.wfile.getvalue())
+        cookie, csrf = self.register()
+        reader = test_webapp._Handler({}, cookie, csrf)
+        reader.path = url
+        self.app.handle_get(reader, path)
+        self.assertEqual(reader.status, 200)
+        self.assertIn(b'3643758', reader.wfile.getvalue())
+        payload = {'problemId': 'icpc-2026-上海:L', 'view': 'full'}
+        self.assertEqual(self.call('editorial', payload).status, 401)
+        self.assertEqual(self.call('editorial', payload, cookie, csrf).status, 200)
+
     def test_download_rejects_unknown_empty_and_ambiguous_contests(self):
-        for query in ('','contest=../../README','contest='+quote('icpc-2026-西安'),
+        for query in ('','contest=../../README','contest='+quote('ccpc-2025-重庆'),
                       'contest='+quote('ccpc-2026-长春')+'&contest=',
                       'contest='+quote('ccpc-2026-长春')+'&contest='+quote('ccpc-2026-长春')):
             h = test_webapp._Handler()
@@ -143,7 +243,8 @@ class EditorialAPITest(unittest.TestCase):
         h = test_webapp._Handler()
         self.app.handle_get(h,'/api/regional-catalog')
         self.assertEqual(h.json()['editorialContests']['ccpc-2026-长春'],{'ready':13,'total':13})
-        self.assertEqual(h.json()['editorialContests']['icpc-2026-西安']['ready'],0)
+        self.assertEqual(h.json()['editorialContests']['icpc-2026-西安']['ready'],
+                         sum(pid.startswith('icpc-2026-西安:') for pid in self.app.regionals.store.editorials.entries))
         self.assertNotIn('hints',json.dumps(h.json()))
 
     def test_explicit_reveal_requires_login_csrf_and_no_network(self):
@@ -184,7 +285,7 @@ class EditorialAPITest(unittest.TestCase):
 
     def test_invalid_problem_pending_source_and_invalid_levels(self):
         cookie,csrf = self.register()
-        for pid in ('../../README','icpc-2026-西安:A'):
+        for pid in ('../../README','ccpc-2025-重庆:A'):
             h = self.call('editorial',{'problemId':pid},cookie,csrf)
             self.assertEqual(h.status,404)
         for level in (0,4,'2',True,None):

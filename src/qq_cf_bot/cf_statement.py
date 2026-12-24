@@ -3,6 +3,7 @@ from __future__ import annotations
 import logging
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 from html import unescape
 from html.parser import HTMLParser
@@ -104,6 +105,28 @@ def _fetch_playwright(url: str) -> str:
         finally:
             context.close()
             browser.close()
+
+
+def gym_problems_from_codeforces_html(contest_id: int, html: str) -> List[CFProblem]:
+    table = _DOMParser().parse(html).find_first_by_class("problems")
+    if table is None:
+        raise RuntimeError(f"Codeforces Gym {contest_id} has no public problem list")
+    problems: Dict[str, CFProblem] = {}
+
+    def visit(node: "_Node") -> None:
+        if node.tag == "a":
+            path = urllib.parse.urlsplit(node.attrs.get("href") or "").path
+            match = re.fullmatch(rf"/gym/{contest_id}/problem/([A-Za-z][A-Za-z0-9]*)/?", path)
+            if match:
+                index = match.group(1).upper()
+                name = _normalize_text(node.text())
+                if name:
+                    problems[index] = CFProblem(contest_id, index, name, 0, is_gym=True)
+        for child in node.children:
+            visit(child)
+
+    visit(table)
+    return list(problems.values())
 
 
 def statement_from_codeforces_html(problem: CFProblem, html: str) -> ProblemStatement:

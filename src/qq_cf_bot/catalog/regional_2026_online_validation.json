@@ -1,0 +1,312 @@
+{
+  "year": 2026,
+  "minimum_submission_interval_seconds": 90,
+  "contests": {
+    "ccpc-2026-乐山": {
+      "C": {
+        "submission_id": 3452810,
+        "url": "https://qoj.ac/submission/3452810",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 19,
+        "memory_kb": 4192,
+        "submitted_at": "2026-11-14T09:52:33+08:00",
+        "source_sha256": "2f6a1f180b815c14d6e9930e14b8d9c3b8b5954053efd255abe46190bc68784c"
+      },
+      "D": {
+        "submission_id": 3452919,
+        "url": "https://qoj.ac/submission/3452919",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 37,
+        "memory_kb": 4160,
+        "submitted_at": "2026-11-14T10:31:02+08:00",
+        "source_sha256": "0937fe6f78a311ac773ef8b66f09ab66b21bf6416fbc472a7f28c03e13afef01"
+      },
+      "J": {
+        "submission_id": 3452934,
+        "url": "https://qoj.ac/submission/3452934",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 20,
+        "memory_kb": 4808,
+        "submitted_at": "2026-11-14T10:34:28+08:00",
+        "source_sha256": "ef62d481bf7804bad0e4bdcf13c9a8867cdd8ffc289f75d61d92f76175f3bcac"
+      },
+      "L": {
+        "submission_id": 3452945,
+        "url": "https://qoj.ac/submission/3452945",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 6,
+        "memory_kb": 12856,
+        "submitted_at": "2026-11-14T10:38:48+08:00",
+        "source_sha256": "2d34d53a6821f16f76de0403e892873714fbe83041defe6a12168f4be6a484a0"
+      },
+      "G": {
+        "submission_id": 3452949,
+        "url": "https://qoj.ac/submission/3452949",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 79,
+        "memory_kb": 13768,
+        "submitted_at": "2026-11-14T10:40:27+08:00",
+        "source_sha256": "c7328cb3ce31641584238286f75a5c46ec3119bb4bd8ad21f396fb54618e30cb"
+      },
+      "K": {
+        "submission_id": 3452958,
+        "url": "https://qoj.ac/submission/3452958",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 61,
+        "memory_kb": 11724,
+        "submitted_at": "2026-11-14T10:42:45+08:00",
+        "source_sha256": "33e529ed41f5af6b52e83bfe1f5c4530289507288ddf36be1897aee32607258f"
+      },
+      "F": {
+        "submission_id": 3452971,
+        "url": "https://qoj.ac/submission/3452971",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 183,
+        "memory_kb": 67152,
+        "submitted_at": "2026-11-14T10:45:46+08:00",
+        "source_sha256": "321e840273cdf0c93dc017a8bcf23a5deff9dcad25a128bb336c35db5b71d666"
+      },
+      "B": {
+        "submission_id": 3453001,
+        "url": "https://qoj.ac/submission/3453001",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 5116,
+        "memory_kb": 57084,
+        "submitted_at": "2026-11-14T10:52:11+08:00",
+        "source_sha256": "22369e5978d64274df73975f29ee896f840318ee4137e3606045de4eeb794d3e"
+      },
+      "E": {
+        "submission_id": 3453009,
+        "url": "https://qoj.ac/submission/3453009",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 101,
+        "memory_kb": 20092,
+        "submitted_at": "2026-11-14T10:54:01+08:00",
+        "source_sha256": "1226c1ce5bdc23132484def392b34add345c738114f6ebc5fbaa101bbea6e053"
+      },
+      "H": {
+        "submission_id": 3453041,
+        "url": "https://qoj.ac/submission/3453041",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 97,
+        "memory_kb": 19520,
+        "submitted_at": "2026-11-14T11:00:14+08:00",
+        "source_sha256": "36a77a1956da6721333856667ee77b195285a11d7632e7f37274bf8713715790"
+      },
+      "I": {
+        "submission_id": 3453051,
+        "url": "https://qoj.ac/submission/3453051",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 117,
+        "memory_kb": 4684,
+        "submitted_at": "2026-11-14T11:02:23+08:00",
+        "source_sha256": "24f01698827f47b63de36f4723ccd6bcef345cba2687b5763d54835a5a7761c6"
+      },
+      "M": {
+        "submission_id": 3453062,
+        "url": "https://qoj.ac/submission/3453062",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 412,
+        "memory_kb": 24640,
+        "submitted_at": "2026-11-14T11:04:09+08:00",
+        "source_sha256": "747d2f0ef486348b6f5f62cca4686714fd9b425df7c11f114ab1e3e4d1bc6f41"
+      },
+      "A": {
+        "submission_id": 3453201,
+        "url": "https://qoj.ac/submission/3453201",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 1335,
+        "memory_kb": 73152,
+        "submitted_at": "2026-11-14T11:30:53+08:00",
+        "source_sha256": "c14d53e9801bb87bd8e4bd2508ff58c07443aa4e122f07465a2ee34758b886d2"
+      }
+    },
+    "ccpc-2026-长春": {
+      "A": {
+        "submission_id": 3453089,
+        "url": "https://qoj.ac/submission/3453089",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 44,
+        "memory_kb": 7880,
+        "submitted_at": "2026-11-14T11:12:01+08:00",
+        "source_sha256": "2edf3190357641ae90518be80ab9fc861f7ffe9eab97f951f662da4acbe40600"
+      },
+      "B": {
+        "submission_id": 3453105,
+        "url": "https://qoj.ac/submission/3453105",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 3292,
+        "memory_kb": 9396,
+        "submitted_at": "2026-11-14T11:13:52+08:00",
+        "source_sha256": "cee4fa967697303521702feba2fa52def19c5eb9c6917fa574998e186760661f"
+      },
+      "C": {
+        "submission_id": 3453162,
+        "url": "https://qoj.ac/submission/3453162",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 8,
+        "memory_kb": 4520,
+        "submitted_at": "2026-11-14T11:24:22+08:00",
+        "source_sha256": "54cc82622aea67c3d3796f0e7455ecc049af950682e60cff1542ade0484ffa5f"
+      },
+      "D": {
+        "submission_id": 3453173,
+        "url": "https://qoj.ac/submission/3453173",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 147,
+        "memory_kb": 4244,
+        "submitted_at": "2026-11-14T11:26:01+08:00",
+        "source_sha256": "a5884b8233ea5e9e81bab85881078770ad6dd4ed08b67014d5deca60c606eb09"
+      },
+      "E": {
+        "submission_id": 3453191,
+        "url": "https://qoj.ac/submission/3453191",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 19,
+        "memory_kb": 6268,
+        "submitted_at": "2026-11-14T11:29:07+08:00",
+        "source_sha256": "58dafd42ba862065b9f3705ee0fcdf46190be1b2ab2e6d14ececbd72e0e17500"
+      },
+      "F": {
+        "submission_id": 3453217,
+        "url": "https://qoj.ac/submission/3453217",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 155,
+        "memory_kb": 5292,
+        "submitted_at": "2026-11-14T11:32:45+08:00",
+        "source_sha256": "4d2ff75eca486c57bf99766aeeaded18efd48919f9990c0612f82ad27ffb5ba2"
+      },
+      "G": {
+        "submission_id": 3453229,
+        "url": "https://qoj.ac/submission/3453229",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 59,
+        "memory_kb": 21352,
+        "submitted_at": "2026-11-14T11:34:59+08:00",
+        "source_sha256": "3536fac421417e6f3195d54f52eeb0bc40c393a3ec9dd77713a1f62b42f97bd7"
+      },
+      "H": {
+        "submission_id": 3453249,
+        "url": "https://qoj.ac/submission/3453249",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 9,
+        "memory_kb": 3876,
+        "submitted_at": "2026-11-14T11:37:18+08:00",
+        "source_sha256": "a4213c0d9517e0e571ae1e72df31ce7ae0451e59282ef723df9f5bcd8ab3e8ff"
+      },
+      "I": {
+        "submission_id": 3453256,
+        "url": "https://qoj.ac/submission/3453256",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 68,
+        "memory_kb": 6044,
+        "submitted_at": "2026-11-14T11:39:11+08:00",
+        "source_sha256": "4ed42c6d7733be5a6dd870aa4909596d804c982929ad7630ddd93e232c1f40f0"
+      },
+      "J": {
+        "submission_id": 3453273,
+        "url": "https://qoj.ac/submission/3453273",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 101,
+        "memory_kb": 10176,
+        "submitted_at": "2026-11-14T11:41:39+08:00",
+        "source_sha256": "f1487da608ced50288cf5b54bfc1508b5fbf79fe68b39b85d4c97f09c76ef5a5"
+      },
+      "K": {
+        "submission_id": 3453280,
+        "url": "https://qoj.ac/submission/3453280",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 153,
+        "memory_kb": 32348,
+        "submitted_at": "2026-11-14T11:43:56+08:00",
+        "source_sha256": "4163fd3ca9c31660f32ef66c4ba4dfb634adacfa403d775f4c93b1108c678ac9"
+      },
+      "L": {
+        "submission_id": 3453292,
+        "url": "https://qoj.ac/submission/3453292",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 13,
+        "memory_kb": 9492,
+        "submitted_at": "2026-11-14T11:46:13+08:00",
+        "source_sha256": "214d30b0176ebabf767d7feb23811ebbfe7ed446a2bc64879c6d0f65bf66c31e"
+      },
+      "M": {
+        "submission_id": 3453314,
+        "url": "https://qoj.ac/submission/3453314",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 206,
+        "memory_kb": 7680,
+        "submitted_at": "2026-11-14T11:48:43+08:00",
+        "source_sha256": "9989809ad2303a048b55fb65640a050add68003c0c48573a3bb71ea579363c7f"
+      }
+    }
+  },
+  "history": [
+    {
+      "contest": "ccpc-2026-乐山",
+      "letter": "A",
+      "submission_id": 3452996,
+      "verdict": "TL",
+      "url": "https://qoj.ac/submission/3452996",
+      "submitted_at": "2026-11-14T10:50:24+08:00",
+      "source_sha256": "47654b4b74041a621ed783b8be8eefb7d8edb0cb9a1a8aa9e102ed8a0112c369",
+      "note": "原实现超时；优化前缀阈值缓存与内存布局后重新验证。"
+    },
+    {
+      "contest": "ccpc-2026-乐山",
+      "letter": "A",
+      "submission_id": 3453035,
+      "verdict": "TL",
+      "url": "https://qoj.ac/submission/3453035",
+      "submitted_at": "2026-11-14T10:58:41+08:00",
+      "source_sha256": "e064cc2130d255326c07b4cb6085f81f84b16fb28d8627cc2e86229f09330b26",
+      "note": "仅缓存与布局优化仍超时，继续加入已确定目标状态的前缀删除。"
+    },
+    {
+      "contest": "ccpc-2026-乐山",
+      "letter": "A",
+      "submission_id": 3453081,
+      "verdict": "TL",
+      "url": "https://qoj.ac/submission/3453081",
+      "submitted_at": "2026-11-14T11:09:49+08:00",
+      "source_sha256": "dc8cf8a5098b148249c27bc93571b9020be527210d530514ff54aab5e381e41e",
+      "note": "加入已确定目标前缀删除仍超时；继续优化状态事件与预处理。"
+    },
+    {
+      "contest": "ccpc-2026-乐山",
+      "letter": "A",
+      "submission_id": 3453111,
+      "verdict": "TL",
+      "url": "https://qoj.ac/submission/3453111",
+      "submitted_at": "2026-11-14T11:15:40+08:00",
+      "source_sha256": "f5791add37ef34c7fc9e06c8e7b58498339ebedb2c3d397a0d18e0fecd80d1d9",
+      "note": "事件优化后通过前 56 个测试，Test 57 超时；进一步使用单人最短路下界提前确定状态。"
+    }
+  ]
+}

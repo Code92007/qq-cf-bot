@@ -6,14 +6,6 @@
 #wall tbody tr:nth-child(even) th,#wall tbody tr:nth-child(even) td{background-color:#fafcfc}#wall tbody th{padding-top:9px;padding-bottom:9px}.site-name{display:flex;align-items:center;gap:5px}.series-badge{flex-shrink:0}
 
 /* Classes comply with the application Content Security Policy. */
-.difficulty-legend .difficulty-unknown,.tile.difficulty-unknown{color:#69737e}
-.difficulty-legend .difficulty-brown,.tile.difficulty-brown{color:#855231}
-.difficulty-legend .difficulty-green,.tile.difficulty-green{color:#267343}
-.difficulty-legend .difficulty-cyan,.tile.difficulty-cyan{color:#167b86}
-.difficulty-legend .difficulty-blue,.tile.difficulty-blue{color:#315bbb}
-.difficulty-legend .difficulty-purple,.tile.difficulty-purple{color:#8743ac}
-.difficulty-legend .difficulty-orange,.tile.difficulty-orange{color:#b5680c}
-.difficulty-legend .difficulty-red,.tile.difficulty-red{color:#bd3444}
 
 .rating-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:-10px 0 20px}.rating-toolbar button{font-size:12px;padding:5px 10px}
 .tile{display:inline-flex;align-items:flex-start;justify-content:center;gap:4px;width:43px;height:38px;min-height:38px;padding-top:4px;line-height:16px}
@@ -58,3 +50,264 @@ th.medal-reference small { display: block; font-size: 10px; color: #718091; font
 
 .editorial-download{display:block;margin-top:5px;font-size:11px;font-weight:500;white-space:normal;text-decoration:underline;text-underline-offset:3px}
 .editorial-pending{display:block;margin-top:5px;font-size:11px;font-weight:400;color:var(--muted)}
+
+/* Both statements and editorials use the same LaTeX renderer. */
+#statementBody{line-height:1.85}
+#statementBody p{margin:1em 0}
+#statementBody h3{margin:1.7em 0 .6em}
+#statementBody pre{border-radius:7px;line-height:1.6;white-space:pre;overflow:auto;overflow-wrap:normal}
+#statementBody code{font-size:.9em}
+#statementBody table{display:block;overflow:auto;margin:1em 0}
+#statementBody th,#statementBody td{max-width:none;vertical-align:top}
+#statementBody .katex,#editorialBody .katex{font-size:1.08em}
+#statementBody .katex-display,#editorialBody .katex-display{overflow-x:auto;overflow-y:hidden;padding:.3em 0;margin:1.2em 0}
+@media(max-width:1000px){.topbar{height:auto;min-height:72px;flex-wrap:wrap;gap:12px;padding-top:14px;padding-bottom:14px}.topbar nav{order:3;flex-basis:100%;overflow-x:auto;white-space:nowrap;padding-bottom:2px}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.difficulty-legend .difficulty-unknown,.tile.difficulty-unknown{color:#69737e}
+.difficulty-legend .difficulty-gray,.tile.difficulty-gray{color:#808080}
+.difficulty-legend .difficulty-green,.tile.difficulty-green{color:#267343}
+.difficulty-legend .difficulty-cyan,.tile.difficulty-cyan{color:#167b86}
+.difficulty-legend .difficulty-blue,.tile.difficulty-blue{color:#315bbb}
+.difficulty-legend .difficulty-purple,.tile.difficulty-purple{color:#8743ac}
+.difficulty-legend .difficulty-orange,.tile.difficulty-orange{color:#ff8c00}
+.difficulty-legend .difficulty-red,.tile.difficulty-red{color:#ff0000}
+.difficulty-legend .difficulty-red-dark{color:#965c2c}.tile.difficulty-red-dark{color:#ff0000}
+.difficulty-legend .difficulty-red-legendary{color:#808080}.tile.difficulty-red-legendary{color:#ff0000}
+.difficulty-legend .difficulty-gold{color:#ffd602}.tile.difficulty-gold{color:#ff0000}
+.difficulty-legend .difficulty-unknown::before{background:transparent}
+.difficulty-legend .difficulty-red-dark::before{background:linear-gradient(90deg,#965c2c 0%,#ffdabd 50%,#965c2c 100%)}
+.difficulty-legend .difficulty-red-legendary::before{background:linear-gradient(90deg,#808080 0%,#fff 50%,#808080 100%)}
+.difficulty-legend .difficulty-gold::before{background:linear-gradient(90deg,#ffd602 0%,#fff 50%,#ffd602 100%)}
+.difficulty-legend .difficulty-note{font-weight:400}
+/* Rating fill: fixed rank color, rising from bottom to top. */
+.tile .rating-circle{background:linear-gradient(to top,currentColor 0%,currentColor var(--rating-fill,0%),transparent var(--rating-fill,0%),transparent 100%)}
+.rating-fill-0{--rating-fill:0%}
+.rating-fill-1{--rating-fill:1%}
+.rating-fill-2{--rating-fill:2%}
+.rating-fill-3{--rating-fill:3%}
+.rating-fill-4{--rating-fill:4%}
+.rating-fill-5{--rating-fill:5%}
+.rating-fill-6{--rating-fill:6%}
+.rating-fill-7{--rating-fill:7%}
+.rating-fill-8{--rating-fill:8%}
+.rating-fill-9{--rating-fill:9%}
+.rating-fill-10{--rating-fill:10%}
+.rating-fill-11{--rating-fill:11%}
+.rating-fill-12{--rating-fill:12%}
+.rating-fill-13{--rating-fill:13%}
+.rating-fill-14{--rating-fill:14%}
+.rating-fill-15{--rating-fill:15%}
+.rating-fill-16{--rating-fill:16%}
+.rating-fill-17{--rating-fill:17%}
+.rating-fill-18{--rating-fill:18%}
+.rating-fill-19{--rating-fill:19%}
+.rating-fill-20{--rating-fill:20%}
+.rating-fill-21{--rating-fill:21%}
+.rating-fill-22{--rating-fill:22%}
+.rating-fill-23{--rating-fill:23%}
+.rating-fill-24{--rating-fill:24%}
+.rating-fill-25{--rating-fill:25%}
+.rating-fill-26{--rating-fill:26%}
+.rating-fill-27{--rating-fill:27%}
+.rating-fill-28{--rating-fill:28%}
+.rating-fill-29{--rating-fill:29%}
+.rating-fill-30{--rating-fill:30%}
+.rating-fill-31{--rating-fill:31%}
+.rating-fill-32{--rating-fill:32%}
+.rating-fill-33{--rating-fill:33%}
+.rating-fill-34{--rating-fill:34%}
+.rating-fill-35{--rating-fill:35%}
+.rating-fill-36{--rating-fill:36%}
+.rating-fill-37{--rating-fill:37%}
+.rating-fill-38{--rating-fill:38%}
+.rating-fill-39{--rating-fill:39%}
+.rating-fill-40{--rating-fill:40%}
+.rating-fill-41{--rating-fill:41%}
+.rating-fill-42{--rating-fill:42%}
+.rating-fill-43{--rating-fill:43%}
+.rating-fill-44{--rating-fill:44%}
+.rating-fill-45{--rating-fill:45%}
+.rating-fill-46{--rating-fill:46%}
+.rating-fill-47{--rating-fill:47%}
+.rating-fill-48{--rating-fill:48%}
+.rating-fill-49{--rating-fill:49%}
+.rating-fill-50{--rating-fill:50%}
+.rating-fill-51{--rating-fill:51%}
+.rating-fill-52{--rating-fill:52%}
+.rating-fill-53{--rating-fill:53%}
+.rating-fill-54{--rating-fill:54%}
+.rating-fill-55{--rating-fill:55%}
+.rating-fill-56{--rating-fill:56%}
+.rating-fill-57{--rating-fill:57%}
+.rating-fill-58{--rating-fill:58%}
+.rating-fill-59{--rating-fill:59%}
+.rating-fill-60{--rating-fill:60%}
+.rating-fill-61{--rating-fill:61%}
+.rating-fill-62{--rating-fill:62%}
+.rating-fill-63{--rating-fill:63%}
+.rating-fill-64{--rating-fill:64%}
+.rating-fill-65{--rating-fill:65%}
+.rating-fill-66{--rating-fill:66%}
+.rating-fill-67{--rating-fill:67%}
+.rating-fill-68{--rating-fill:68%}
+.rating-fill-69{--rating-fill:69%}
+.rating-fill-70{--rating-fill:70%}
+.rating-fill-71{--rating-fill:71%}
+.rating-fill-72{--rating-fill:72%}
+.rating-fill-73{--rating-fill:73%}
+.rating-fill-74{--rating-fill:74%}
+.rating-fill-75{--rating-fill:75%}
+.rating-fill-76{--rating-fill:76%}
+.rating-fill-77{--rating-fill:77%}
+.rating-fill-78{--rating-fill:78%}
+.rating-fill-79{--rating-fill:79%}
+.rating-fill-80{--rating-fill:80%}
+.rating-fill-81{--rating-fill:81%}
+.rating-fill-82{--rating-fill:82%}
+.rating-fill-83{--rating-fill:83%}
+.rating-fill-84{--rating-fill:84%}
+.rating-fill-85{--rating-fill:85%}
+.rating-fill-86{--rating-fill:86%}
+.rating-fill-87{--rating-fill:87%}
+.rating-fill-88{--rating-fill:88%}
+.rating-fill-89{--rating-fill:89%}
+.rating-fill-90{--rating-fill:90%}
+.rating-fill-91{--rating-fill:91%}
+.rating-fill-92{--rating-fill:92%}
+.rating-fill-93{--rating-fill:93%}
+.rating-fill-94{--rating-fill:94%}
+.rating-fill-95{--rating-fill:95%}
+.rating-fill-96{--rating-fill:96%}
+.rating-fill-97{--rating-fill:97%}
+.rating-fill-98{--rating-fill:98%}
+.rating-fill-99{--rating-fill:99%}
+.rating-fill-100{--rating-fill:100%}
+
+/* Metallic tiers keep red labels and fill with copper/silver from below. */
+.tile.difficulty-red-dark .rating-circle,.tile.difficulty-red-legendary .rating-circle,.tile.difficulty-gold .rating-circle{position:relative;overflow:hidden;background:transparent}
+.tile.difficulty-red-dark .rating-circle{border-color:#965c2c;--rating-metal:linear-gradient(90deg,#965c2c 0%,#ffdabd 50%,#965c2c 100%)}
+.tile.difficulty-red-legendary .rating-circle{border-color:#808080;--rating-metal:linear-gradient(90deg,#808080 0%,#fff 50%,#808080 100%)}
+.tile.difficulty-red-dark .rating-circle::before,.tile.difficulty-red-legendary .rating-circle::before,.tile.difficulty-gold .rating-circle::before{content:"";position:absolute;left:0;bottom:0;width:100%;height:var(--rating-fill,0%);background:var(--rating-metal)}
+
+.tile.difficulty-gold .rating-circle{border-color:#ffd602;--rating-metal:linear-gradient(90deg,#ffd602 0%,#fff 50%,#ffd602 100%)}
+
+/* Every legend tier has a matching circle; notes start on their own line. */
+.difficulty-legend > span:not(.difficulty-note){display:inline-block;white-space:nowrap;font-size:11px}
+.difficulty-legend :where(span:not(.difficulty-note))::before{content:"";display:inline-block;width:11px;height:11px;box-sizing:border-box;margin-right:4px;vertical-align:-1px;border:1.5px solid currentColor;border-radius:50%;background:currentColor}
+.difficulty-legend .difficulty-unknown::before{background:transparent}
+.difficulty-legend .difficulty-red-dark::before{background:linear-gradient(90deg,#965c2c 0%,#ffdabd 50%,#965c2c 100%)}
+.difficulty-legend .difficulty-red-legendary::before{background:linear-gradient(90deg,#808080 0%,#fff 50%,#808080 100%)}
+.difficulty-legend .difficulty-gold::before{background:linear-gradient(90deg,#ffd602 0%,#fff 50%,#ffd602 100%)}
+.difficulty-legend .difficulty-note{font-weight:400}
+
+
+/* Show every contest row without a nested vertical scrollbar. */
+.regional-wall-wrap{max-height:none;overflow-x:auto}
+#wall th,#wall td{padding:4px 3px}
+#wall th:first-child,#wall td:first-child{padding:6px 12px;min-width:200px}
+#wall .medal-reference{padding:5px 8px;line-height:1.3}
+#wall .medal-grid{gap:1px 6px}
+#wall .progress-cell{min-width:100px}
+#wall .editorial-download,#wall .editorial-pending{margin-top:3px}
+@media(max-width:850px){
+  #wall th:first-child,#wall td:first-child{min-width:155px;padding:6px 8px}
+  #wall .progress-cell{min-width:95px}
+}
+
+/* Keep single-select menus in the page's anchored top layer, not an OS window. */
+@supports (appearance: base-select) and selector(::picker(select)) {
+  select:not([multiple]):not([size]), select:not([multiple])[size="1"] {
+    appearance: base-select;
+  }
+  select:not([multiple]):not([size])::picker(select), select:not([multiple])[size="1"]::picker(select) {
+    appearance: base-select;
+    font: inherit;
+    color: var(--ink, #202b38);
+    background: #fff;
+    border: 1px solid #d6dfe4;
+    border-radius: 7px;
+    box-shadow: 0 8px 24px #17211d24;
+    padding: 4px;
+    max-block-size: min(20rem, 70dvh);
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  select:not([multiple]):is(:not([size]), [size="1"]) option {
+    padding: 7px 10px;
+    border-radius: 4px;
+  }
+  select:not([multiple]):is(:not([size]), [size="1"]) option:checked {
+    color: var(--accent, #226b54);
+    background: #eaf3ef;
+  }
+  select:not([multiple]):is(:not([size]), [size="1"]) option:hover, select:not([multiple]):is(:not([size]), [size="1"]) option:focus {
+    background: #eff5f2;
+  }
+}
+
+/* Share the available desktop width across every problem, including column 14. */
+@media (min-width: 850px) {
+  #wall { width: 100%; table-layout: fixed; }
+  #wall .contest-column { width: clamp(155px, 16vw, 200px); }
+  #wall .medal-column { width: clamp(170px, 17vw, 224px); }
+  #wall .progress-column { width: clamp(72px, 8vw, 100px); }
+  #wall th, #wall td { min-width: 0; padding: 4px 2px; }
+  #wall th:first-child, #wall td:first-child {
+    min-width: 0; max-width: none; padding: 6px 8px;
+    white-space: normal; overflow-wrap: anywhere;
+  }
+  #wall .medal-reference {
+    min-width: 0; padding: 5px 6px; white-space: normal;
+  }
+  #wall .medal-grid {
+    grid-template-columns: 14px minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1px 4px;
+  }
+  #wall .medal-grid > span { white-space: nowrap; }
+  #wall .progress-cell { min-width: 0; white-space: normal; }
+  #wall .tile {
+    width: 100%; max-width: 43px; min-width: 0; gap: 2px;
+    font-size: clamp(11px, 1vw, 13px);
+  }
+  #wall .tile .rating-circle {
+    width: clamp(7px, .7vw, 9px); height: clamp(7px, .7vw, 9px);
+  }
+  #wall .tile .tile-rating { font-size: clamp(9px, .8vw, 10px); }
+}
+
+/* On narrow screens, keep all problems readable by wrapping each contest. */
+@media (max-width: 849px) {
+  #wall { display: block; width: 100%; white-space: normal; }
+  #wall colgroup, #wall thead { display: none; }
+  #wall tbody { display: grid; gap: 12px; }
+  #wall tbody tr {
+    display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+    background: #fff; border-bottom: 1px solid var(--line);
+  }
+  #wall th, #wall td {
+    position: static; min-width: 0; max-width: none; width: auto;
+    padding: 5px 2px; border-right: 0; text-align: center;
+  }
+  #wall th:first-child, #wall td:first-child {
+    grid-column: 1 / -1; min-width: 0; max-width: none;
+    padding: 8px; text-align: left; white-space: normal;
+  }
+  #wall .medal-reference, #wall .progress-cell {
+    grid-column: 1 / -1; min-width: 0; padding: 6px 8px;
+  }
+  #wall .medal-grid { grid-template-columns: 16px minmax(0, 1fr) minmax(0, 1fr); }
+  #wall .tile { width: 100%; max-width: 43px; min-width: 0; }
+}

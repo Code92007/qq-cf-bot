@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from qq_cf_bot.core import ChallengeError
-from qq_cf_bot.regional import RegionalStore
+from qq_cf_bot.regional import RegionalStore, normalize_record
 from qq_cf_bot.regional_qoj import QojPlugin
 from qq_cf_bot.storage import SentProblemStore
 
@@ -75,3 +75,56 @@ class QojPluginTest(unittest.TestCase):
         self.assertFalse(self.store.progress(1)[self.pid]['code'])
         with self.assertRaises(ChallengeError):self.upload('bad-token')
         with self.assertRaises(ValueError):self.plugin.authorize(1,'../../alice')
+
+    def test_historical_validation_is_excluded_without_resync_or_deletion(self):
+        pid = self.store.aliases['qoj:24854']
+        record = normalize_record({'platform': 'qoj', 'handle': 'Yzm007',
+                                   'problem_id': '24854', 'submission_id': 3452272,
+                                   'verdict': 'AC', 'submitted_at': 1790000000})
+        self.store.add_evidence(1, 'qoj-plugin:Yzm007', [record])
+        self.store.add_evidence(1, 'import:old-copy', [record])
+        self.store.save_draft(1, pid, '这是我自己的思路', 0)
+        restarted = RegionalStore(self.store.path)
+        progress = restarted.progress(1)[pid]
+        self.assertFalse(progress['code'])
+        self.assertFalse(progress['attempted'])
+        self.assertEqual(progress['verdict'], '')
+        self.assertTrue(progress['validation'])
+        detail = restarted.detail(1, pid)
+        self.assertEqual(detail['draft']['body'], '这是我自己的思路')
+        self.assertEqual(len(detail['evidence']), 2)
+        self.assertTrue(all(r['purpose'] == 'editorial_validation' and
+                            not r['countsTowardProgress'] and r['submissionId'] == '3452272'
+                            for r in detail['evidence']))
+        self.assertFalse(restarted.progress(2)[pid]['code'])
+
+    def test_repeated_sync_and_later_personal_runs_remain_distinct(self):
+        token = self.plugin.authorize(1, 'Yzm007')['token']
+        pid = self.store.aliases['qoj:24854']
+
+        def upload(sid, result):
+            self.plugin.upload('Bearer ' + token, {'uid': 'Yzm007', 'records': [{
+                'id': sid, 'problemId': '24854', 'submitter': 'Yzm007',
+                'submittedAt': 1790000000, 'verdict': result}]})
+
+        upload('3452272', 'Accepted')
+        upload('3452272', '100 ✓')
+        self.assertFalse(self.store.progress(1)[pid]['code'])
+        upload('99999999', 'Wrong Answer')
+        progress = self.store.progress(1)[pid]
+        self.assertFalse(progress['code'])
+        self.assertTrue(progress['attempted'])
+        self.assertEqual(progress['verdict'], 'WA')
+        upload('99999999', 'Accepted')
+        upload('3452272', 'Accepted')
+        self.assertTrue(self.store.progress(1)[pid]['code'])
+        evidence = self.store.detail(1, pid)['evidence']
+        self.assertEqual(sum(r['countsTowardProgress'] for r in evidence), 1)
+
+    def test_equal_run_number_on_another_platform_is_personal_progress(self):
+        pid = self.store.aliases['qoj:24854']
+        key = next(k for k in self.store.problems[pid]['aliases'] if k.startswith('qoj:'))
+        record = normalize_record({'platform': 'vjudge', 'problem_id': 'QOJ-' + key[4:],
+                                   'submission_id': 3452272, 'handle': 'Yzm007', 'verdict': 'AC'})
+        self.store.add_evidence(1, 'binding:1', [record])
+        self.assertTrue(self.store.progress(1)[pid]['code'])

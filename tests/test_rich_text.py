@@ -33,3 +33,10 @@ class RichTextTest(unittest.TestCase):
         self.assertIn(r"$\sum_{i=1}^n a_i$", result)
         self.assertIn(r"\[a_{i+1} \le b_i\]", result)
         self.assertIn("<code>$a_i$ &lt; b", result)
+
+    def test_cached_assets_remain_local_while_qoj_relative_links_are_resolved(self):
+        result = render_markdown('![原图](/statement-xiamen-2026-page-25.png)\n\n[原页](/statement-xiamen-2026-L.pdf)\n\n[附件](../download)\n\n[越界](/statement-../private.txt)', source_url='https://qoj.ac/contest/4922/problem/27932', allow_images=True)
+        self.assertIn('src="/statement-xiamen-2026-page-25.png"', result)
+        self.assertIn('href="/statement-xiamen-2026-L.pdf"', result)
+        self.assertIn('href="https://qoj.ac/contest/4922/download"', result)
+        self.assertNotIn('href="/statement-../private.txt"', result)

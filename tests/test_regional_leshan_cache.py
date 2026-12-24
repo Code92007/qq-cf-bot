@@ -35,9 +35,9 @@ class LeshanScreenshotCacheTest(unittest.TestCase):
                 ids.add(p.cf_id)
                 self.assertTrue(statement.description)
                 self.assertEqual(RegionalStore(db).cached_statement(pid), statement)
-                if letter not in 'AD':
-                    self.assertEqual(store.problem(pid)['aliases'], [])
-                    self.assertNotIn('qoj_id', store.problem(pid))
+                qid = 24841 + ord(letter) - ord('A')
+                self.assertEqual(store.problem(pid)['qoj_id'], qid)
+                self.assertEqual(store.problem(pid)['aliases'], [f'qoj:{qid}', 'regional:' + pid])
             self.assertEqual(len(ids), 13)
             app.qoj_statement.assert_not_called()
             app.service.fetch_statement.assert_not_called()
@@ -85,20 +85,21 @@ class LeshanScreenshotCacheTest(unittest.TestCase):
             result = bank.read(CID + ':' + letter, 'full')
             self.assertEqual(result['source']['kind'], 'independent')
             self.assertEqual(result['pages'], [])
-            self.assertIn('独立推导', result['html'])
-            self.assertIn('<pre><code>#include ', result['html'])
+            self.assertIn('<h2>题解</h2>', result['html'])
+            self.assertIn('#include&lt;bits/stdc++.h&gt;', result['html'])
             self.assertIn('int main()', result['html'])
         rendered = bank.read(CID + ':G', 'full')['html']
         self.assertIn(r'\mathbf{1}_{a_i+a_{i+1}\le g}', rendered)
         self.assertNotIn('<em>', rendered)
-        self.assertIn('<h2>矩阵乘积统计方案</h2>', rendered)
+        self.assertIn('<strong>矩阵乘积统计方案</strong>', rendered)
         catalog = json.loads((ROOT / 'catalog/regionals.json').read_text())
         contest = next(c for c in catalog['contests'] if c['id'] == CID)
         text = bank.contest_markdown(contest)
         self.assertIn('13/13', text)
         self.assertNotIn('对应 PDF 页码', text)
         self.assertEqual(text.count('```cpp\n'), 13)
-        self.assertIn('尚无 QOJ 在线评测结果', text)
+        self.assertIn('按题面独立推导', text)
+        self.assertNotIn('尚无 QOJ 在线评测结果', text)
 
 
 if __name__ == '__main__':

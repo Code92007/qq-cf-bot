@@ -20,6 +20,7 @@ def render_markdown(source, *, source_url="", allow_images=False, allow_html=Tru
         def handle_starttag(self, tag, attrs):
             if source_url:
                 attrs = [(name, urljoin(source_url, value) if value and
+                          not re.fullmatch(r"/statement-[A-Za-z0-9_.-]+\.(?:png|jpe?g|pdf)", value) and
                           ((tag == "img" and name == "src") or (tag == "a" and name == "href"))
                           else value) for name, value in attrs]
             super().handle_starttag(tag, attrs)

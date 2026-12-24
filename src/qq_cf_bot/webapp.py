@@ -63,11 +63,23 @@ class WebApplication:
         self.iceberg = IcebergAchievements(self)
         from .personal_lists import PersonalLists
         self.personal_lists = PersonalLists(self)
+        from .factory import EditorialFactory
+        self.factory = EditorialFactory(self)
+        from .rankings import SiteRankings
+        self.rankings = SiteRankings(self)
+        from .classics import ClassicProblems
+        self.classics = ClassicProblems(self)
 
     def handle_get(self, handler, path: str) -> bool:
         if not self.config.web_enabled:
             return False
         try:
+            if path in {"/classics", "/classics/"}:
+                self._static(handler, "classics.html", "text/html; charset=utf-8", no_cache=True)
+                return True
+            if path == "/api/classics/progress":
+                self._json(handler, self.classics.state(self._require_session(handler)))
+                return True
             if path in {"/unfinished", "/unfinished/"}:
                 self._static(handler, "unfinished.html", "text/html; charset=utf-8", no_cache=True)
                 return True
@@ -76,6 +88,22 @@ class WebApplication:
                 query = {key: values[0] for key, values in parse_qs(urlsplit(getattr(handler, "path", "")).query).items()}
                 result = (self.unfinished.listing(session, query) if path == "/api/unfinished"
                           else self.unfinished.entry(int(session["user_id"]), query.get("id", "")))
+                self._json(handler, result)
+                return True
+            if path in {"/rankings", "/rankings/"}:
+                self._static(handler, "rankings.html", "text/html; charset=utf-8", no_cache=True)
+                return True
+            if path == "/api/rankings":
+                self._json(handler, self.rankings.state())
+                return True
+            if path in {"/factory", "/factory/"}:
+                self._static(handler, "factory.html", "text/html; charset=utf-8", no_cache=True)
+                return True
+            if path == "/api/factory" or path.startswith("/api/factory/"):
+                session = self._require_session(handler)
+                user = int(session["user_id"])
+                query = parse_qs(urlsplit(getattr(handler, "path", "")).query)
+                result = self.factory.state(user) if path == "/api/factory" else self.factory.get(user, path.rsplit("/", 1)[-1], query.get("id", [""])[0])
                 self._json(handler, result)
                 return True
             if path.startswith("/vendor/katex/"):
@@ -128,6 +156,8 @@ class WebApplication:
                 contest = next((c for c in self.regionals.store.contests if ids == [c['id']]), None)
                 if contest is None:
                     raise ChallengeError('contest_not_found', '比赛不存在。', 404)
+                if contest['id'] == 'icpc-2026-上海':
+                    self._require_session(handler)
                 body = self.regionals.store.editorials.contest_markdown(contest).encode('utf-8')
                 filename = quote(contest['id'] + '-题解.md', safe='')
                 handler.send_response(200)
@@ -160,9 +190,46 @@ class WebApplication:
             if path in {"/", "/index.html"}:
                 self._static(handler, "index.html", "text/html; charset=utf-8", no_cache=True)
                 return True
+            if re.fullmatch(r"/statement-(?:xiamen|shanghai)-2026-(?:[A-M]\.pdf|page-[0-9]{2}\.png)", path):
+                filename = path[1:]
+                login_required = filename.startswith("statement-shanghai-")
+                if login_required:
+                    self._require_session(handler)
+                if (self.static_dir / filename).is_file():
+                    content_type = "application/pdf" if filename.endswith(".pdf") else "image/png"
+                    self._static(handler, filename, content_type, no_cache=login_required)
+                    return True
             static_files = {
+                "/classics.js": ("classics.js", "text/javascript; charset=utf-8"),
+                "/classics-core.js": ("classics-core.js", "text/javascript; charset=utf-8"),
+                "/classics-base.css": ("classics-base.css", "text/css; charset=utf-8"),
+                "/classics.css": ("classics.css", "text/css; charset=utf-8"),
+                "/classics-data.json": ("classics-data.json", "application/json; charset=utf-8"),
+                "/statement-nov17-2026-problem_25335_1.png": ("statement-nov17-2026-problem_25335_1.png", "image/png"),
+                "/statement-nov17-2026-problem_25336_1.png": ("statement-nov17-2026-problem_25336_1.png", "image/png"),
+                "/statement-nov17-2026-problem_25336_2.png": ("statement-nov17-2026-problem_25336_2.png", "image/png"),
+                "/statement-nov17-2026-problem_25340_1.png": ("statement-nov17-2026-problem_25340_1.png", "image/png"),
+                "/statement-nov17-2026-problem_25340_2.png": ("statement-nov17-2026-problem_25340_2.png", "image/png"),
+                "/statement-nov17-2026-problem_25341_1.png": ("statement-nov17-2026-problem_25341_1.png", "image/png"),
+                "/statement-nov17-2026-problem_25341_2.png": ("statement-nov17-2026-problem_25341_2.png", "image/png"),
+                "/statement-nov17-2026-problem_25341_3.png": ("statement-nov17-2026-problem_25341_3.png", "image/png"),
+                "/statement-nov17-2026-problem_25405_1.png": ("statement-nov17-2026-problem_25405_1.png", "image/png"),
+                "/statement-nov17-2026-problem_25414_3.png": ("statement-nov17-2026-problem_25414_3.png", "image/png"),
+                "/statement-nov17-2026-problem_25415_1.png": ("statement-nov17-2026-problem_25415_1.png", "image/png"),
+                "/statement-nov17-2026-problem_25415_2.png": ("statement-nov17-2026-problem_25415_2.png", "image/png"),
+                "/statement-nov17-2026-problem_25415_3.png": ("statement-nov17-2026-problem_25415_3.png", "image/png"),
+                "/statement-nanjing-2026-problem_24854_1.jpg": ("statement-nanjing-2026-problem_24854_1.jpg", "image/jpeg"),
+                "/statement-nanjing-2026-problem_24859_1.jpg": ("statement-nanjing-2026-problem_24859_1.jpg", "image/jpeg"),
+                "/statement-nanjing-2026-problem_24866_1.png": ("statement-nanjing-2026-problem_24866_1.png", "image/png"),
                 "/unfinished.js": ("unfinished.js", "text/javascript; charset=utf-8"),
                 "/unfinished.css": ("unfinished.css", "text/css; charset=utf-8"),
+                "/statement-leshan-2026-e-path.png": ("statement-leshan-2026-e-path.png", "image/png"),
+                "/statement-leshan-2026-k-hull.png": ("statement-leshan-2026-k-hull.png", "image/png"),
+                "/rankings.js": ("rankings.js", "text/javascript; charset=utf-8"),
+                "/rankings.css": ("rankings.css", "text/css; charset=utf-8"),
+                "/factory.js": ("factory.js", "text/javascript; charset=utf-8"),
+                "/factory.css": ("factory.css", "text/css; charset=utf-8"),
+                "/factory-document.css": ("factory-document.css", "text/css; charset=utf-8"),
                 "/lists.js": ("lists.js", "text/javascript; charset=utf-8"),
                 "/lists.css": ("lists.css", "text/css; charset=utf-8"),
                 "/iceberg.js": ("iceberg.js", "text/javascript; charset=utf-8"),
@@ -179,8 +246,6 @@ class WebApplication:
                 "/statement-wuhan-2026-a.png": ("statement-wuhan-2026-a.png", "image/png"),
                 "/statement-wuhan-2026-e-interaction.png": ("statement-wuhan-2026-e-interaction.png", "image/png"),
                 "/statement-wuhan-2026-l-interaction.png": ("statement-wuhan-2026-l-interaction.png", "image/png"),
-                "/statement-leshan-2026-e-path.png": ("statement-leshan-2026-e-path.png", "image/png"),
-                "/statement-leshan-2026-k-hull.png": ("statement-leshan-2026-k-hull.png", "image/png"),
                 "/app.js": ("app.js", "text/javascript; charset=utf-8"),
                 "/styles.css": ("styles.css", "text/css; charset=utf-8"),
             }
@@ -197,7 +262,7 @@ class WebApplication:
         if not self.config.web_enabled or not path.startswith("/api/"):
             return False
         try:
-            payload = self._read_json(handler, max_bytes=1_000_000 if path == "/api/unfinished/save" else None)
+            payload = self._read_json(handler, max_bytes=(8_800_000 if path == "/api/factory/generate" else 1_000_000) if path.startswith("/api/factory/") else (1_000_000 if path == "/api/unfinished/save" else None))
             if path == "/api/regional-qoj/import":
                 self._json(handler, self.regionals.qoj.upload(handler.headers.get("Authorization", ""), payload))
                 return True
@@ -214,11 +279,31 @@ class WebApplication:
                 self._logout(handler)
                 return True
 
+            if path == "/api/factory/export":
+                format = payload.get("format")
+                data = self.factory.export(payload.get("markdown"), format)
+                filename = quote(str(payload.get("title") or "题解")[:120], safe="")
+                handler.send_response(200)
+                self._security_headers(handler)
+                handler.send_header("Content-Type", "application/pdf" if format == "pdf" else "image/png")
+                handler.send_header("Content-Disposition", f"attachment; filename=editorial.{format}; filename*=UTF-8''{filename}.{format}")
+                handler.send_header("Cache-Control", "no-store")
+                handler.send_header("Content-Length", str(len(data)))
+                handler.end_headers()
+                handler.wfile.write(data)
+                return True
+
             lock = self._user_lock(session["user_id"])
             if not lock.acquire(blocking=False):
                 raise ChallengeError("operation_in_progress", "上一个操作还在处理中。", 409)
             try:
-                if path == "/api/iceberg/link":
+                if path == "/api/account/display-name":
+                    self._rename(handler, session, payload)
+                elif path == "/api/classics/progress":
+                    self._json(handler, self.classics.update(session, payload))
+                elif path.startswith("/api/factory/"):
+                    self._json(handler, self.factory.post(int(session["user_id"]), path.rsplit("/", 1)[-1], payload))
+                elif path == "/api/iceberg/link":
                     self._json(handler, self.iceberg.link(session, payload))
                 elif path.startswith("/api/lists/"):
                     self._json(handler, self.personal_lists.post(int(session["user_id"]), path.rsplit("/", 1)[-1], payload))
@@ -272,18 +357,27 @@ class WebApplication:
         if not self.config.web_registration_enabled:
             raise ChallengeError("registration_disabled", "当前已关闭新用户注册。", 403)
         username = str(payload.get("username") or "").strip().lower()
-        display_name = str(payload.get("displayName") or "").strip()
+        display_name = _display_name(payload.get("displayName"))
         password = str(payload.get("password") or "")
         if not _USERNAME_RE.fullmatch(username):
             raise ValueError("用户名需为 3-24 位字母、数字、下划线或短横线。")
-        if not display_name or len(display_name) > 32 or any(ord(char) < 32 for char in display_name):
-            raise ValueError("显示名需为 1-32 个可见字符。")
         _validate_password(password)
         try:
             user = self.service.store.create_web_user(username, display_name, _hash_password(password))
         except ValueError as exc:
             raise ChallengeError("username_taken", "这个用户名已经被使用。", 409) from exc
         self._create_session_response(handler, user, status=201)
+
+    def _rename(self, handler, session: dict, payload: dict) -> None:
+        display_name = _display_name(payload.get("displayName"))
+        if not self.service.store.update_web_user_display_name(
+            int(session["user_id"]), display_name, leaderboard_id=_WEB_LEADERBOARD_ID
+        ):
+            raise ChallengeError("authentication_required", "请先登录。", 401)
+        session = {**session, "display_name": display_name}
+        self.rankings.invalidate()
+        self._json(handler, {"ok": True, "state": self._state(session)})
+
 
     def _login(self, handler, payload: dict) -> None:
         username = str(payload.get("username") or "").strip().lower()
@@ -886,7 +980,7 @@ class WebApplication:
         morsel = cookie.get(_SESSION_COOKIE)
         return morsel.value if morsel else ""
 
-    def _read_json(self, handler, max_bytes: Optional[int] = None) -> dict:
+    def _read_json(self, handler, max_bytes=None) -> dict:
         raw_length = handler.headers.get("Content-Length") or "0"
         try:
             length = int(raw_length)
@@ -950,8 +1044,10 @@ class WebApplication:
         handler.send_header("X-Content-Type-Options", "nosniff")
         handler.send_header("X-Frame-Options", "DENY")
         handler.send_header("Referrer-Policy", "strict-origin-when-cross-origin")
-        if urlsplit(getattr(handler, "path", "")).path.rstrip("/") == "/regionals":
-            handler.send_header("Content-Security-Policy", "default-src 'self'; img-src 'self' https: http:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
+        page = urlsplit(getattr(handler, "path", "")).path.rstrip("/")
+        if page in {"/factory", "/regionals"}:
+            images = "'self' data: blob:" if page == "/factory" else "'self' https: http:"
+            handler.send_header("Content-Security-Policy", f"default-src 'self'; img-src {images}; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
             return
         handler.send_header(
             "Content-Security-Policy",
@@ -1060,6 +1156,16 @@ def _assistance_unlock_seconds(control: dict) -> tuple[int, ...]:
         max(0, int(control["tag_unlock_minutes"])) * 60,
         *((first_hint + index * interval) * 60 for index in range(hint_count)),
     )
+
+
+def _display_name(value: Any) -> str:
+    if not isinstance(value, str):
+        raise ValueError("显示名需为 1-32 个可见字符。")
+    name = value.strip()
+    if not name or len(name) > 32 or any(ord(char) < 32 or 127 <= ord(char) <= 159 for char in name):
+        raise ValueError("显示名需为 1-32 个可见字符。")
+    return name
+
 
 
 def _validate_password(password: str) -> None:
@@ -1303,4 +1409,4 @@ class _HTMLSanitizer(HTMLParser):
 
 
 def _safe_url(value: str) -> bool:
-    return urlsplit(value).scheme.lower() in {"http", "https"}
+    return bool(re.fullmatch(r"/statement-[A-Za-z0-9_.-]+\.(?:png|jpe?g|pdf)", value)) or urlsplit(value).scheme.lower() in {"http", "https"}

@@ -1,0 +1,299 @@
+{
+  "contest_id": "icpc-2026-沈阳",
+  "generated_at": "2026-11-17T12:59:11.380374+00:00",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "xhigh",
+  "official": false,
+  "online_judge": false,
+  "checks": {
+    "A": {
+      "sha256": "fb9f3d15a9c018970a28db3f661a49bf4ae0cb3aa782c08bbdd2121854b18bea",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 500,
+        "method": "Enumerate every m and sorted divisor index sequence directly for n=2..501."
+      }
+    },
+    "B": {
+      "sha256": "cbd112585069f46faad855995da5b7e4f6f103d8b96fe06badfea07ccc353fa8",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 80,
+        "method": "Enumerate connected vertex subsets and their independent-set parity; BFS all edge-coverage masks for exact optimum and validate every output set."
+      }
+    },
+    "C": {
+      "sha256": "882d35df360b8ab990abdee854333d656c11f6ad5d02f8fb47a133ae8fc927c0",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 1200,
+        "method": "Full DP over all ordered LRU cache states with separate direct, cache-hit and cache-miss transitions."
+      }
+    },
+    "D": {
+      "sha256": "7e26866bfc5cc448c7f6f80ae5896b5111381c7d8f07f8b07311e3f91d4b11a5",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 1296,
+        "method": "Enumerate all permutations through n=8 and every a,b,k, taking the lexicographically largest valid permutation."
+      }
+    },
+    "E": {
+      "sha256": "8fcb91799cf1f94726043b23bbd464b2fd395ffd3cee0dfe1b7499cebe82c3a7",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 55,
+        "method": "Exact finite-state expectation DP over every remaining blank/prize ticket count and current level, for n<=4 small pools."
+      },
+      "capacity": {
+        "passed": true,
+        "seconds": 0.733,
+        "input": "1\n50\n0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3000\n",
+        "memory_limit_bytes": 1073741824,
+        "scope": "One maximum-scale runtime check on local validation host; not an online judge time-limit guarantee."
+      }
+    },
+    "F": {
+      "sha256": "0eb1e7a96d7c46d89fecda273a96819930acae3124260834815bc21c7f6b0049",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 350,
+        "method": "Exact subset-partition DP; directly compute each operation cost from all selected-pair differences and their mex."
+      }
+    },
+    "G": {
+      "sha256": "116d59bea1070bb455eb3345a6e4c37a4778e21eb5f7b2ca558c6531cf0a6df9",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 120,
+        "method": "Exact rational polygon clipping over convex hulls of every (n-k+1)-point subset; additionally enumerate all Hamiltonian cycles at 25 maximizing interior points through n=7."
+      },
+      "capacity": {
+        "passed": true,
+        "seconds": 1.075,
+        "input_bytes": 17777,
+        "input_description": "2000 no-three-collinear modular parabola points modulo prime 2003",
+        "memory_limit_bytes": 1073741824,
+        "scope": "One maximum-scale runtime check on local validation host; not an online judge time-limit guarantee."
+      }
+    },
+    "H": {
+      "sha256": "4e2209000a9d99171598acc3ffdecff0c108a49ee4112a0d3d0b8aaede527436",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 100,
+        "method": "Check every given rook, region 4-connectivity and row/column convexity; enumerate all n! placements to prove uniqueness for each generated board."
+      }
+    },
+    "I": {
+      "sha256": "5cf1c8fc5d7cba9e76eae3efa048867d2f549cd13e631cf3803d2c370001cf11",
+      "status": "solved",
+      "compiled": true,
+      "samples": [],
+      "passed": true,
+      "scope": "Compiled and checked against an exact rational local interactor, with minimax opponents on small games; no online judge.",
+      "interactive": {
+        "passed": true,
+        "games": 349,
+        "exact_minimax_games": 169,
+        "checks": [
+          "correct role on exhaustive small game trees",
+          "legal increasing current indices",
+          "exact Fraction arithmetic to final result",
+          "minimax or random opponent",
+          "flush and protocol synchronization",
+          "immediate termination on -1"
+        ]
+      }
+    },
+    "J": {
+      "sha256": "48fd78cf49d1237b51ab5074d977202875076e01854f8ad5f42f16016ef4f100",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 3000,
+        "method": "Enumerate every bit-priority permutation through m=5 and calculate actual ranks; K uses the equivalence closure of elements sharing a rank across these orders."
+      }
+    },
+    "L": {
+      "sha256": "6f425b1a6eb1b44a96ea49708d62efce3cc6e682a0a8622adcc80baf6ecaa843",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 1000,
+        "method": "Directly inspect every substring after each proposed append; deletions remove the last accepted character."
+      }
+    },
+    "M": {
+      "sha256": "872e450585a2af21987c04c468256d8e59e6605d1715c5394a756259256c5711",
+      "status": "solved",
+      "compiled": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true,
+          "got": null,
+          "expected": null,
+          "returncode": 0
+        }
+      ],
+      "passed": true,
+      "scope": "compilation and supplied sample outputs only; no online judge",
+      "oracle": {
+        "passed": true,
+        "cases": 1000,
+        "method": "Directly inspect every substring after each proposed append; deletions remove the last accepted character."
+      },
+      "capacity": {
+        "passed": true,
+        "seconds": 0.361,
+        "input_bytes": 300003,
+        "input_description": "300000 seeded mixed lowercase/deletion operations",
+        "memory_limit_bytes": 1073741824,
+        "scope": "One maximum-scale runtime check on local validation host; not an online judge time-limit guarantee."
+      }
+    }
+  },
+  "content_sha256": {
+    "icpc-shenyang-A.md": "344fb160d2242f8dfb247005417fdcc61e5e4fc7d44d980248cf21559fd17486",
+    "icpc-shenyang-B.md": "c7f71d81e8acf3833d017817c658de4412ef0a06eafeec09d76e217f41d03d14",
+    "icpc-shenyang-C.md": "d31c5ed35b1755dc657794e7b0fdc5aff19bbb86383acd824e396d4834c7f6ba",
+    "icpc-shenyang-D.md": "4bae03045f9d010ad7c5b0298adc17f97eee184244f2f752fc24e97b9360e7f7",
+    "icpc-shenyang-E.md": "2f589d6b4401d5a894f684547e66672b8f858effa5ffe2a80222b2a405a86f63",
+    "icpc-shenyang-F.md": "a04d1dcbf092e31a6cec25e5471f3cc0d041fa2c81ee001a9b9b7be4f6c44731",
+    "icpc-shenyang-G.md": "1fc6cfdd70985c7a60ba66429cc43390aa588671da8a8d9117409b46f28519c4",
+    "icpc-shenyang-H.md": "2b7c6238954ef8c028ac484bc451d20203018fb353813feb4c2802438e052f52",
+    "icpc-shenyang-I.md": "fe77ba54d5fedbabf5eba8061bd4cd44c6789a8396be57f32a90753f8f6632e8",
+    "icpc-shenyang-J.md": "fd750f7e675d51bc413ca131e0bd665ac58d4e50243b3fca2573db76e7fed2c6",
+    "icpc-shenyang-L.md": "125df38c7f1bd2ebf67c183bf116046d0baa93e200a96b7dc037dcc940be8307",
+    "icpc-shenyang-M.md": "810908f7de0e58242b6f925a028f47da279dfc21d0226e83e7467339022b8f75"
+  }
+}

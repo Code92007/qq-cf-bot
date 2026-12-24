@@ -1,12 +1,30 @@
 # J · 有毒药物
 
-本文按用户提供的 QOJ 题面截图独立推导。
+本版 C++17 已编译通过，与原版核对了 1 组样例输出。
 
-## 先学什么
+## 题意
 
-学习二进制编码、组合数和二分答案。关键不是瓶数总和，而是每种药能让多少只不同老鼠喝到它。
+现场发现了 $k$ 种药物，已知其中恰好一种有毒。实验室拥有第 $i$ 种药物 $a_i$ 瓶，允许 $a_i=0$，即这种药物没有样本。同一种药物的所有瓶子毒性相同。
 
-## 将药物编码成老鼠的子集
+每瓶药物最多只能喂给一只老鼠。一只老鼠可以喝任意多瓶不同种类的药。喝到毒药的老鼠恰好在 $24$ 小时后死亡，没有喝到毒药的老鼠存活。不同种类的药物互不反应。
+
+必须在实验开始时一次性确定并执行所有喂药安排，并在恰好 $24$ 小时后，只根据每只老鼠的死活，确定有毒药物的种类。
+
+判断是否存在无论哪一种药有毒都能成功识别的方案。若存在，求最少需要多少只老鼠。
+
+**时间限制：**2 秒。**空间限制：**1024 MB。
+
+第一行包含整数 $T$（$1\le T\le10^4$）。
+
+每个测试用例第一行包含 $k$（$1\le k\le2\cdot10^5$）。第二行包含 $a_1,\ldots,a_k$（$0\le a_i\le10^9$）。
+
+保证所有测试用例的 $k$ 之和不超过 $2\cdot10^5$。
+
+每个测试用例输出一个整数，表示最少老鼠数；如果任何数量的老鼠都无法区分所有药物，输出 $-1$。
+
+## 题解
+
+**将药物编码成老鼠的子集**
 
 假设有 $m$ 只老鼠。对第 $i$ 种药，令 $S_i$ 为喝到它的老鼠集合。因为每瓶最多喂一只，必须有 $|S_i|\le a_i$。同一种药给同一只老鼠多瓶不会增加信息，所以无需这样安排。
 
@@ -22,7 +40,7 @@ $$F_m(a_i)\ge i\quad\text{对所有 }i=1,\ldots,k.$$
 
 必要性：前 $i$ 种药都只能使用大小不超过 $a_i$ 的集合，至少要有 $i$ 个。充分性：按此顺序分配，第 $i$ 步最多只有 $i-1$ 个集合被使用，而允许集合至少有 $i$ 个，一定还能选出一个。这里允许的集合族随 $a_i$ 增大而嵌套，所以简单的贪心计数已经充分。
 
-## 无解与答案上界
+**无解与答案上界**
 
 空集只有一个，因此若至少两种药的瓶数为零，永远无法区分，输出 $-1$。
 
@@ -30,7 +48,7 @@ $$F_m(a_i)\ge i\quad\text{对所有 }i=1,\ldots,k.$$
 
 可行性关于 $m$ 单调，在 $[0,k-1]$ 上二分最小可行值。
 
-## 如何避免组合数溢出
+**如何避免组合数溢出**
 
 只关心数量是否达到 $k$。从 $\binom m0=1$ 开始递推
 
@@ -40,39 +58,57 @@ $$\binom m{j+1}=\binom mj\frac{m-j}{j+1}.$$
 
 每次检查只需生成少量累加组合数，再扫描排序后的瓶数。组合数累计至 $k$ 所需项数为 $O(\log k)$；否则会在 $m$ 项结束，仍不超过这个数量级。
 
-## 复杂度
+**复杂度**
 
 排序 $O(k\log k)$，二分共 $O(\log k)$ 次检查，每次 $O(k+\log k)$，总时间 $O(k\log k)$，空间 $O(k)$。输出所需老鼠数，不需要实际构造全部编码。
 
-## 完整代码（C++17）
+## 代码
 
 ```cpp
-#include <algorithm>
-#include <iostream>
-#include <vector>
+#include<bits/stdc++.h>
 using namespace std;
-using ll = long long;
+typedef long long ll;
 int main() {
-    ios::sync_with_stdio(false); cin.tie(nullptr);
-    int T; cin >> T;
-    while (T--) {
-        int k; cin >> k; vector<int> a(k);
-        for (int &v : a) cin >> v;
-        sort(a.begin(), a.end());
-        if (k >= 2 && a[1] == 0) { cout << -1 << '\n'; continue; }
-        auto feasible = [&](int m) {
-            vector<ll> prefix(1, 1); ll comb = 1;
-            for (int h = 1; h <= m && prefix.back() < k; ++h) {
-                comb = comb * (m - h + 1) / h;
-                prefix.push_back(min<ll>(k, prefix.back() + comb));
+
+    int T;
+    scanf("%d",&T);
+    while(T--) {
+        int k;
+        scanf("%d",&k);
+        vector<int>a(k);
+        for(int&v:a) {
+            scanf("%d",&v);
+        }
+        sort(a.begin(),a.end());
+        if(k>=2 && a[1]==0) {
+            printf("%d\n",-1);
+            continue;
+        }
+        auto feasible=[&](int m) {
+            vector<ll>pre(1,1);
+            ll comb=1;
+            for(int h=1;h<=m && pre.back()<k;++h) {
+                comb=comb*(m-h+1)/h;
+                pre.push_back(min<ll>(k,pre.back()+comb));
             }
-            for (int i = 0; i < k; ++i)
-                if (prefix[min<int>(a[i], int(prefix.size()) - 1)] < i + 1) return false;
+            for(int i=0;i<k;++i) {
+                if(pre[min<int>(a[i],int(pre.size())-1)]<i+1) {
+                    return false;
+                }
+            }
             return true;
         };
-        int l = 0, r = k - 1;
-        while (l < r) { int m = (l + r) / 2; if (feasible(m)) r = m; else l = m + 1; }
-        cout << l << '\n';
+        int l=0,r=k-1;
+        while(l<r) {
+            int m=(l+r)/2;
+            if(feasible(m)) {
+                r=m;
+            }
+            else {
+                l=m+1;
+            }
+        }
+        printf("%d\n",l);
     }
 }
 ```

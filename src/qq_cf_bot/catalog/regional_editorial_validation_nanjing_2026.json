@@ -1,0 +1,361 @@
+{
+  "contest": "icpc-2026-南京",
+  "source": "Independent derivation from official QOJ statements; no official editorial used",
+  "seed": 4686,
+  "validation_scope": "Independent small-instance differential checks and a complete local-state check of the L construction. C++ implementation checks and QOJ verdicts are recorded separately.",
+  "checks": {
+    "L": {
+      "passed": true,
+      "cases": 100862,
+      "oracle": "enumerate the S3 adjacent-transposition cycle and every B=2 mixed syndrome; verify capacity for every n through 100000"
+    },
+    "A": {
+      "passed": true,
+      "cases": 500,
+      "oracle": "physical-grid convolution and exhaustive lexicographic Euler trails"
+    },
+    "C": {
+      "passed": true,
+      "cases": 150,
+      "oracle": "enumerate added pile centers and compare all cell heights",
+      "official_sample_groups": 1
+    },
+    "E": {
+      "passed": true,
+      "cases": 700,
+      "oracle": "enumerate every legal descending sequence after dynamic updates",
+      "official_sample_groups": 4
+    },
+    "H": {
+      "passed": true,
+      "cases": 500,
+      "oracle": "enumerate every contracted edge subset",
+      "official_sample_groups": 1
+    },
+    "I": {
+      "passed": true,
+      "cases": 500,
+      "oracle": "enumerate all shifts up to length LCM after every insertion",
+      "official_sample_groups": 1
+    },
+    "K": {
+      "passed": true,
+      "cases": 500,
+      "oracle": "generate legal frames, concatenate players, compare frame-list scorer",
+      "official_sample_groups": 1
+    },
+    "M": {
+      "passed": true,
+      "cases": 500,
+      "oracle": "quadratic roots at every critical squared radius and interval",
+      "official_sample_groups": 1
+    },
+    "D": {
+      "passed": true,
+      "cases": 1500,
+      "oracle": "all purchased subsets and all subset sums after each lost weight",
+      "official_sample_groups": 1
+    },
+    "B": {
+      "passed": true,
+      "cases": 1500,
+      "oracle": "Floyd-Warshall on the full explicit hub graph",
+      "official_sample_groups": 1
+    },
+    "F": {
+      "passed": true,
+      "cases": 5096,
+      "oracle": "enumerate all counts of the three straight combinations",
+      "official_sample_groups": 1
+    },
+    "G": {
+      "passed": true,
+      "cases": 1502,
+      "oracle": "Dijkstra on the complete array-state graph, including moving sources and overwriting then recreating an equal target",
+      "official_sample_groups": 1
+    },
+    "J": {
+      "passed": true,
+      "cases": 1500,
+      "oracle": "enumerate all k-subsets of sighting balls and their vertex intersections",
+      "official_sample_groups": 1
+    }
+  },
+  "content_sha256": {
+    "icpc-nanjing-A.md": "b1e6978f2dc1e5f2fb1b3bdc42d000ec4c99d4c2c18ed066b0dba755f98f71ef",
+    "icpc-nanjing-B.md": "6337add7c904a791def2f3db5ff57b5a51a1757f9995a22be48cd64754ccb6ef",
+    "icpc-nanjing-C.md": "bcceea25574869130c6bad6cfc8a3a0e0392383d0644aed239b2752210ba47a4",
+    "icpc-nanjing-D.md": "b52072ddd684fc0ba726f1a1dd645aeb8dbf6899a530a499c6b6d623ba38065c",
+    "icpc-nanjing-E.md": "6196d1352d7b2f1983c8effdf163fcf6288b8cce46fc36823b2835fd464b6f85",
+    "icpc-nanjing-F.md": "14d9bb5cfb32e94c2e54c5a19ab88d009892fbaa8201767044512eee45120b3b",
+    "icpc-nanjing-G.md": "03cc2741994c2201b2b110e36674a45ae085dab4c86932721af44f4a570d586d",
+    "icpc-nanjing-H.md": "00c4907b38e09af5fecdc02c2e0d3e3c06995ba1b8939283f4d93c4dcb08762b",
+    "icpc-nanjing-I.md": "73898ac42f087e27a27e07b4574d91390c66d07c30de27080a05c40a8e1dad54",
+    "icpc-nanjing-J.md": "29e34181c93115cf433e196849eff9ad65d81e27f2facc5afb8397cc08401a21",
+    "icpc-nanjing-K.md": "8330a7c149b9e18274a7aa8c841e7777c8bcde538fe2ed812027a1585fd39276",
+    "icpc-nanjing-L.md": "fdd5a5b7ef6635713e281f01f5ba3453a94987cbb509f3b95bcb71bc1955d777",
+    "icpc-nanjing-M.md": "0776f3fb5a27f35e31647a0f1500400f252106b84fd41ab8fc247fb8c36efe46"
+  },
+  "implementation_validation": {
+    "contest": "icpc-2026-南京",
+    "verified_at": "2026-11-14",
+    "language": "C++17",
+    "account": "Yzm007",
+    "submission_interval_seconds_minimum": 15,
+    "online": {
+      "A": {
+        "problem_id": 24854,
+        "submission_id": 3452272,
+        "url": "https://qoj.ac/submission/3452272",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 76,
+        "memory_kb": 72440,
+        "submitted_at": "2026-11-14T03:48:17+08:00",
+        "source_sha256": "c3d9ead89f2adfbd1064ea6f085838614bd3b47abd83d4ae0dcb395e533d55c7"
+      },
+      "B": {
+        "problem_id": 24855,
+        "submission_id": 3452273,
+        "url": "https://qoj.ac/submission/3452273",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 977,
+        "memory_kb": 84636,
+        "submitted_at": "2026-11-14T03:49:00+08:00",
+        "source_sha256": "29546c9cb42610bd2aeef8ab2db1b8c5304f8c7993230b6f69836313167950bd"
+      },
+      "C": {
+        "problem_id": 24856,
+        "submission_id": 3452201,
+        "url": "https://qoj.ac/submission/3452201",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 22,
+        "memory_kb": 4160,
+        "submitted_at": "2026-11-14T03:17:11+08:00",
+        "source_sha256": "0dd43ee43862cc8d906a56100f34e7eb1b22ef99a68542d555cf036f15736213"
+      },
+      "D": {
+        "problem_id": 24857,
+        "submission_id": 3452283,
+        "url": "https://qoj.ac/submission/3452283",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 51,
+        "memory_kb": 68116,
+        "submitted_at": "2026-11-14T03:55:26+08:00",
+        "source_sha256": "a7b526cab36c9bcf983a9500e4d10906f1179b87d6c2948eb9a8d7017528c611"
+      },
+      "E": {
+        "problem_id": 24858,
+        "submission_id": 3452285,
+        "url": "https://qoj.ac/submission/3452285",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 3167,
+        "memory_kb": 43700,
+        "submitted_at": "2026-11-14T03:56:20+08:00",
+        "source_sha256": "24c232b1848734576b5ff9ae82a97791c793ef1206681013f0cab92f2f37dc2c"
+      },
+      "F": {
+        "problem_id": 24859,
+        "submission_id": 3452218,
+        "url": "https://qoj.ac/submission/3452218",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 67,
+        "memory_kb": 4192,
+        "submitted_at": "2026-11-14T03:25:50+08:00",
+        "source_sha256": "81f560d3d5e324702f7c03da48ad20c69fcb71cbf7b0b2dfe4889fa6edfde3a1"
+      },
+      "G": {
+        "problem_id": 24860,
+        "submission_id": 3452304,
+        "url": "https://qoj.ac/submission/3452304",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 122,
+        "memory_kb": 5676,
+        "submitted_at": "2026-11-14T04:11:38+08:00",
+        "source_sha256": "baf6da5238241888e55e5ad6c762cd380eaaf61856394563a49e9d3e67acafd3"
+      },
+      "H": {
+        "problem_id": 24861,
+        "submission_id": 3452245,
+        "url": "https://qoj.ac/submission/3452245",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 145,
+        "memory_kb": 47784,
+        "submitted_at": "2026-11-14T03:36:28+08:00",
+        "source_sha256": "947a49bfb12767434243d78fbe731563b446c2db90c7c117be7dc051aa130270"
+      },
+      "I": {
+        "problem_id": 24862,
+        "submission_id": 3452271,
+        "url": "https://qoj.ac/submission/3452271",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 90,
+        "memory_kb": 35620,
+        "submitted_at": "2026-11-14T03:47:11+08:00",
+        "source_sha256": "bbd795086eaab8db6b65c11f780e6900143fa2382ca502e4de393a887cb613d0"
+      },
+      "J": {
+        "problem_id": 24863,
+        "submission_id": 3452293,
+        "url": "https://qoj.ac/submission/3452293",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 989,
+        "memory_kb": 167296,
+        "submitted_at": "2026-11-14T04:01:07+08:00",
+        "source_sha256": "e396a7a487ecec19b6a7297c58d59dbd9563a531e3bf409efba77f07202fd586"
+      },
+      "K": {
+        "problem_id": 24864,
+        "submission_id": 3452260,
+        "url": "https://qoj.ac/submission/3452260",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 2,
+        "memory_kb": 4152,
+        "submitted_at": "2026-11-14T03:39:54+08:00",
+        "source_sha256": "c5548f8f8cbfec8b4f0acee14e9d5ed940481e6bcc9c34d574ccee431c4924a7"
+      },
+      "L": {
+        "problem_id": 24865,
+        "submission_id": 3452268,
+        "url": "https://qoj.ac/submission/3452268",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 16,
+        "memory_kb": 4376,
+        "submitted_at": "2026-11-14T03:45:18+08:00",
+        "source_sha256": "a941936466bf1201bb920a21bfbbe92399f9f4a090cf87e0e620c90666faaa5f"
+      },
+      "M": {
+        "problem_id": 24866,
+        "submission_id": 3452269,
+        "url": "https://qoj.ac/submission/3452269",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 86,
+        "memory_kb": 25804,
+        "submitted_at": "2026-11-14T03:46:17+08:00",
+        "source_sha256": "cddd77dc45d339c347894db020c6bc75ffe776216308df210519f8c9d38153f6"
+      }
+    },
+    "offline_cpp": {
+      "A": {
+        "cases": 134,
+        "passed": true,
+        "sha256": "c3d9ead89f2adfbd1064ea6f085838614bd3b47abd83d4ae0dcb395e533d55c7"
+      },
+      "D": {
+        "cases": 300,
+        "passed": true,
+        "sha256": "a7b526cab36c9bcf983a9500e4d10906f1179b87d6c2948eb9a8d7017528c611"
+      },
+      "F": {
+        "cases": 300,
+        "passed": true,
+        "sha256": "81f560d3d5e324702f7c03da48ad20c69fcb71cbf7b0b2dfe4889fa6edfde3a1"
+      },
+      "G": {
+        "cases": 17646,
+        "passed": true,
+        "sha256": "baf6da5238241888e55e5ad6c762cd380eaaf61856394563a49e9d3e67acafd3"
+      },
+      "H": {
+        "cases": 300,
+        "passed": true,
+        "sha256": "947a49bfb12767434243d78fbe731563b446c2db90c7c117be7dc051aa130270"
+      },
+      "I": {
+        "cases": 300,
+        "passed": true,
+        "sha256": "bbd795086eaab8db6b65c11f780e6900143fa2382ca502e4de393a887cb613d0"
+      },
+      "J": {
+        "cases": 300,
+        "passed": true,
+        "sha256": "e396a7a487ecec19b6a7297c58d59dbd9563a531e3bf409efba77f07202fd586"
+      },
+      "K": {
+        "cases": 300,
+        "passed": true,
+        "sha256": "c5548f8f8cbfec8b4f0acee14e9d5ed940481e6bcc9c34d574ccee431c4924a7"
+      },
+      "M": {
+        "cases": 150,
+        "passed": true,
+        "sha256": "cddd77dc45d339c347894db020c6bc75ffe776216308df210519f8c9d38153f6"
+      },
+      "B": {
+        "cases": 1942,
+        "passed": true,
+        "sha256": "29546c9cb42610bd2aeef8ab2db1b8c5304f8c7993230b6f69836313167950bd"
+      },
+      "C": {
+        "cases": 300,
+        "passed": true,
+        "sha256": "0dd43ee43862cc8d906a56100f34e7eb1b22ef99a68542d555cf036f15736213"
+      },
+      "E": {
+        "cases": 3001,
+        "passed": true,
+        "sha256": "24c232b1848734576b5ff9ae82a97791c793ef1206681013f0cab92f2f37dc2c"
+      },
+      "L": {
+        "passed": true,
+        "cases": 1225212,
+        "oracle": "exhaustive permutations through n=9 and every target, plus random mixed-group cases through n=100000; restart decoder with shuffled test order; exact adjacent-swap check",
+        "sha256": "a941936466bf1201bb920a21bfbbe92399f9f4a090cf87e0e620c90666faaa5f"
+      }
+    },
+    "additional_G_systematic_validation": {
+      "passed": true,
+      "cases": 664848,
+      "oracle": "reverse Dijkstra from 40 ternary targets each at n=7 and n=8, and four each at n=9 and n=10, compared against every initial array"
+    },
+    "local_performance": {
+      "E-unique-inserts": {
+        "seconds": 2.35,
+        "exit_code": 0,
+        "output_lines": 200001
+      },
+      "J-chain": {
+        "seconds": 0.611,
+        "exit_code": 0,
+        "output_lines": 1
+      },
+      "J-star": {
+        "seconds": 0.308,
+        "exit_code": 0,
+        "output_lines": 1
+      },
+      "J-random": {
+        "seconds": 0.658,
+        "exit_code": 0,
+        "output_lines": 1
+      },
+      "D-dense": {
+        "seconds": 0.055,
+        "exit_code": 0,
+        "output_lines": 1
+      }
+    },
+    "history": [
+      {
+        "letter": "G",
+        "submission_id": 3452286,
+        "verdict": "WA",
+        "source_sha256": "e0b35463160cc6128404d077d04d66098062057253a7e4bb59e754b394889dfc",
+        "corrected_by": 3452304,
+        "reason": "Allow equal target positions to be overwritten and recreated; replace forced consecutive occurrences with optional retained positions."
+      }
+    ]
+  }
+}

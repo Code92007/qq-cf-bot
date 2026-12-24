@@ -1,0 +1,33 @@
+{
+  "validated_at": "2026-11-14",
+  "checks": {
+    "A": {
+      "passed": true,
+      "cases": 2
+    },
+    "B": {
+      "passed": true,
+      "cases": 5000
+    },
+    "D": {
+      "passed": true,
+      "cases": 4104
+    },
+    "K": {
+      "passed": true,
+      "cases": 100
+    }
+  },
+  "content_sha256": {
+    "icpc-wuhan-A.md": "4a989787b7902f7b755d1c3593da5e1117f4c14b907612dfd07e07603fe105ec",
+    "icpc-wuhan-B.md": "b1ee71e58b843d0b2cb09bc2b8020ddae11722d46dcf6452228f95424285f782",
+    "icpc-wuhan-D.md": "94a6daea5504a53e1df48926fff919d597c6f948d8e78becc3c850bba0888d6e",
+    "icpc-wuhan-K.md": "8dd73065f7af8442b6f5fdfff0b303d966582ff166d23b1d8ba2c4cc1e95d115"
+  },
+  "source_sha256": {
+    "A": "dcaf5eae6c9ae4970a1d58377fd4b8af8d6d9b58e45284d3f5e09f1997bf59ef",
+    "B": "ef1b6425ac8471f6c58623549d407cb9dc8aa4adfb525e0a9d2db87474a9127c",
+    "D": "47fad566cbbdbea8e4059e2fc7e6c1af3ca2396f7be9ada6ee5630cca8517c4c",
+    "K": "e0fb89ece4668e521b03371cfa903b21fb3cf7460b102b1aed34555c55797ccd"
+  }
+}

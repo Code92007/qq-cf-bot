@@ -1,0 +1,250 @@
+{
+  "contest_id": "icpc-2026-上海",
+  "contest_url": "https://qoj.ac/contest/5575",
+  "official": false,
+  "online_judge": true,
+  "checks": {
+    "L": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "8fd2ef5ac80767df10d6751847947f7f9914e1d55156cf3923116757816879fd",
+      "official_samples": 4,
+      "exhaustive_intervals": 62500,
+      "max_exhaustive_endpoint": 500,
+      "large_and_boundary_intervals": 30057,
+      "random_seed": 20261214
+    },
+    "A": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "1496 次随机操作，与完整合并树对拍。",
+      "source_sha256": "be19741b682e39157a7b9d23fad9ee607d3edf1526021218a26a44d20f311da3"
+    },
+    "B": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "14250 次排名查询与显式拼接全排序对拍。",
+      "source_sha256": "b753b1030b27c88a5826b8c78b6abd8c1c13a9b404e755dbd06d9a0b139b8bb3"
+    },
+    "C": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "380 棵至多 9 个点的小树，枚举所有可保留点集对拍。",
+      "source_sha256": "613d5ded5e94ab3d928d9761941eecf082bcfb12d095920130a70b1e31fb3078"
+    },
+    "D": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "通过官方样例，并对 n=3 至 10 穷举所有可能更优的环。",
+      "source_sha256": "84bcd6b174913c95d2ebde31689179fe7c25762cbc22bbaaa48304d8e9bc2e85"
+    },
+    "E": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "3 组样例，1252 个枚举全部划分的对照实例，以及 20 万字符压力输入。",
+      "source_sha256": "452e76a16a7aca4ac220bf1a1f7b5a05deec8f0bdbbcccdf6b863052454eec96"
+    },
+    "F": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "3 组样例，441 个独立搜索最短程序的实例，以及 100 万条指令的上限输入。",
+      "source_sha256": "026a1b34fbf602b234b6e7ed6a8658bfeb963b9fce8c566c9289dcb5677fab19"
+    },
+    "G": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "两组样例合计 5 个实例，另有 4865 次最多 10 个随从的真实决斗递归对拍。",
+      "source_sha256": "dae3601b626e582a49161e780678292729912a4e85731db071817b7fdf759be6"
+    },
+    "H": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "4097 次子进程交互检查，覆盖 12 盏以内的全部偶数亮灯初态及 10 万盏灯的上限。",
+      "source_sha256": "879498371bb23b88b53f6ef9f05fcc746237d7d1292260e5da09ac5cf8f8938a"
+    },
+    "I": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "3 组官方样例，对 n≤6 的 Prüfer 序列和染色枚举真实删除选择，并测试 n=5000。",
+      "source_sha256": "3490eeb4353fb6c52c31a1c32069ad3fccce5bb12017d409361e3a86d5fcd8a8"
+    },
+    "J": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "43 次真实子进程交互检查，包含 20 万点长链和大网格。",
+      "source_sha256": "66ff766972a935a5465ce6874889772de145388add4b38e06b83db5f0af5b660"
+    },
+    "K": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "5 组官方样例，并用允许任意相邻交换的状态最短路对照 193 个实例，逐步重放支付记录。",
+      "source_sha256": "81bd6453fc5d2cd375186a9cef2f0ad02b38d6a4bf337ecaf10feaf0b9eb231e"
+    },
+    "M": {
+      "passed": true,
+      "compiled": true,
+      "evidence": "91 组三阶段真实进程重启测试，检查占位、禁用格、换列与阶段信息隔离，包含 n=100 及最小允许列表。",
+      "source_sha256": "f5fcc12a12ebf02f59093631cf5676555f538fa7c942e6f1d717f6dca7c16939"
+    }
+  },
+  "online": {
+    "L": {
+      "submission_id": 3643758,
+      "url": "https://qoj.ac/submission/3643758",
+      "qoj_id": 30054,
+      "verdict": "AC",
+      "time_ms": 39,
+      "memory_kb": 4348,
+      "language": "C++17",
+      "submitted_at": "2026-12-14T03:24:53+08:00",
+      "source_sha256": "8fd2ef5ac80767df10d6751847947f7f9914e1d55156cf3923116757816879fd"
+    },
+    "A": {
+      "submission_id": 3645070,
+      "verdict": "AC",
+      "time_ms": 236,
+      "memory_kb": 29700,
+      "submitted_at": "2026-12-14T16:01:07+08:00",
+      "language": "C++17",
+      "source_sha256": "be19741b682e39157a7b9d23fad9ee607d3edf1526021218a26a44d20f311da3",
+      "url": "https://qoj.ac/submission/3645070",
+      "qoj_id": 30043
+    },
+    "B": {
+      "submission_id": 3645062,
+      "verdict": "AC",
+      "time_ms": 117,
+      "memory_kb": 102472,
+      "submitted_at": "2026-12-14T15:59:59+08:00",
+      "language": "C++17",
+      "source_sha256": "b753b1030b27c88a5826b8c78b6abd8c1c13a9b404e755dbd06d9a0b139b8bb3",
+      "url": "https://qoj.ac/submission/3645062",
+      "qoj_id": 30047
+    },
+    "C": {
+      "submission_id": 3644987,
+      "verdict": "AC",
+      "time_ms": 250,
+      "memory_kb": 43436,
+      "submitted_at": "2026-12-14T15:50:00+08:00",
+      "language": "C++17",
+      "source_sha256": "613d5ded5e94ab3d928d9761941eecf082bcfb12d095920130a70b1e31fb3078",
+      "url": "https://qoj.ac/submission/3644987",
+      "qoj_id": 30042
+    },
+    "D": {
+      "submission_id": 3644980,
+      "verdict": "AC",
+      "time_ms": 18,
+      "memory_kb": 4308,
+      "submitted_at": "2026-12-14T15:48:39+08:00",
+      "language": "C++17",
+      "source_sha256": "84bcd6b174913c95d2ebde31689179fe7c25762cbc22bbaaa48304d8e9bc2e85",
+      "url": "https://qoj.ac/submission/3644980",
+      "qoj_id": 30045
+    },
+    "E": {
+      "submission_id": 3645080,
+      "verdict": "AC",
+      "time_ms": 230,
+      "memory_kb": 76040,
+      "submitted_at": "2026-12-14T16:02:41+08:00",
+      "language": "C++17",
+      "source_sha256": "452e76a16a7aca4ac220bf1a1f7b5a05deec8f0bdbbcccdf6b863052454eec96",
+      "url": "https://qoj.ac/submission/3645080",
+      "qoj_id": 30049
+    },
+    "F": {
+      "submission_id": 3645053,
+      "verdict": "AC",
+      "time_ms": 214,
+      "memory_kb": 52440,
+      "submitted_at": "2026-12-14T15:58:51+08:00",
+      "language": "C++17",
+      "source_sha256": "026a1b34fbf602b234b6e7ed6a8658bfeb963b9fce8c566c9289dcb5677fab19",
+      "url": "https://qoj.ac/submission/3645053",
+      "qoj_id": 30044
+    },
+    "G": {
+      "submission_id": 3645040,
+      "verdict": "AC",
+      "time_ms": 859,
+      "memory_kb": 42316,
+      "submitted_at": "2026-12-14T15:57:41+08:00",
+      "language": "C++17",
+      "source_sha256": "dae3601b626e582a49161e780678292729912a4e85731db071817b7fdf759be6",
+      "url": "https://qoj.ac/submission/3645040",
+      "qoj_id": 30051
+    },
+    "H": {
+      "submission_id": 3644993,
+      "verdict": "AC",
+      "time_ms": 220,
+      "memory_kb": 4352,
+      "submitted_at": "2026-12-14T15:51:21+08:00",
+      "language": "C++17",
+      "source_sha256": "879498371bb23b88b53f6ef9f05fcc746237d7d1292260e5da09ac5cf8f8938a",
+      "url": "https://qoj.ac/submission/3644993",
+      "qoj_id": 30050
+    },
+    "I": {
+      "submission_id": 3645020,
+      "verdict": "AC",
+      "time_ms": 331,
+      "memory_kb": 4736,
+      "submitted_at": "2026-12-14T15:55:11+08:00",
+      "language": "C++17",
+      "source_sha256": "3490eeb4353fb6c52c31a1c32069ad3fccce5bb12017d409361e3a86d5fcd8a8",
+      "url": "https://qoj.ac/submission/3645020",
+      "qoj_id": 30048
+    },
+    "J": {
+      "submission_id": 3645005,
+      "verdict": "AC",
+      "time_ms": 121,
+      "memory_kb": 6916,
+      "submitted_at": "2026-12-14T15:52:38+08:00",
+      "language": "C++17",
+      "source_sha256": "66ff766972a935a5465ce6874889772de145388add4b38e06b83db5f0af5b660",
+      "url": "https://qoj.ac/submission/3645005",
+      "qoj_id": 30053
+    },
+    "K": {
+      "submission_id": 3645011,
+      "verdict": "AC",
+      "time_ms": 208,
+      "memory_kb": 63936,
+      "submitted_at": "2026-12-14T15:53:57+08:00",
+      "language": "C++17",
+      "source_sha256": "81bd6453fc5d2cd375186a9cef2f0ad02b38d6a4bf337ecaf10feaf0b9eb231e",
+      "url": "https://qoj.ac/submission/3645011",
+      "qoj_id": 30046
+    },
+    "M": {
+      "submission_id": 3645030,
+      "verdict": "AC",
+      "time_ms": 90,
+      "memory_kb": 5216,
+      "submitted_at": "2026-12-14T15:56:28+08:00",
+      "language": "C++17",
+      "source_sha256": "f5fcc12a12ebf02f59093631cf5676555f538fa7c942e6f1d717f6dca7c16939",
+      "url": "https://qoj.ac/submission/3645030",
+      "qoj_id": 30052
+    }
+  },
+  "content_sha256": {
+    "icpc-shanghai-L.md": "9a9c37bd0f864cdba6ba54b9a108741f6f09d3fb3bc424c47c367481a437e06f",
+    "icpc-shanghai-A.md": "cbc5f3076e43fec118ddd0114c43100f87f2281e40fa287bc3dd4ecd50be97d6",
+    "icpc-shanghai-B.md": "28962e19bea6e335b6559cb307312b475bae02d3bb875e4e955177c5324bca64",
+    "icpc-shanghai-C.md": "e958f31b93528a4eeb5ccab41e5e32c583de24888a1de652eeb33d054cee98fd",
+    "icpc-shanghai-D.md": "512f178351e14f0e424c1508927ca9ac2bb4960470e25e1b0fc4ad566d52b66d",
+    "icpc-shanghai-E.md": "f2af0725fc2c4bfcf502f1efbac34d39967bdc7b9a6717c120df594c1636b08e",
+    "icpc-shanghai-F.md": "4f4e4475b39cb8b4bb7b8645e3d33fb4e259abd3c62139bd80015c17dfc57103",
+    "icpc-shanghai-G.md": "855c79e9efd02d8b12779ab4041d14dfb59ca67e7cd6167b9454a76e7b04a74d",
+    "icpc-shanghai-H.md": "e07123c134498b91eab4f4189188ab7ec3a1d5bf38aa808b97dcf638e2be7b61",
+    "icpc-shanghai-I.md": "29ac7084bc43b6e0d1805a6171456ce487a3ac89775fcd29fa63bdf20852a394",
+    "icpc-shanghai-J.md": "7f11a0ba0f290ae468bacea6ffd7e38c69feaa6b7e9a3193fab860448335167d",
+    "icpc-shanghai-K.md": "07f226ea0d635dccdb63469ee248de89183041e434978191c42a21cfc1be6930",
+    "icpc-shanghai-M.md": "0e91b46f0d2a6828f5cfe4a3d6cdbcd805f5e0b2e97a016883446d250e00ddf6"
+  }
+}

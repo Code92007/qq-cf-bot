@@ -157,7 +157,7 @@ class LLMClientTest(unittest.TestCase):
         ) as complete_json:
             self.assertEqual(client.complete_json("system", "user"), '{"accepted":true}')
 
-        complete_json.assert_called_once_with("system", "user")
+        complete_json.assert_called_once_with("system", "user", reasoning_effort=None)
 
     def test_provider_fallback_tries_next_configured_transport(self):
         client = OpenAICompatibleTextClient(

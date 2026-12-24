@@ -91,6 +91,26 @@ class ProblemPoolTest(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
+    def test_editorial_validation_does_not_complete_pool_or_knowledge_progress(self):
+        from qq_cf_bot.regional import normalize_record
+        user = self.alice['user_id']
+        store = self.web.regionals.store
+        def add(sid):
+            store.add_evidence(user, 'qoj-plugin:Yzm007', [normalize_record({
+                'platform': 'qoj', 'problem_id': '24854', 'handle': 'Yzm007',
+                'submission_id': sid, 'verdict': 'AC', 'submitted_at': 1790000000})])
+        add('3452272')
+        with self.pool.connect() as db:
+            self.assertNotIn('qoj:24854', self.pool._accepted(db, user))
+        records, _ = self.web.iceberg.records(user)
+        canonical = self.web.iceberg.canonical.get('qoj:24854', 'qoj:24854')
+        self.assertNotIn(canonical, records)
+        add('99999999')
+        with self.pool.connect() as db:
+            self.assertIn('qoj:24854', self.pool._accepted(db, user))
+        records, _ = self.web.iceberg.records(user)
+        self.assertIn(canonical, records)
+
     def session(self, name):
         user = self.web.service.store.create_web_user(name, name.title(), "unused-test-hash")
         return {"user_id": user["id"], "display_name": user["display_name"], "username": name, "csrf_token": "test-csrf"}

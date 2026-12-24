@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "published_at": "2026-11-09",
+  "published_at": "2026-12-14T03:02:21+08:00",
   "sources": {
     "icpc2026chengdu": {
       "contest_url": "https://qoj.ac/contest/4600",
@@ -130,6 +130,711 @@
             "sha256": "f7dbc0749f7b8c3b0fc2b8853874d879606c188b9f6fec2c6fb303a38a970915"
           }
         ]
+      }
+    },
+    "icpc2026nanjing": {
+      "contest_url": "https://qoj.ac/contest/4686",
+      "attribution": "SUA 程序设计竞赛命题组，2026 ICPC 南京站官方中文题面",
+      "access": "QOJ 登录及组权限；账号、登录信息和邀请口令不进入发布文件。",
+      "processing": "从已授权 QOJ 中文题面逐题提取；保留原始 TeX、完整输入输出、逐组样例和 L 题两次运行通信协议；配图本地缓存。",
+      "verified_at": "2026-11-14",
+      "problems": {
+        "A": {
+          "qoj_id": 24854,
+          "url": "https://qoj.ac/contest/4686/problem/24854/statement/zh_cn",
+          "title": "A. 瞧，昨日七次重现",
+          "article_sha256": "8c36423cd7a89537d7615e4ca60f43ef721ced0b07269fda71da525ad69cb007",
+          "sample_count": 1,
+          "images": [
+            "https://qoj.ac/images/problems/problem_24854_1.jpg"
+          ]
+        },
+        "B": {
+          "qoj_id": 24855,
+          "url": "https://qoj.ac/contest/4686/problem/24855/statement/zh_cn",
+          "title": "B. 环线",
+          "article_sha256": "1f058ec1396c5b75984679be0c68e195137a50cd1f7e9cc89cbd7fd2e331a149",
+          "sample_count": 1,
+          "images": []
+        },
+        "C": {
+          "qoj_id": 24856,
+          "url": "https://qoj.ac/contest/4686/problem/24856/statement/zh_cn",
+          "title": "C. 又是沙堆",
+          "article_sha256": "3a9f1ab0f82e082d869b4c993c44d249907263ce6b8cc5103307dfe3f847173f",
+          "sample_count": 1,
+          "images": []
+        },
+        "D": {
+          "qoj_id": 24857,
+          "url": "https://qoj.ac/contest/4686/problem/24857/statement/zh_cn",
+          "title": "D. 砝码",
+          "article_sha256": "9e92ea74e0afb5fb2e1527636b10f946ee62963e625c19988e5866c048ee6967",
+          "sample_count": 1,
+          "images": []
+        },
+        "E": {
+          "qoj_id": 24858,
+          "url": "https://qoj.ac/contest/4686/problem/24858/statement/zh_cn",
+          "title": "E. 卡牌",
+          "article_sha256": "3e7faab455ed7cd5735c3de9db2a878f9b30d5d274dd4a2b4f976746f55f47ea",
+          "sample_count": 4,
+          "images": []
+        },
+        "F": {
+          "qoj_id": 24859,
+          "url": "https://qoj.ac/contest/4686/problem/24859/statement/zh_cn",
+          "title": "F. 骰子游戏",
+          "article_sha256": "965dab6283ea0b19c82a56d4ea12f43381bda8637b9ecf1d16244c1f0ff1cf65",
+          "sample_count": 1,
+          "images": [
+            "https://qoj.ac/images/problems/problem_24859_1.jpg"
+          ]
+        },
+        "G": {
+          "qoj_id": 24860,
+          "url": "https://qoj.ac/contest/4686/problem/24860/statement/zh_cn",
+          "title": "G. 序列",
+          "article_sha256": "46b070dd3934ef07a026b0ef9df30b298fe1e5da7c5905d561f540636135c4eb",
+          "sample_count": 1,
+          "images": []
+        },
+        "H": {
+          "qoj_id": 24861,
+          "url": "https://qoj.ac/contest/4686/problem/24861/statement/zh_cn",
+          "title": "H. 收缩的树",
+          "article_sha256": "2801ad410056e97b39cc845ab5918645423f7139d325beec822a11a05f6c5932",
+          "sample_count": 1,
+          "images": []
+        },
+        "I": {
+          "qoj_id": 24862,
+          "url": "https://qoj.ac/contest/4686/problem/24862/statement/zh_cn",
+          "title": "I. 左移 4",
+          "article_sha256": "cf38a67165919b5ea62933e6458108024b9483ea71e9a689d4249f19800a437e",
+          "sample_count": 1,
+          "images": []
+        },
+        "J": {
+          "qoj_id": 24863,
+          "url": "https://qoj.ac/contest/4686/problem/24863/statement/zh_cn",
+          "title": "J. 宝可梦生态调查",
+          "article_sha256": "375ec8afb8a05fac7b1bacf1415163ec24651d71935d8656a8f64a3cff3bd592",
+          "sample_count": 1,
+          "images": []
+        },
+        "K": {
+          "qoj_id": 24864,
+          "url": "https://qoj.ac/contest/4686/problem/24864/statement/zh_cn",
+          "title": "K. 保龄球",
+          "article_sha256": "153bd7271070928148883f6c28a7ba4b127454034de3c29d19a88e319e9730e8",
+          "sample_count": 1,
+          "images": []
+        },
+        "L": {
+          "qoj_id": 24865,
+          "url": "https://qoj.ac/contest/4686/problem/24865/statement/zh_cn",
+          "title": "L. 鲤鱼指数",
+          "article_sha256": "2dd73a3941ac71cb458c7d689a8c8f378f25ea50c70458a1ece75bc3af92fac5",
+          "sample_count": 2,
+          "images": []
+        },
+        "M": {
+          "qoj_id": 24866,
+          "url": "https://qoj.ac/contest/4686/problem/24866/statement/zh_cn",
+          "title": "M. 圆与多边形",
+          "article_sha256": "e68dd640b29bc3c8b6de0551b5930903e6b595d8c3a4d419163a4e2def6d2c2f",
+          "sample_count": 1,
+          "images": [
+            "https://qoj.ac/images/problems/problem_24866_1.png"
+          ]
+        }
+      }
+    },
+    "ccpc2026jingzhou": {
+      "contest_url": "https://qoj.ac/contest/4706",
+      "attribution": "2026 CCPC 荆州站，QOJ 中文题面",
+      "verified_at": "2026-11-17",
+      "access": "经用户授权的 QOJ 登录态读取；发布文件不包含账号、Cookie 或令牌。",
+      "processing": "完整保留原文、TeX、输入输出、交互协议、所有样例及本地配图。",
+      "problems": {
+        "A": {
+          "qoj_id": 25405,
+          "url": "https://qoj.ac/contest/4706/problem/25405/statement/zh_cn",
+          "article_sha256": "8de90e12437e7327489c5d2fedc851b208e9c73e2fb9ef341544bb02ad7dc71b",
+          "sample_count": 1,
+          "images": [
+            {
+              "url": "https://qoj.ac/images/problems/problem_25405_1.png",
+              "local": "/statement-nov17-2026-problem_25405_1.png",
+              "sha256": "5a4890a5566b348e6d6104d0dae6d0f136f311b1a42ec6f22d19619c84fbdfa1"
+            }
+          ]
+        },
+        "B": {
+          "qoj_id": 25406,
+          "url": "https://qoj.ac/contest/4706/problem/25406/statement/zh_cn",
+          "article_sha256": "63677e5d48565e03e5bcbb87eec241d367ffc077329c83c9888904ddaf9fa69b",
+          "sample_count": 3,
+          "images": []
+        },
+        "C": {
+          "qoj_id": 25407,
+          "url": "https://qoj.ac/contest/4706/problem/25407/statement/zh_cn",
+          "article_sha256": "de6991c2c4d088e233b5f7a3538328e7f3a6f8bbbf4a444947085bd650142f10",
+          "sample_count": 1,
+          "images": []
+        },
+        "D": {
+          "qoj_id": 25408,
+          "url": "https://qoj.ac/contest/4706/problem/25408/statement/zh_cn",
+          "article_sha256": "243f610ac3f9a76dcce2a3dd6ebfe6cc85171d04c65f442b3777e7da2351c95b",
+          "sample_count": 1,
+          "images": []
+        },
+        "E": {
+          "qoj_id": 25409,
+          "url": "https://qoj.ac/contest/4706/problem/25409/statement/zh_cn",
+          "article_sha256": "4767461a228fe9804c1dfda994ec22edab3f7cee1210834e044c524db330d1a1",
+          "sample_count": 3,
+          "images": []
+        },
+        "F": {
+          "qoj_id": 25410,
+          "url": "https://qoj.ac/contest/4706/problem/25410/statement/zh_cn",
+          "article_sha256": "e8948f5640c14c550c975e7a64e494cdbcc1e7136e77abb099783787a61f1cc6",
+          "sample_count": 2,
+          "images": []
+        },
+        "G": {
+          "qoj_id": 25411,
+          "url": "https://qoj.ac/contest/4706/problem/25411/statement/zh_cn",
+          "article_sha256": "4b00d2b6ce7d1883417bbaba749ab2a26d011e2cc37f209fcab9c90026058469",
+          "sample_count": 1,
+          "images": []
+        },
+        "H": {
+          "qoj_id": 25412,
+          "url": "https://qoj.ac/contest/4706/problem/25412/statement/zh_cn",
+          "article_sha256": "5cb3ed7618ba2896a426a8c1c8043d73acc6f2e7c35d9ad86f1abf51b48129b1",
+          "sample_count": 1,
+          "images": []
+        },
+        "I": {
+          "qoj_id": 25413,
+          "url": "https://qoj.ac/contest/4706/problem/25413/statement/zh_cn",
+          "article_sha256": "8356a73d9989793cb12a6aab167a984b27da1be64130514aecc286917a4fd996",
+          "sample_count": 1,
+          "images": []
+        },
+        "J": {
+          "qoj_id": 25414,
+          "url": "https://qoj.ac/contest/4706/problem/25414/statement/zh_cn",
+          "article_sha256": "4d6c483cc64d019205c1a28a69daacc5c11cad5bfd4d4ba77aa11cdc6657b5f9",
+          "sample_count": 3,
+          "images": [
+            {
+              "url": "https://qoj.ac/images/problems/problem_25414_3.png",
+              "local": "/statement-nov17-2026-problem_25414_3.png",
+              "sha256": "4b0e6974af14efc4664acf4c0285b7eca62d29c1be6b2ea061e281fe4714ca48"
+            }
+          ]
+        },
+        "K": {
+          "qoj_id": 25415,
+          "url": "https://qoj.ac/contest/4706/problem/25415/statement/zh_cn",
+          "article_sha256": "cddc3b9e2fe865a2c10126625b98a32889555bd8ea40e6017e466811ca2246e0",
+          "sample_count": 2,
+          "images": [
+            {
+              "url": "https://qoj.ac/images/problems/problem_25415_1.png",
+              "local": "/statement-nov17-2026-problem_25415_1.png",
+              "sha256": "2f5e0fe1e2b7465ebfb4180a552e5e88c85a36ce3b2c8d00929c02d490d0f3ce"
+            },
+            {
+              "url": "https://qoj.ac/images/problems/problem_25415_2.png",
+              "local": "/statement-nov17-2026-problem_25415_2.png",
+              "sha256": "f1d60cbffe4b9adf2d75f390b57fab4fd5fd2826c62cdf114bdf9f79550f5dd3"
+            },
+            {
+              "url": "https://qoj.ac/images/problems/problem_25415_3.png",
+              "local": "/statement-nov17-2026-problem_25415_3.png",
+              "sha256": "9d0cbd0d6c487d8be961bf80c51f8ee3d77d273074aa956e735decb0f7dae2b3"
+            }
+          ]
+        },
+        "L": {
+          "qoj_id": 25416,
+          "url": "https://qoj.ac/contest/4706/problem/25416/statement/zh_cn",
+          "article_sha256": "f87e717379fa924256fe42c9694c81b628b330264a5ee526618f5a866a40cbe1",
+          "sample_count": 2,
+          "images": []
+        },
+        "M": {
+          "qoj_id": 25417,
+          "url": "https://qoj.ac/contest/4706/problem/25417/statement/zh_cn",
+          "article_sha256": "75fa6326cfe1981691a98641c744641905fa511b22b397b220193c6506c9da10",
+          "sample_count": 2,
+          "images": []
+        },
+        "N": {
+          "qoj_id": 25418,
+          "url": "https://qoj.ac/contest/4706/problem/25418/statement/zh_cn",
+          "article_sha256": "97f114d4b63524cad21ca09bf858f1368fa0fa8faa81b36d745f2ed86653d835",
+          "sample_count": 1,
+          "images": []
+        }
+      }
+    },
+    "icpc2026shenyang": {
+      "contest_url": "https://qoj.ac/contest/4699",
+      "attribution": "2026 ICPC 沈阳站，QOJ 中文题面",
+      "verified_at": "2026-11-17",
+      "access": "经用户授权的 QOJ 登录态读取；发布文件不包含账号、Cookie 或令牌。",
+      "processing": "完整保留原文、TeX、输入输出、交互协议、所有样例及本地配图。",
+      "problems": {
+        "A": {
+          "qoj_id": 25334,
+          "url": "https://qoj.ac/contest/4699/problem/25334/statement/zh_cn",
+          "article_sha256": "a33e431bb4efe8d80e01e2d37714548dd707226683f1e0d73ae5f7e53b2a7fba",
+          "sample_count": 1,
+          "images": []
+        },
+        "B": {
+          "qoj_id": 25335,
+          "url": "https://qoj.ac/contest/4699/problem/25335/statement/zh_cn",
+          "article_sha256": "976d8bd94d4bbf80989fb6b96d36ce58cda85f19b4a7cceed0ae2be2e96fcd08",
+          "sample_count": 1,
+          "images": [
+            {
+              "url": "https://qoj.ac/images/problems/problem_25335_1.png",
+              "local": "/statement-nov17-2026-problem_25335_1.png",
+              "sha256": "1272b2a62a733e62ed2683766604b94226a844dcaf001bc4068bca363e90eba3"
+            }
+          ]
+        },
+        "C": {
+          "qoj_id": 25336,
+          "url": "https://qoj.ac/contest/4699/problem/25336/statement/zh_cn",
+          "article_sha256": "594a59c49db30974ed81fbd3fcc9d95aa805252522d00dc751e8595ad5ba7930",
+          "sample_count": 1,
+          "images": [
+            {
+              "url": "https://qoj.ac/images/problems/problem_25336_1.png",
+              "local": "/statement-nov17-2026-problem_25336_1.png",
+              "sha256": "ab006d8d2908c1bf4795bf311e496758127ef5e4e46b93a0a51264e986bbf999"
+            },
+            {
+              "url": "https://qoj.ac/images/problems/problem_25336_2.png",
+              "local": "/statement-nov17-2026-problem_25336_2.png",
+              "sha256": "54ce884ad56346a6397154b100ab4d73b7d84b0c665a81bb4de17aa13a0ca189"
+            }
+          ]
+        },
+        "D": {
+          "qoj_id": 25337,
+          "url": "https://qoj.ac/contest/4699/problem/25337/statement/zh_cn",
+          "article_sha256": "aa05a23b1011a8ea3e9eaaea41c661179a358c78e9b4799a79082357414a3f9a",
+          "sample_count": 1,
+          "images": []
+        },
+        "E": {
+          "qoj_id": 25338,
+          "url": "https://qoj.ac/contest/4699/problem/25338/statement/zh_cn",
+          "article_sha256": "0b9ccf603ed1b42465f210db3d258837f2cece8b24f239a733830b788f936752",
+          "sample_count": 1,
+          "images": []
+        },
+        "F": {
+          "qoj_id": 25339,
+          "url": "https://qoj.ac/contest/4699/problem/25339/statement/zh_cn",
+          "article_sha256": "c70e1b15ceb22e430764105fb44cbcd46aecd8d6c4770dbdc420029a9777aa0f",
+          "sample_count": 1,
+          "images": []
+        },
+        "G": {
+          "qoj_id": 25340,
+          "url": "https://qoj.ac/contest/4699/problem/25340/statement/zh_cn",
+          "article_sha256": "7e9f22782b58b99502382aee24a0d36461879c2c3e10e93d4ecd5ef8f8e0799c",
+          "sample_count": 1,
+          "images": [
+            {
+              "url": "https://qoj.ac/images/problems/problem_25340_1.png",
+              "local": "/statement-nov17-2026-problem_25340_1.png",
+              "sha256": "17acb788c68a67335fa0d1f39ed4c8746d35f75e944c08ad4f5965ff2efc7f2f"
+            },
+            {
+              "url": "https://qoj.ac/images/problems/problem_25340_2.png",
+              "local": "/statement-nov17-2026-problem_25340_2.png",
+              "sha256": "4553758cf91d15f8879043ec0b2ac773457b7d6fecb282d3b537680cccf8fc3a"
+            }
+          ]
+        },
+        "H": {
+          "qoj_id": 25341,
+          "url": "https://qoj.ac/contest/4699/problem/25341/statement/zh_cn",
+          "article_sha256": "6690dbf844bc82161793ddb315db74aa4af09846a8e6b4c551c91cd824f7f5a0",
+          "sample_count": 1,
+          "images": [
+            {
+              "url": "https://qoj.ac/images/problems/problem_25341_1.png",
+              "local": "/statement-nov17-2026-problem_25341_1.png",
+              "sha256": "1d43915f1d040e52466c0c941405260fb23b6ac64a339a579cecef80b8fe2cc9"
+            },
+            {
+              "url": "https://qoj.ac/images/problems/problem_25341_2.png",
+              "local": "/statement-nov17-2026-problem_25341_2.png",
+              "sha256": "53da35e26fa5f4b1c7d822d6f8914f0d5924e4d733708433d8a69a29a704df44"
+            },
+            {
+              "url": "https://qoj.ac/images/problems/problem_25341_3.png",
+              "local": "/statement-nov17-2026-problem_25341_3.png",
+              "sha256": "e8777de5016d4a9fd79032a1ec0ceeed24d67f3a9fe7d74b0ac90eb8c70e8209"
+            }
+          ]
+        },
+        "I": {
+          "qoj_id": 25342,
+          "url": "https://qoj.ac/contest/4699/problem/25342/statement/zh_cn",
+          "article_sha256": "b002b59a1477364dec4b0664a8029b72a67c470ab04bf6733e002d1573dc1cf3",
+          "sample_count": 1,
+          "images": []
+        },
+        "J": {
+          "qoj_id": 25343,
+          "url": "https://qoj.ac/contest/4699/problem/25343/statement/zh_cn",
+          "article_sha256": "8ecfc3ba355baf00203e9ced1b33d3147a71027303637a675191341b1ddd80aa",
+          "sample_count": 1,
+          "images": []
+        },
+        "K": {
+          "qoj_id": 25344,
+          "url": "https://qoj.ac/contest/4699/problem/25344/statement/zh_cn",
+          "article_sha256": "cc2ee711ff6b0fedc8a56d0172123415594b846d74be433ed8619f865c4270b4",
+          "sample_count": 1,
+          "images": []
+        },
+        "L": {
+          "qoj_id": 25345,
+          "url": "https://qoj.ac/contest/4699/problem/25345/statement/zh_cn",
+          "article_sha256": "5766cf15ebd34e0776d11375d509d486041a38018becc92e024b8165d4c69186",
+          "sample_count": 1,
+          "images": []
+        },
+        "M": {
+          "qoj_id": 25346,
+          "url": "https://qoj.ac/contest/4699/problem/25346/statement/zh_cn",
+          "article_sha256": "caee1c45f58cf96f0094942f81fd33facb030bc210dc2b1e148fb6fec2a19ebb",
+          "sample_count": 1,
+          "images": []
+        }
+      }
+    },
+    "icpc2026xian": {
+      "contest_url": "https://qoj.ac/contest/4593",
+      "attribution": "2026 ICPC Asia Xi’an Regional Contest, official QOJ problem statements",
+      "processing": "G 根据已下载英文 PDF 翻译并核对样例；L 根据 QOJ 官方公开 PDF 的完整交互协议整理技术摘要。",
+      "verified_at": "2026-11-17",
+      "problem_G_pdf_sha256": "cac4dc8e36b5806d7e44df238dcdb033ec4bbf02941722a99a3c576214a99996"
+    },
+    "ccpc2026xiamen": {
+      "contest_url": "https://qoj.ac/contest/4922",
+      "attribution": "第十二届中国大学生程序设计竞赛（厦门）官方中文正式赛题册，2026-11-22",
+      "pdf_filename": "statements.zh.pdf",
+      "pdf_sha256": "7d78bb9eec3761c90902d4bf6cc85bffea85bc2a6cc84dd479f3cbc9647e8581",
+      "access": "用户授权缓存；QOJ 提交需要登录与组权限，发布文件不包含账号认证信息。",
+      "processing": "逐题缓存原始 PDF 与非空原页图片，保留全部公式、样例、图标、配图及附录；样例从原 PDF 两列表格分别提取。",
+      "verified_at": "2026-11-23",
+      "problems": {
+        "A": {
+          "qoj_id": 27921,
+          "url": "https://qoj.ac/contest/4922/problem/27921",
+          "pages": [
+            3,
+            4
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-A.pdf",
+          "pdf_sha256": "0fd26d617d6671d06f8a57bdc26026419300b08623d04b8b2614b734af2e00fd"
+        },
+        "B": {
+          "qoj_id": 27922,
+          "url": "https://qoj.ac/contest/4922/problem/27922",
+          "pages": [
+            5,
+            6
+          ],
+          "sample_count": 2,
+          "pdf": "statement-xiamen-2026-B.pdf",
+          "pdf_sha256": "ff026d89c1c4a6b26b19e987d009c959ffdae353edbfe5b1afda6f5d3847e5d0"
+        },
+        "C": {
+          "qoj_id": 27923,
+          "url": "https://qoj.ac/contest/4922/problem/27923",
+          "pages": [
+            7
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-C.pdf",
+          "pdf_sha256": "f114da6a658f08919f5d257926a4ad32e48891d96c679dfd77890422547eb617"
+        },
+        "D": {
+          "qoj_id": 27924,
+          "url": "https://qoj.ac/contest/4922/problem/27924",
+          "pages": [
+            9,
+            10
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-D.pdf",
+          "pdf_sha256": "929cd12d5b6d242d37fa11632d06efc9c770f537bd8952faa12585362ec43514"
+        },
+        "E": {
+          "qoj_id": 27925,
+          "url": "https://qoj.ac/contest/4922/problem/27925",
+          "pages": [
+            11,
+            12
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-E.pdf",
+          "pdf_sha256": "cf2b85d033741b0385f12de9490e06137e31ad6f6b027eb546e410289a4e22de"
+        },
+        "F": {
+          "qoj_id": 27926,
+          "url": "https://qoj.ac/contest/4922/problem/27926",
+          "pages": [
+            13
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-F.pdf",
+          "pdf_sha256": "b0b623dd27bfe797f186c4781d70bded72db994f2a52f9e8b08bd0fa941bfdbb"
+        },
+        "G": {
+          "qoj_id": 27927,
+          "url": "https://qoj.ac/contest/4922/problem/27927",
+          "pages": [
+            15,
+            16
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-G.pdf",
+          "pdf_sha256": "605554c558184068d31f333db9049dc329cc8e1e5cacc48f289e285e29a27529"
+        },
+        "H": {
+          "qoj_id": 27928,
+          "url": "https://qoj.ac/contest/4922/problem/27928",
+          "pages": [
+            17,
+            18
+          ],
+          "sample_count": 2,
+          "pdf": "statement-xiamen-2026-H.pdf",
+          "pdf_sha256": "398c0d56add1a71532afe3e17a5468877bfe48c60e16ff295b55fad69bab9f4b"
+        },
+        "I": {
+          "qoj_id": 27929,
+          "url": "https://qoj.ac/contest/4922/problem/27929",
+          "pages": [
+            19
+          ],
+          "sample_count": 4,
+          "pdf": "statement-xiamen-2026-I.pdf",
+          "pdf_sha256": "dab0282002df04023408d0133a5ea5324c79425c0a09763abb96f966f388a409"
+        },
+        "J": {
+          "qoj_id": 27930,
+          "url": "https://qoj.ac/contest/4922/problem/27930",
+          "pages": [
+            21,
+            22
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-J.pdf",
+          "pdf_sha256": "004ec1efb813532fc0a47ae5166e9b6568afa0ff3cb6505c68af1bc515d9bfe0"
+        },
+        "K": {
+          "qoj_id": 27931,
+          "url": "https://qoj.ac/contest/4922/problem/27931",
+          "pages": [
+            23,
+            24
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-K.pdf",
+          "pdf_sha256": "0c7083be1eb7ed507fd06e06241608109d4d328ea1ab4c29e770a4147dd4a55b"
+        },
+        "L": {
+          "qoj_id": 27932,
+          "url": "https://qoj.ac/contest/4922/problem/27932",
+          "pages": [
+            25
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-L.pdf",
+          "pdf_sha256": "53202f98401d53ec1b9235fae680070ed504541b7d1b1198398e21a95e42f5bf"
+        },
+        "M": {
+          "qoj_id": 27933,
+          "url": "https://qoj.ac/contest/4922/problem/27933",
+          "pages": [
+            27,
+            28
+          ],
+          "sample_count": 1,
+          "pdf": "statement-xiamen-2026-M.pdf",
+          "pdf_sha256": "fa72cf424c2ccd909c0fc309764173955126f03589ead41451ab4a1b27b66a32"
+        }
+      }
+    },
+    "icpc2026shanghai": {
+      "contest_url": "https://qoj.ac/contest/5575",
+      "attribution": "第 51 届 ICPC 亚洲区域赛上海站官方中文正式赛题册，2026-12-06。",
+      "pdf_sha256": "0e4d93fe61daae0e2ccaedd749fa2517dfca2362da34854e4052859e37ab6e31",
+      "access": "通过已获比赛群组权限的 QOJ 账号核对比赛题单并下载中文题册。",
+      "processing": "按目录提取各题原 PDF 页面，并将 23 个非空题面页渲染为本地 PNG。按 Adobe-GB1 字符映射恢复中文正文，依据字符位置保留上下标和样例的输入输出列。",
+      "verified_at": "2026-12-14",
+      "problems": {
+        "A": {
+          "qoj_id": 30043,
+          "url": "https://qoj.ac/contest/5575/problem/30043",
+          "pages": [
+            3,
+            4
+          ],
+          "sample_count": 1,
+          "pdf": "statement-shanghai-2026-A.pdf",
+          "pdf_sha256": "dd205e8ac82ea8d392689fdbcb860dbbce7464abf0d4767dadfbb14c28551839"
+        },
+        "B": {
+          "qoj_id": 30047,
+          "url": "https://qoj.ac/contest/5575/problem/30047",
+          "pages": [
+            5
+          ],
+          "sample_count": 1,
+          "pdf": "statement-shanghai-2026-B.pdf",
+          "pdf_sha256": "1505fbb26ffed6916eacae8a7ee8c103d088c33fe464d53b6edaacff290f6f26"
+        },
+        "C": {
+          "qoj_id": 30042,
+          "url": "https://qoj.ac/contest/5575/problem/30042",
+          "pages": [
+            7
+          ],
+          "sample_count": 1,
+          "pdf": "statement-shanghai-2026-C.pdf",
+          "pdf_sha256": "851a16ff9b23897a6935f36c4c4b09f877384bb84acbb864e4faf17af4d2f07b"
+        },
+        "D": {
+          "qoj_id": 30045,
+          "url": "https://qoj.ac/contest/5575/problem/30045",
+          "pages": [
+            9
+          ],
+          "sample_count": 1,
+          "pdf": "statement-shanghai-2026-D.pdf",
+          "pdf_sha256": "42221b18ab54d8608db6e381e4354e68d29ba63dcb6c2ff419bf54c4a24dc9e2"
+        },
+        "E": {
+          "qoj_id": 30049,
+          "url": "https://qoj.ac/contest/5575/problem/30049",
+          "pages": [
+            11,
+            12
+          ],
+          "sample_count": 3,
+          "pdf": "statement-shanghai-2026-E.pdf",
+          "pdf_sha256": "d5132b64b40d52acc7e905507d88c3c14ebddc0dd8f9338f6b64dc357b5ae12c"
+        },
+        "F": {
+          "qoj_id": 30044,
+          "url": "https://qoj.ac/contest/5575/problem/30044",
+          "pages": [
+            13,
+            14
+          ],
+          "sample_count": 3,
+          "pdf": "statement-shanghai-2026-F.pdf",
+          "pdf_sha256": "322681bfce09fc89cfeeb58c52cfb9056e98268d606a8b892c8e56cb3231c5b4"
+        },
+        "G": {
+          "qoj_id": 30051,
+          "url": "https://qoj.ac/contest/5575/problem/30051",
+          "pages": [
+            15,
+            16
+          ],
+          "sample_count": 2,
+          "pdf": "statement-shanghai-2026-G.pdf",
+          "pdf_sha256": "14c017694e0c902541e6a9f0089685469861392e58dd4b57e2ceec3f0800e25e"
+        },
+        "H": {
+          "qoj_id": 30050,
+          "url": "https://qoj.ac/contest/5575/problem/30050",
+          "pages": [
+            17,
+            18
+          ],
+          "sample_count": 1,
+          "pdf": "statement-shanghai-2026-H.pdf",
+          "pdf_sha256": "68fdf11d36f2a9d744026701bf024f72ec94f975812c9dab2ab39ee5daf6e085"
+        },
+        "I": {
+          "qoj_id": 30048,
+          "url": "https://qoj.ac/contest/5575/problem/30048",
+          "pages": [
+            19
+          ],
+          "sample_count": 3,
+          "pdf": "statement-shanghai-2026-I.pdf",
+          "pdf_sha256": "2b8094b53d2e4b7d70ed8e605da3b96e330777533686857ea3c603aa86cda4cb"
+        },
+        "J": {
+          "qoj_id": 30053,
+          "url": "https://qoj.ac/contest/5575/problem/30053",
+          "pages": [
+            21,
+            22
+          ],
+          "sample_count": 1,
+          "pdf": "statement-shanghai-2026-J.pdf",
+          "pdf_sha256": "ea435a3abdbf8b1fc2fdd5543f0857b2afe3b81cc3853dbf33df243215b45945"
+        },
+        "K": {
+          "qoj_id": 30046,
+          "url": "https://qoj.ac/contest/5575/problem/30046",
+          "pages": [
+            23,
+            24
+          ],
+          "sample_count": 5,
+          "pdf": "statement-shanghai-2026-K.pdf",
+          "pdf_sha256": "f052de937321984c64f04f1504f935bbc00f5ab6e82a4de177bafe1ba59d2012"
+        },
+        "L": {
+          "qoj_id": 30054,
+          "url": "https://qoj.ac/contest/5575/problem/30054",
+          "pages": [
+            25
+          ],
+          "sample_count": 1,
+          "pdf": "statement-shanghai-2026-L.pdf",
+          "pdf_sha256": "4b5f688c2fe323d6221cb624539d349468f31ffbcf8beef02ae1e4623b18cd36"
+        },
+        "M": {
+          "qoj_id": 30052,
+          "url": "https://qoj.ac/contest/5575/problem/30052",
+          "pages": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "sample_count": 6,
+          "pdf": "statement-shanghai-2026-M.pdf",
+          "pdf_sha256": "e33d864484808c706d6e5a626ac7c8dac33fee3a9d4f37c482787ebca33ab49a"
+        }
       }
     }
   },
@@ -830,8 +1535,8 @@
           ]
         ],
         "hint": "第一个测试用例中，初始距离 $3>K=2$，两只雨鹿都先行走。在时刻 $0.5$，它们位于 $0.5$ 和 $2.5$，距离变为 $K$，第一只低头等待。第二只继续向西，在时刻 $2.5$ 到达第一只所在位置，第一只立即恢复行走。因此第一只在时刻 $0.5+2+2.5=5$ 离开，第二只在时刻 $3$ 离开。\n\n第二个测试用例中，初始距离就是 $K=3$，第一只从时刻 $0$ 等待到时刻 $3$，然后向东走 $3$ 个单位，在时刻 $6$ 离开。\n\n第三个测试用例中，第五只起初等待第六只，第四只等待第五只；即使第五只静止，第四只也必须等待。第二只起初同时等待第三只和第五只，只有这两只都到达过第二只的坐标后，它才能恢复行走。",
-        "pid": "ccpc-2026-乐山:B",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24842",
+        "source_url": "https://qoj.ac/contest/4685/problem/24842",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -853,8 +1558,8 @@
           ]
         ],
         "hint": "",
-        "pid": "ccpc-2026-乐山:C",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24843",
+        "source_url": "https://qoj.ac/contest/4685/problem/24843",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -900,8 +1605,8 @@
           ]
         ],
         "hint": "样例输出仅为展示而对齐，实际输出时，同一行的相邻整数之间至少有一个空格即可。\n\n第一个测试用例的图中，两条路径经过相同的位置。$A$ 中路径和为 $1+2+8+10+12+16+15=64$，$B$ 中为 $1+2+8+10+13+14+16=64$。图只展示了一条路径，其他所有合法路径在两个矩阵中的和也相同。\n\n![第一个样例中相同路径的元素和](/statement-leshan-2026-e-path.png)",
-        "pid": "ccpc-2026-乐山:E",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24845",
+        "source_url": "https://qoj.ac/contest/4685/problem/24845",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -932,8 +1637,8 @@
           ]
         ],
         "hint": "第一个样例中，$P=6\\cdot10^7$、$D=1.2\\cdot10^8$，期望伤害为 $1.72$。\n\n第二个样例中，最后一个槽位选择 $(10^6,9\\cdot10^7)$，得到 $P=2.6\\cdot10^7$、$D=1.15\\cdot10^8$，期望伤害为 $1.299$。选择另一件装备的期望伤害为 $1.169$。\n\n第三个样例中，$P=1.8\\cdot10^8$、$D=6\\cdot10^7$，暴击率按 $10^8$ 封顶，因此期望伤害为 $1.6$。",
-        "pid": "ccpc-2026-乐山:F",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24846",
+        "source_url": "https://qoj.ac/contest/4685/problem/24846",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -964,8 +1669,8 @@
           ]
         ],
         "hint": "第一个样例中，初始的 $2^2=4$ 种方向选择都合法。将 $a_1$ 设为 $8$ 后，“第一根向右、第二根向左”占据的区间为 $[0,8]$ 和 $[7,10]$，有正长度的交集，因此还剩 $3$ 种合法方案。",
-        "pid": "ccpc-2026-乐山:G",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24847",
+        "source_url": "https://qoj.ac/contest/4685/problem/24847",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -992,8 +1697,8 @@
           ]
         ],
         "hint": "",
-        "pid": "ccpc-2026-乐山:H",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24848",
+        "source_url": "https://qoj.ac/contest/4685/problem/24848",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -1024,8 +1729,8 @@
           ]
         ],
         "hint": "样例一中，车站 $2$ 只能选择车站 $1$。第一班车可以在 $0,1,2$ 发车，第二班可以在 $1,2,3$ 发车，且第一班必须严格早于第二班，所以方案数为 $3+2+1=6$。\n\n样例二有四种下一站选择：$3\\to1,4\\to2$；$3\\to2,4\\to2$；$3\\to2,4\\to3$；$3\\to4,4\\to2$。每座普通车站的唯一班次都能在时刻 $0$ 或 $1$ 发车，答案为 $4\\cdot2^2=16$。\n\n样例三中，两座普通车站的列车都无法及时到达终点站。即使让它们互为下一站，也无法保证乘客到达终点站，因此答案为 $0$。",
-        "pid": "ccpc-2026-乐山:I",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24849",
+        "source_url": "https://qoj.ac/contest/4685/problem/24849",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -1047,8 +1752,8 @@
           ]
         ],
         "hint": "第一个测试用例中，将第 $2$ 到第 $5$ 种药分别喂给四只不同的老鼠。若有老鼠死亡，就能识别对应药物；若全部存活，则第 $1$ 种药有毒。\n\n第二个测试用例中，两种药都没有样本，无法区分。\n\n第四个测试用例只有一种药，不需要实验就知道它有毒，因此答案为 $0$。",
-        "pid": "ccpc-2026-乐山:J",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24850",
+        "source_url": "https://qoj.ac/contest/4685/problem/24850",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -1071,8 +1776,8 @@
           ]
         ],
         "hint": "第一个测试用例中，任何区间的凸包面积都是 $0$。\n\n第二个测试用例中，区间 $[4,7]$ 的四个点的凸包面积为正，且原点位于其内部。不存在更短的合法区间，所以答案为 $4$。图中实心圆为区间 $[4,7]$ 的点，空心圆为其余点，阴影为所选四点的凸包。\n\n![区间四到七的凸包包含原点](/statement-leshan-2026-k-hull.png)",
-        "pid": "ccpc-2026-乐山:K",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24851",
+        "source_url": "https://qoj.ac/contest/4685/problem/24851",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -1094,8 +1799,8 @@
           ]
         ],
         "hint": "第一个测试用例中，交换位置 $2,3$，得到 `aabb`。相等的相邻对为 $(1,2)$ 和 $(3,4)$，答案为 $2$。\n\n第二个测试用例选择左端点 $2,7$，得到 `aabbcaabb`，两次交换使用的位置互不相同，共有 $4$ 对相邻相等字母。",
-        "pid": "ccpc-2026-乐山:L",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24852",
+        "source_url": "https://qoj.ac/contest/4685/problem/24852",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
       }
     },
@@ -1117,9 +1822,1560 @@
           ]
         ],
         "hint": "样例展示了一次交互，输入和输出交错发生，不应将样例输入当作普通批处理数据。",
-        "pid": "ccpc-2026-乐山:M",
-        "source_url": "https://qoj.ac/contest/4685",
+        "pid": "QOJ24853",
+        "source_url": "https://qoj.ac/contest/4685/problem/24853",
         "background": "来源：用户提供的 QOJ 乐山补题场题面截图（2026-11-09）；按截图整理中文题面，保留样例、约束和交互规则。"
+      }
+    },
+    "icpc-2026-南京:A": {
+      "problem_key": "qoj:24854",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24854",
+        "title": "A. 瞧，昨日七次重现",
+        "description": "继 2018 至 2025 年成功承办赛事之后，南京航空航天大学（NUAA）将连续第九年承办国际大学生程序设计竞赛（ICPC）。\n\n在 2018 与 2019 年，\"中二之力\"队与\"三个顶俩\"队为清华大学赢得了冠军。在 2020，2021 与 2022 年，北京大学的\"逆十字\"队赢得三连冠。在 2023 年，来自北京大学的另一支队伍\"重生之我是菜狗\"赢得了冠军。在 2024 年，浙江大学的\"来生\"队摘得桂冠。在 2025 年，清华大学的\"零基础新生 1 队\"赢得了冠军。\n\n今年，将会有约 330 支队伍参与南京站的竞赛。本次竞赛将会颁发至多 33 项金奖，66 项银奖与 99 项铜奖（数字仅供参考）。让我们期待选手们出色的表现！我们还想要感谢竞赛组委会与志愿者们的努力付出。感谢你们为本次竞赛做出的贡献！\n\n![官方题面配图](/statement-nanjing-2026-problem_24854_1.jpg)\n\n*在 2023 ICPC 国际大学生程序设计竞赛亚洲区域赛（南京站）中拍摄的照片*\n\n在 2018 年的竞赛中，K 题《袋鼠谜题》要求选手为以下游戏构造一个操作序列：\n\n谜题由一个 $n$ 行 $m$ 列的网格（$1 \\le n, m \\le 20$）组成，且有一些（至少 $2$ 只）袋鼠位于网格中。玩家的目标是控制袋鼠并把它们聚集在同一个格子中。一些格子里有墙，袋鼠无法进入这些有墙的格子，而其它格子是空的。袋鼠可以从一个空格子移动到上，下，左，右相邻的另一个空格子中。\n\n游戏开始时，每个空格子里都有一只袋鼠。玩家可以通过键盘上 U，D，L，R 四个按键控制袋鼠的移动。所有袋鼠会同时根据您按下的按键移动。\n\n选手需要构造一个长度至多为 $5 \\times 10^4$ 且由 U，D，L，R 组成的操作序列以达成目标。\n\n在 2020 年的竞赛中，A 题《啊，昨日重现》要求选手构造一张输入地图，以证明以下代码并不是上述问题的解：\n\n```text\n#include <bits/stdc++.h>\nusing namespace std;\nstring s = \"UDLR\";\nint main()\n{\n  srand(time(NULL));\n  for (int i = 1; i <= 50000; i++) putchar(s[rand() % 4]);\n  return 0;\n}\n```\n\n此外，在 2021 年的竞赛（A 题，《呀，昨日再次重现》），2022 年的竞赛（A 题，《停停，昨日请不要再重现》），2023 年的竞赛（A 题，《酷，昨日四次重现》），2024 年的竞赛（A 题，《嘿，有看到我的袋鼠吗？》），和 2025 年的竞赛（A 题，《哇，昨日六次重现》）中，每年都有一道与袋鼠相关的问题！我们很想向您介绍所有这些问题，但如果我们每年都这样做，在 3026 年的竞赛中将会有一道题拥有长达 500 页的题面。因此，这次我们省略它们。另外，您可能已经在热身赛中见过它们了。\n\n在 2026 年的竞赛中，如大家期待的那样，袋鼠题又回来啦！我们不知道为什么命题组的成员们那么喜欢袋鼠，但题目如下：\n\n给定一张 $n$ 行 $m$ 列的网格，令 $(i, j)$ 表示位于第 $i$ 行第 $j$ 列的格子。初始时，左上角为 $(r_1, c_1)$、右下角为 $(r_2, c_2)$ 的子矩形中，每个格子各有一只袋鼠，其它格子是空的。\n\n相似地，袋鼠可以被键盘上的 `U`，`D`，`L`，`R` 键控制。所有袋鼠会同时根据按下的按键移动。具体来说，对于一只位于 $(i, j)$ 的袋鼠：\n\n- 按键 `U`：它会移动到 $(i - 1, j)$。\n\n- 按键 `D`：它会移动到 $(i + 1, j)$。\n\n- 按键 `L`：它会移动到 $(i, j - 1)$。\n\n- 按键 `R`：它会移动到 $(i, j + 1)$。\n\n对于每对水平或竖直相邻的格子，我们记录所有袋鼠跨越这两个格子之间的边界的总次数。无论袋鼠向哪个方向移动，都会使对应的记录增加。\n\n给定所有袋鼠的初始位置以及上述记录，构造一个字典序最小的操作序列（或判断不存在这样的序列），同时满足以下要求：\n\n- 所有袋鼠在格子之间移动的总次数与给定的记录相同。\n\n- 操作序列不能让任何一只袋鼠掉出网格。也就是说，在每次操作后，每只袋鼠都必须满足 $1 \\le i \\le n$ 且 $1 \\le j \\le m$。\n\n袋鼠的最终位置没有要求。字符的字典序为 $\\texttt{D} < \\texttt{L} < \\texttt{R} < \\texttt{U}$。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\le T \\le 10^4$）表示测试数据组数，对于每组测试数据：\n\n第一行输入两个整数 $n$ 和 $m$（$2 \\le n, m \\le 2 \\times 10^5$，$n \\times m \\le 4 \\times 10^5$），表示网格的行数和列数。\n\n第二行输入四个整数 $r_1$，$c_1$，$r_2$ 和 $c_2$（$1 \\le r_1 \\le r_2 \\le n$，$1 \\le c_1 \\le c_2 \\le m$），表示初始时袋鼠所在子矩形的左上角和右下角。\n\n对于接下来的 $n$ 行，第 $i$ 行输入 $(m - 1)$ 个整数 $h_{i, 1}, h_{i, 2}, \\ldots, h_{i, m - 1}$（$0 \\le h_{i, j} \\le 2 \\times 10^6$），其中 $h_{i, j}$ 表示所有袋鼠在格子 $(i, j)$ 与 $(i, j + 1)$ 之间一共移动了几次。\n\n对于接下来的 $(n - 1)$ 行，第 $i$ 行输入 $m$ 个整数 $v_{i, 1}, v_{i, 2}, \\ldots, v_{i, m}$（$0 \\le v_{i, j} \\le 2 \\times 10^6$），其中 $v_{i, j}$ 表示所有袋鼠在格子 $(i, j)$ 与 $(i + 1, j)$ 之间一共移动了几次。\n\n保证每组测试数据满足 $\\sum\\limits_{i = 1}^{n} \\sum\\limits_{j = 1}^{m - 1} h_{i, j} + \\sum\\limits_{i = 1}^{n - 1} \\sum\\limits_{j = 1}^{m} v_{i, j} > 0$。\n\n保证所有数据 $n \\times m$ 之和不超过 $4 \\times 10^5$。保证所有有解数据的答案长度之和不超过 $2 \\times 10^6$。",
+        "output_format": "每组测试数据输出一行。如果存在符合要求的操作序列，输出字典序最小的操作序列；否则输出 `Impossible`。",
+        "samples": [
+          [
+            "3\n3 4\n2 2 2 3\n1 2 1\n0 0 0\n1 2 1\n1 3 3 1\n1 3 3 1\n4 5\n1 1 2 3\n0 0 0 0\n1 2 2 1\n1 3 3 2\n0 1 1 1\n1 1 1 0 0\n1 2 3 2 1\n0 1 2 2 1\n3 3\n2 1 2 1\n1 0\n1 0\n0 0\n1 1 1\n0 0 0",
+            "DLUURDDRUULD\nDRDRUL\nImpossible"
+          ]
+        ],
+        "hint": "",
+        "source_url": "https://qoj.ac/contest/4686/problem/24854/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:B": {
+      "problem_key": "qoj:24855",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24855",
+        "title": "B. 环线",
+        "description": "某大学校园里共有 $n$ 座站点，编号为 $1$ 到 $n$。\n\n校园中有一条环形摆渡车线路，经过所有站点。具体来说：\n\n- 对于每个 $1 \\leq i < n$，站点 $i$ 与站点 $(i+1)$ 之间有一趟双向班车；\n\n- 站点 $n$ 与站点 $1$ 之间也有一趟双向班车。\n\n除此之外，其中有 $k$ 座站点是换乘中心。每座换乘中心都开设了往返其他所有站点的双向班车。也就是说，若站点 $i$ 或站点 $j$ 中至少有一座是换乘中心，则 $i$ 与 $j$ 之间也有一趟双向班车。\n\n摆渡车有特殊的收费规则：每座站点都有一个系数，第 $i$ 座站点的系数为 $a_i$。若站点 $i$ 与站点 $j$ 之间有一趟班车，则乘坐这趟班车的费用为 $a_i \\times a_j$。一次出行的总费用，等于途中乘坐的所有班车的费用之和。\n\n现在有 $q$ 次询问。每次询问包含两个不同的站点 $u_i$ 和 $v_i$，求从站点 $u_i$ 到达站点 $v_i$ 的最小总费用。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\leq T \\leq 10^4$），表示测试数据组数。对于每组测试数据：\n\n第一行输入三个正整数 $n$、$k$ 和 $q$（$3 \\leq n \\leq 5 \\cdot 10^5$，$1 \\leq k \\leq n$，$1 \\leq q \\leq 10^6$），分别表示站点数量、换乘中心数量和询问数量。\n\n第二行输入 $n$ 个正整数 $a_1, a_2, \\dots, a_n$（$1 \\leq a_i \\leq 10^6$），表示每座站点的系数。\n\n第三行输入 $k$ 个互不相同的正整数 $p_1, p_2, \\dots, p_k$（$1 \\leq p_i \\leq n$），表示所有换乘中心的编号。\n\n对于接下来的 $q$ 行，第 $i$ 行输入两个正整数 $u_i$ 和 $v_i$（$1 \\leq u_i, v_i \\leq n$，$u_i \\neq v_i$），表示询问从站点 $u_i$ 到站点 $v_i$ 的最小总费用。\n\n保证所有测试数据中 $n$ 的总和不超过 $5 \\cdot 10^5$，$q$ 的总和不超过 $10^6$。",
+        "output_format": "对于每次询问，输出一行，包含一个整数，表示从站点 $u_i$ 到站点 $v_i$ 的最小总费用。",
+        "samples": [
+          [
+            "2\n5 2 4\n2 3 1 4 2\n2 5\n1 3\n4 1\n2 4\n3 5\n7 2 7\n2 6 3 5 4 1 7\n2 5\n1 3\n3 4\n2 5\n2 7\n5 1\n4 7\n6 7",
+            "6\n10\n7\n2\n20\n15\n10\n13\n8\n31\n7"
+          ]
+        ],
+        "hint": "对于第一组样例数据：\n\n对于第一次询问，可以选择路径 $1 \\rightarrow 5 \\rightarrow 3$。费用为 $2 \\times 2 + 2 \\times 1 = 6$。\n\n对于第二次询问，可以选择路径 $4 \\rightarrow 3 \\rightarrow 5 \\rightarrow 1$。费用为 $4 \\times 1 + 1 \\times 2 + 2 \\times 2 = 10$。\n\n对于第三次询问，可以选择路径 $2 \\rightarrow 3 \\rightarrow 4$。费用为 $3 \\times 1 + 1 \\times 4 = 7$。\n\n对于第四次询问，可以选择路径 $3 \\rightarrow 5$，费用为 $1 \\times 2 = 2$。",
+        "source_url": "https://qoj.ac/contest/4686/problem/24855/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:C": {
+      "problem_key": "qoj:24856",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24856",
+        "title": "C. 又是沙堆",
+        "description": "有一个 $n$ 行 $m$ 列的网格。令 $(i, j)$ 表示第 $i$ 行第 $j$ 列的格子。\n\n一个沙堆由一个中心格子 $(x,y)$（位于网格内）和一个整数高度 $h \\ge n+m-2$ 描述。它会向格子 $(i,j)$ 贡献 $(h-|i-x|-|j-y|)$ 粒沙子。高度 $h$ 的下限保证每个格子得到的沙子数量非负。\n\n一开始有 $k$ 个沙堆，您可以添加更多沙堆。每个新添加的沙堆的中心格子也必须位于网格内，且高度也是不小于 $(n+m-2)$ 的整数。每个新沙堆的中心和高度可以不同。多个沙堆可以拥有相同的中心。\n\n求最少需要添加多少个沙堆，才能使每个格子中的沙子数量都相同，或表明无解。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\le T \\le 10^4$），表示测试数据组数。对于每组测试数据：\n\n第一行输入三个整数 $n$、$m$ 和 $k$（$1 \\le n, m \\le 10^6$，$1 \\le k \\le 2 \\times 10^5$），分别表示网格的行数、列数和已有沙堆的数量。\n\n对于接下来的 $k$ 行，第 $i$ 行输入三个整数 $x_i$、$y_i$ 和 $h_i$（$1 \\le x_i \\le n$，$1 \\le y_i \\le m$，$n+m-2 \\le h_i \\le 10^9$），表示第 $i$ 个已有沙堆的中心和高度。多个沙堆可以拥有相同的中心。\n\n保证所有测试数据中 $k$ 的总和不超过 $2 \\times 10^5$。",
+        "output_format": "每组测试数据输出一行，包含一个整数，表示最少要添加几个沙堆，才能使每个格子中的沙子数量都相同。如果无法做到，输出 `-1`。",
+        "samples": [
+          [
+            "3\n1 1 3\n1 1 0\n1 1 1\n1 1 100\n2 2 1\n2 1 10\n2 3 2\n1 1 10\n1 3 9",
+            "0\n1\n2"
+          ]
+        ],
+        "hint": "对于第二组样例数据，可以添加一个中心为 $(1, 2)$、高度为 $10$ 的沙堆，使得每个格子中都有 $18$ 粒沙子。\n\n对于第三组样例数据，可以添加一个中心为 $(2, 1)$、高度为 $8$ 的沙堆，以及另一个中心为 $(2, 3)$、高度为 $7$ 的沙堆，使得每个格子中都有 $28$ 粒沙子。",
+        "source_url": "https://qoj.ac/contest/4686/problem/24856/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:D": {
+      "problem_key": "qoj:24857",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24857",
+        "title": "D. 砝码",
+        "description": "有 $n$ 枚砝码可以购买，第 $i$ 枚的质量为 $w_i$，价格为 $c_i$。\n\n如果一个砝码集合能凑出从 $1$ 到总质量之间的任何整数质量，则称该集合是完备的。更正式地，称一个砝码集合 $\\mathbb{U}$ 是完备的，当且仅当对于从 $1$ 到 $\\sum\\limits_{i \\in \\mathbb{U}} w_i$ 之间（含两端）的每个整数质量 $x$，都存在一个子集 $\\mathbb{A} \\subseteq \\mathbb{U}$，使得 $\\sum\\limits_{i \\in \\mathbb{A}} w_i = x$。特别地，空集合也是完备的。\n\n您可以购买每枚砝码至多一次，购买总价不能超过 $m$。您购买的砝码集合必须是完备的。同时，对于任意一枚已购买的砝码，如果仅遗失这一枚砝码，则剩余的砝码集合仍要是完备的。\n\n求能购买的砝码的最大总质量。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\le T \\le 500$），表示测试数据组数。对于每组测试数据：\n\n第一行输入两个整数 $n$ 和 $m$（$1 \\le n, m \\le 5000$），表示可购买的砝码数量与您的预算。\n\n对于接下来的 $n$ 行，第 $i$ 行输入两个整数 $w_i$ 和 $c_i$（$1 \\le w_i \\le 10^9$，$1 \\le c_i \\le 5000$），表示第 $i$ 枚砝码的质量与价格。\n\n保证所有测试数据中 $n$ 的总和与 $m$ 的总和均不超过 $5000$。",
+        "output_format": "每组测试数据输出一行，包含一个整数，表示所购砝码的最大总质量。",
+        "samples": [
+          [
+            "3\n7 60\n1 12\n3 12\n4 14\n9 10\n5 11\n2 13\n1 10\n3 5\n1 5\n2 5\n3 5\n2 10\n2 5\n3 5",
+            "12\n1\n0"
+          ]
+        ],
+        "hint": "",
+        "source_url": "https://qoj.ac/contest/4686/problem/24857/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:E": {
+      "problem_key": "qoj:24858",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24858",
+        "title": "E. 卡牌",
+        "description": "Yuki 有 $n$ 张卡牌 $(a_1,b_1), (a_2,b_2), \\dots, (a_n,b_n)$，其中 $a_i$ 代表卡牌的数值，$b_i$ 代表卡牌的阈值。她有一个初始为空的序列 $S$，并打算挑选一些卡牌逐个加入到 $S$ 的末尾。\n\n然而将这些卡牌添加到 $S$ 末尾时存在一些约束条件。这些卡牌分为两种类型：\n\n- 对于类型为 $1$ 的卡牌 $i$，只有满足以下条件之一才能被添加：要么 $S$ 为空，要么当前 $S$ 末尾卡牌的数值不大于 $b_i$ 。\n\n- 对于类型为 $2$ 的卡牌 $i$，只有满足以下条件之一才能被添加：要么 $S$ 为空，要么当前 $S$ 末尾卡牌的数值不小于 $b_i$。\n\nYuki 喜欢数值大的序列，但不喜欢数值递增的序列。因此，她在挑选和添加卡牌时，总会确保 $S$ 中的卡牌数值构成一个递减序列，且该序列的字典序最大。例如，若 Yuki 有类型 $1$ 的卡牌 $(5,1)^1, (2,5)^1, (4,3)^1$，类型 $2$ 的卡牌 $(4,5)^2, (3,5)^2$，最后的 $S$ 将会是 $(5,1)^1, (4,5)^2, (2,5)^1$。\n\n此处对字典序的定义如下：对于长度为 $n$ 的序列 $A$ 和长度为 $m$ 的序列 $B$，称前者的字典序小于后者，若 $A$ 是 $B$ 的前缀，或存在某个下标 $k$（$k<n$ 且 $k<m$）使得 $a_1=b_1, a_2=b_2, \\dots, a_k=b_k, a_{k+1}<b_{k+1}$。\n\nYuki 的朋友 Alice 知道了这件事后，决定和 Yuki 开个玩笑。在接下来的 $m$ 天，每天 Alice 要么从自己的卡牌册中拿一张卡牌塞进 Yuki 的卡牌册中；要么从 Yuki 的卡牌册中偷走一张卡牌。但 Alice 不希望 Yuki 发现她的卡牌册被动了手脚。如果每天在 Alice 操作之后，Yuki 用自己的卡牌册按规则构成序列 $S$，发现 $S$ 的最终长度与前一天不一样，就会发现卡牌册被人动了手脚。请帮 Alice 计算每天在她操作之后，按规则构建的序列 $S$ 的最终长度。",
+        "input_format": "每个测试文件只有一组测试数据。\n\n第一行输入两个整数 $n$ 和 $m$（$1\\leq n\\leq 10^4$，$1\\leq m\\leq 2 \\times 10^5$），表示 Yuki 最初拥有的卡片数量和 Alice 决定开玩笑的天数。\n\n对于接下来 $n$ 行，每行描述 Yuki 拥有的一张卡片。第 $i$ 行输入三个整数 $a_i$，$b_i$ 和 $t_i$（$1\\leq a_i,b_i\\leq 5 \\times 10^5$，$t_i\\in \\{1, 2\\}$），分别表示第 $i$ 张卡片 $(a_i,b_i)^{t_i}$ 的数值、阈值和类型。\n\n对于接下来 $m$ 行，每行描述 Alice 开玩笑的一天。第 $i$ 行输入三个整数 $a_i$, $b_i$ 和 $t_i$（$1\\leq a_i,b_i\\leq 5 \\times 10^5$，$t_i\\in \\{-1, -2, 1, 2\\}$），分别表示 Alice 操作的卡片 $(a_i,b_i)^{|t_i|}$ 的数值，阈值和类型。$t_i>0$ 表示 Alice 将添加一张类型为 $t_i$ 的卡片，而 $t_i<0$ 表示 Alice 将偷走一张类型为 $-t_i$ 的卡片。保证当 Alice 偷走某张卡片 $(a_i,b_i)^{-t_i}$ 时，它一定当前存在于 Yuki 的收藏中。",
+        "output_format": "第一行输出一个整数，表示 Yuki 在 Alice 开玩笑之前从她的收藏中得到的序列 $S$ 的长度。\n\n接下来 $m$ 行，在第 $i$ 行中，输出一个整数，表示 Yuki 在 Alice 开完 $i$ 天的玩笑后从她的收藏中得到的序列 $S$ 的长度。",
+        "samples": [
+          [
+            "2 5\n5 1 1\n4 5 2\n5 1 -1\n3 5 2\n2 5 1\n4 3 1\n5 1 1",
+            "2\n1\n1\n2\n2\n3"
+          ],
+          [
+            "2 2\n1 4 1\n2 2 2\n3 5 1\n4 1 2",
+            "2\n3\n4"
+          ],
+          [
+            "1 6\n12 19 2\n7 10 2\n12 19 -2\n12 18 1\n13 22 2\n12 18 -1\n10 15 2",
+            "1\n2\n1\n2\n3\n2\n2"
+          ],
+          [
+            "4 4\n9 2 2\n1 6 2\n1 9 2\n1 7 1\n4 2 1\n1 9 -2\n1 6 -2\n8 3 2",
+            "2\n2\n2\n1\n2"
+          ]
+        ],
+        "hint": "",
+        "source_url": "https://qoj.ac/contest/4686/problem/24858/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:F": {
+      "problem_key": "qoj:24859",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24859",
+        "title": "F. 骰子游戏",
+        "description": "《天国：拯救 II》是一款精彩的叙事驱动型角色扮演游戏。玩家可以走进 15 世纪的欧洲，体验丰富多彩的开放世界。不过在本题中，我们就不深入主角亨利的史诗级旅程了，而是考虑其中的骰子小游戏。\n\n![官方题面配图](/statement-nanjing-2026-problem_24859_1.jpg)\n\n给定一些骰子，每颗骰子都显示了一个从 $1$ 到 $6$（含两端）的整数，其中显示点数 $i$ 的骰子有 $a_i$ 颗。您可以执行以下操作任意次（包括零次）：移除特定组合的骰子，并根据下表增加您的分数。\n\n| **组合** | **分数** | **组合** | **分数** |\n| --- | --- | --- | --- |\n| $\\{1\\}$ | $100$ | $\\{1, 1, 1\\}$ | $1000$ |\n| $\\{5\\}$ | $50$ | $\\{2, 2, 2\\}$ | $200$ |\n| $\\{1, 2, 3, 4, 5\\}$ | $500$ | $\\{3, 3, 3\\}$ | $300$ |\n| $\\{2, 3, 4, 5, 6\\}$ | $750$ | $\\{4, 4, 4\\}$ | $400$ |\n| $\\{1, 2, 3, 4, 5, 6\\}$ | $1500$ | $\\{5, 5, 5\\}$ | $500$ |\n| $\\{6, 6, 6\\}$ | $600$ |  |  |\n\n容易看出，即使一开始的骰子组合相同，不同的操作也可能会导致不同的最终分数。例如，考虑骰子组合 $\\{1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5\\}$。如果您首先选择移除 $\\{1, 2, 3, 4, 5\\}$，然后每次再移除一个 $\\{5\\}$，则您的最终分数为 $500 + 50 + 50 = 600$。然而，如果您选择移除 $\\{1\\}$，然后移除 $\\{2, 2, 2\\}$，然后移除 $\\{3, 3, 3\\}$，然后移除 $\\{4, 4, 4\\}$，然后移除 $\\{5, 5, 5\\}$，您的最终分数将为 $100 + 200 + 300 + 400 + 500 = 1500$。\n\n您的初始分数为 $0$。您不需要移除所有的骰子。求您能获得的最高得分。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\le T \\le 10^5$），表示测试数据组数。对于每组测试数据：\n\n仅一行输入六个整数 $a_1, a_2, \\ldots, a_6$（$0 \\le a_i \\le 10^9$），其中 $a_i$ 表示显示点数 $i$ 的骰子有几颗。",
+        "output_format": "每组测试数据输出一行，包含一个整数，表示您能获得的最高得分。",
+        "samples": [
+          [
+            "4\n1 3 3 3 3 0\n4 1 0 0 0 0\n0 0 0 0 0 2\n0 0 0 0 0 0",
+            "1500\n1100\n0\n0"
+          ]
+        ],
+        "hint": "第一组样例数据已在题目描述中解释。\n\n对于第二组样例数据，我们可以首先移除 $\\{1, 1, 1\\}$，然后移除 $\\{1\\}$。最终得分为 $1000 + 100 = 1100$。\n\n对于第三组样例数据，我们无法移除任何骰子。最终得分为 $0$。",
+        "source_url": "https://qoj.ac/contest/4686/problem/24859/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:G": {
+      "problem_key": "qoj:24860",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24860",
+        "title": "G. 序列",
+        "description": "给定两个整数序列 $A = a_1, a_2, \\ldots, a_n$ 和 $B = b_1, b_2, \\ldots, b_n$，您可以对序列 $A$ 进行任意次以下操作（包括零次）：\n\n- 花费代价 $x$，选择两个下标 $i$ 和 $j$，满足 $1 \\le i, j \\le n$ 且 $|i - j| = 1$，将 $a_i$ 改为 $a_j$ 当前的值。\n\n- 花费代价 $y$，选择一个满足 $1 \\le i \\le n$ 的下标 $i$，将 $a_i$ 改为任意整数。\n\n求将序列 $A$ 变成序列 $B$ 的最小总代价。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\le T \\le 500$），表示测试数据组数。对于每组测试数据：\n\n第一行输入三个整数 $n$、$x$ 和 $y$（$1 \\le n \\le 500$，$1 \\le x, y \\le 10^9$），表示序列长度和两种操作的代价。\n\n第二行输入 $n$ 个整数 $a_1, a_2, \\ldots, a_n$（$1 \\le a_i \\le 2n$），表示初始序列。\n\n第三行输入 $n$ 个整数 $b_1, b_2, \\ldots, b_n$（$1 \\le b_i \\le 2n$），表示目标序列。\n\n保证所有测试数据中 $n$ 的总和不超过 $500$。",
+        "output_format": "每组测试数据输出一行，包含一个整数，表示最小总代价。",
+        "samples": [
+          [
+            "3\n5 1 10\n1 5 2 7 2\n1 5 1 5 1\n5 10 1\n1 5 2 7 2\n1 5 1 5 1\n1 10 100\n1\n1",
+            "22\n3\n0"
+          ]
+        ],
+        "hint": "",
+        "source_url": "https://qoj.ac/contest/4686/problem/24860/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:H": {
+      "problem_key": "qoj:24861",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24861",
+        "title": "H. 收缩的树",
+        "description": "给定一棵有 $n$ 个节点的树，节点编号从 $1$ 到 $n$。初始时，节点 $i$ 的权值为 $a_i$。\n\n恰好进行 $k$ 次以下操作：从当前树的所有边中等概率随机选择一条边，删除这条边，并将它的两个端点合并成一个新节点。如果两个端点的权值分别为 $x$ 和 $y$，新节点的权值为 $\\max(x, y)$。原来与任一端点相连的其余边，均改为与新节点相连。\n\n求操作结束后所有叶子的权值之和的期望，答案对 $998\\, 244\\, 353$ 取模输出。叶子指度数恰好为 $1$ 的节点。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\le T \\le 10^4$），表示测试数据组数。对于每组测试数据：\n\n第一行输入两个整数 $n$ 和 $k$（$2 \\le n \\le 4 \\times 10^5$，$0 \\le k \\le n - 2$），分别表示节点数和操作次数。\n\n第二行输入 $n$ 个整数 $a_1, a_2, \\ldots, a_n$（$1 \\le a_i \\le 10^9$），表示各节点的初始权值。\n\n对于接下来的 $(n - 1)$ 行，第 $i$ 行输入两个整数 $u_i$ 和 $v_i$（$1 \\le u_i, v_i \\le n$，$u_i \\ne v_i$），表示第 $i$ 条边连接节点 $u_i$ 和 $v_i$。\n\n保证所有测试数据的 $n$ 之和不超过 $4 \\times 10^5$。",
+        "output_format": "每组测试数据输出一行，包含一个整数，表示所求期望对 $998\\, 244\\, 353$ 取模的结果。\n\n形式化地，设期望的最简分数表示为 $\\frac{p}{q}$。输出满足 $0 \\le z < 998\\, 244\\, 353$ 且 $zq \\equiv p \\pmod{998\\, 244\\, 353}$ 的唯一整数 $z$。可以证明，$q$ 不会被 $998\\, 244\\, 353$ 整除。",
+        "samples": [
+          [
+            "3\n5 1\n1 7 4 2 6\n1 2\n2 3\n2 4\n1 5\n5 2\n1 7 4 2 6\n1 2\n2 3\n2 4\n1 5\n2 0\n10 20\n1 2",
+            "499122187\n166374068\n30"
+          ]
+        ],
+        "hint": "",
+        "source_url": "https://qoj.ac/contest/4686/problem/24861/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:I": {
+      "problem_key": "qoj:24862",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24862",
+        "title": "I. 左移 4",
+        "description": "有一个一开始为空的多重集合，我们将依次加入 $n$ 个字符串。每次加入一个字符串后，求最小的正整数 $k$，满足如果我们将多重集合中每个字符串左移 $k$ 次，得到的多重集合与原来完全相同。也就是说，每种字符串的出现次数都必须保持不变。\n\n由于答案可能很大，请将答案对 $998\\,244\\,353$ 取模后输出。请注意：取模只是为了方便输出，您需要最小化的是取模之前的答案。\n\n如果您不了解字符串的左移操作，这里有一个更正式的定义：对于一个长度为 $m$ 的字符串 $S = s_0s_1\\cdots s_{m-1}$，将其左移 $d$ 次后，将得到字符串 $s_{(d+0)\\bmod m}s_{(d+1)\\bmod m}\\cdots s_{(d+m-1)\\bmod m}$。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1\\le T\\le 10^4$），表示测试数据组数。对于每组测试数据：\n\n第一行输入一个整数 $n$（$1\\le n\\le 2\\times 10^5$），表示依次加入的字符串个数。\n\n对于接下来的 $n$ 行，第 $i$ 行输入一个仅由小写英文字母组成的字符串 $S_i$（$1\\le |S_i|\\le 10^6$）。\n\n保证所有测试数据中 $n$ 的总和不超过 $2\\times 10^5$，所有字符串的总长度不超过 $10^6$。",
+        "output_format": "每组测试数据输出一行，包含 $n$ 个由单个空格分隔的整数，其中第 $i$ 个整数表示加入 $S_i$ 后的答案对 $998\\,244\\,353$ 取模的结果。",
+        "samples": [
+          [
+            "3\n3\nxyxy\nyxyx\nxyxy\n4\nabc\nab\nbca\ncab\n4\nicpc\nnanjing\nregional\ncontest",
+            "2 1 2\n3 6 6 2\n4 28 56 56"
+          ]
+        ],
+        "hint": "",
+        "source_url": "https://qoj.ac/contest/4686/problem/24862/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:J": {
+      "problem_key": "qoj:24863",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24863",
+        "title": "J. 宝可梦生态调查",
+        "description": "在一座美丽的岛屿上，有 $n$ 个地点，地点之间由小路相连，构成一棵树结构。任意两个地点之间都恰好存在一条简单路径，它包含的小路数量称为这两个地点之间的距离。\n\n小智正在寻找一只行踪神秘的宝可梦。一路上，他收集到了 $m$ 条目击信息。第 $i$ 条信息声称，这只宝可梦曾在地点 $x_i$ 附近出现，它可能的活动范围是所有与 $x_i$ 距离不超过 $r_i$ 的地点。\n\n不过，并不是每条信息都值得相信。小智决定从这 $m$ 条信息中选择恰好 $k$ 条，并将这些信息所描述范围的交集作为搜索区域。\n\n请您帮助小智选出 $k$ 条信息，使搜索区域中包含的地点数量尽可能多，并输出这个最大的地点数量。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\le T \\le 10^5$），表示测试数据组数。对于每组测试数据：\n\n第一行输入三个整数 $n$、$m$ 和 $k$（$1 \\le n, m \\le 10^5$，$1 \\le k \\le m$），分别表示地点数量、目击信息数量以及需要选择的信息数量。地点编号为 $1$ 到 $n$。\n\n对于接下来的 $(n - 1)$ 行，第 $i$ 行输入两个整数 $u_i$ 和 $v_i$（$1 \\le u_i, v_i \\le n$），表示地点 $u_i$ 和地点 $v_i$ 之间有一条小路。保证这些小路构成一棵树。\n\n对于接下来的 $m$ 行，第 $i$ 行输入两个整数 $x_i$ 和 $r_i$（$1 \\le x_i \\le n$，$0 \\le r_i \\le n$），表示第 $i$ 条目击信息认为宝可梦可能出现在与地点 $x_i$ 距离不超过 $r_i$ 的地点中。\n\n保证所有测试数据中 $n$ 的总和与 $m$ 的总和均不超过 $10^5$。",
+        "output_format": "每组测试数据输出一行，包含一个整数，表示选择恰好 $k$ 条目击信息后，它们所描述范围的交集最多能够包含的地点数量。",
+        "samples": [
+          [
+            "2\n5 4 2\n1 2\n2 3\n3 4\n4 5\n2 1\n4 1\n3 2\n1 0\n3 3 2\n1 2\n1 3\n1 0\n2 0\n3 0",
+            "3\n0"
+          ]
+        ],
+        "hint": "",
+        "source_url": "https://qoj.ac/contest/4686/problem/24863/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:K": {
+      "problem_key": "qoj:24864",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24864",
+        "title": "K. 保龄球",
+        "description": "Wildfire 正在整理若干场保龄球比赛的投球记录。\n\n每场比赛有 $n$ 名选手参加，编号为 $1,2,\\dots,n$，每名选手各进行一局比赛，每局包含 $10$ 轮。\n\n记录中，每个字符表示一次实际投球的结果，各轮的记录按照比赛顺序排列，并且本该用分隔符隔开。然而，所有轮次之间以及选手之间的分隔符都丢失了，只剩下一个字符串 $s$。\n\n幸运的是，所有投球记录都完整保留，顺序也没有改变。您需要从 $s$ 中依次还原出每名选手的完整记录，并计算每名选手的总得分。\n\n本题的投球、记录和计分规则如下。\n\n**一、投球与记录方式**\n\n每轮开始时，都会重新摆放 $10$ 个球瓶。\n\n选手先进行第一次投球。如果一次击倒全部 $10$ 个球瓶，则称为**全中**；否则，需要进行第二次投球，尝试击倒剩余的球瓶。如果第二次投球击倒了所有剩余球瓶，则称为**补中**。\n\n每次投球恰好用一个字符记录：\n\n- `X` 表示全中，即对一组新摆放的球瓶进行第一次投球时，击倒全部 $10$ 个球瓶。\n\n- `/` 表示补中，即对同一组球瓶进行第二次投球时，击倒所有剩余球瓶。若第一次投球击倒了 $a$ 个球瓶，则这次投球实际击倒了 $(10-a)$ 个球瓶。\n\n- 其他情况下，使用数字 `0` 至 `9` 表示这次投球实际击倒的球瓶数。其中，`0` 表示没有击倒任何球瓶。\n\n例如，`72` 表示两次投球分别击倒 $7$ 个、$2$ 个球瓶；`7/` 表示两次投球分别击倒 $7$ 个、$3$ 个球瓶。\n\n**二、前九轮的规则**\n\n对于前 $9$ 轮，如果第一次投球全中，则本轮立即结束；否则，在第二次投球后结束。因此，每轮恰好包含一次或两次投球。\n\n前 $9$ 轮中，每轮的得分按照以下规则计算：\n\n- 如果全中，则本轮得分为 $10$ 加上接下来两次投球实际击倒的球瓶数之和。\n\n- 如果补中，则本轮得分为 $10$ 加上接下来一次投球实际击倒的球瓶数。\n\n- 如果既没有全中，也没有补中，则本轮得分为本轮两次投球实际击倒的球瓶数之和。\n\n这里的\"接下来两次投球\"指两次实际投球，而不是接下来两轮。同一次投球可以计入多个轮次的得分。\n\n**三、第十轮的规则**\n\n第 $10$ 轮可能获得额外的奖励投球：\n\n- 如果第一次投球全中，则再进行两次奖励投球，本轮共投球三次。\n\n- 如果第一次投球没有全中，但第二次投球补中，则再进行一次奖励投球，本轮共投球三次。\n\n- 如果既没有全中，也没有补中，则没有奖励投球，本轮共投球两次。\n\n开始奖励投球前，会重新摆放 $10$ 个球瓶。如果有两次奖励投球，那么在第一次奖励投球后，只有击倒全部 $10$ 个球瓶，才会再次重新摆放球瓶；否则，第二次奖励投球只能击打剩余的球瓶。\n\n奖励投球使用相同的字符规则记录。例如，第 $10$ 轮的记录可以是：\n\n- `7/X`：先击倒 $7$ 个球瓶，再补中，随后在奖励投球中全中。\n\n- `X7/`：先全中，随后两次奖励投球分别击倒 $7$ 个、$3$ 个球瓶。\n\n- `XXX`：三次投球均为全中。\n\n所有奖励投球都属于第 $10$ 轮，不会产生新的轮次，也不会继续获得额外的奖励投球。\n\n第 $10$ 轮的得分为本轮所有投球（包括奖励投球）实际击倒的球瓶数之和。第 $10$ 轮中的投球也可以用于计算此前轮次的奖励分。\n\n一名选手的总得分为其 $10$ 轮得分之和。\n\n**四、记录的拼接方式**\n\n对于每名选手，将其 $10$ 轮的所有投球记录按照实际投球顺序依次连接，其中包括第 $10$ 轮可能进行的奖励投球。\n\n随后，按照选手编号从小到大的顺序，将 $n$ 名选手的完整记录依次连接，得到字符串 $s$。\n\n也就是说，$s$ 中先是第 $1$ 名选手的全部记录，然后是第 $2$ 名选手的全部记录，以此类推。所有轮次之间以及选手之间的分隔符均已丢失。\n\n保证 $s$ 恰好由 $n$ 名选手各自一局合法、完整的投球记录依次拼接而成。\n\n您需要依次计算每名选手的总得分。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\le T \\le 10^4$），表示测试数据组数。对于每组测试数据：\n\n第一行输入一个整数 $n$（$1 \\le n \\le 10^4$），表示选手人数。\n\n第二行输入一个字符串 $s$，表示所有分隔符丢失后的投球记录。字符串 $s$ 仅由数字 `0` 至 `9`、大写字母 `X` 和字符 `/` 组成。保证 $s$ 恰好由 $n$ 名选手各自一局合法、完整的投球记录按照选手编号从小到大的顺序拼接而成。\n\n保证所有测试数据中 $n$ 的总和不超过 $10^4$。",
+        "output_format": "每组测试数据输出一行，包含 $n$ 个由单个空格分隔的整数，其中第 $i$ 个整数表示第 $i$ 名选手的总得分。",
+        "samples": [
+          [
+            "2\n2\n90909090909090909090X7/90X088/06XXX7/\n1\n5/5/5/5/5/5/5/5/5/5/X",
+            "90 167\n155"
+          ]
+        ],
+        "hint": "",
+        "source_url": "https://qoj.ac/contest/4686/problem/24864/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:L": {
+      "problem_key": "qoj:24865",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24865",
+        "title": "L. 鲤鱼指数",
+        "description": "**这是一道通信题。**\n\n某年秋天，稻草人教授在鲤鱼岛举办了一场学术研讨会。共有 $n$ 位老师参加了研讨会，每位老师恰好作了一次报告。报告的顺序可以看作 $\\{1,\\ldots, n\\}$ 的一个排列。\n\n研讨会结束后，X 博士声称发现了一种衡量排列的新方式，称为**鲤鱼指数**。给定 $\\{1,\\ldots, n\\}$ 的一个排列 $p$，将 $p$ 的鲤鱼指数记为 $c(p)$。鲤鱼指数满足以下性质：\n\n- $c(p)\\in \\{1, \\ldots, n\\}$。\n\n- 对于任意整数 $k \\in \\{1, \\ldots, \\lfloor \\frac{n}{3} \\rfloor\\}$ 和任意 $\\{1, \\ldots, n\\}$ 的排列 $p$，都存在一个排列 $q \\ne p$，满足 $c(q) = k$，且 $q$ 可以通过交换 $p$ 中两个相邻的元素得到。\n\n请构造函数 $c$，帮助 X 博士证明鲤鱼指数的存在性。",
+        "input_format": "您的程序在每组测试中将被运行两次。在第一次运行中，您的程序根据给定的排列 $p$ 和整数 $k$ 构造排列 $q$。在第二次运行中，您的程序计算鲤鱼指数 $c(q)$。\n\n每次运行包含多组测试数据。\n\n**第一次运行**\n\n第一行输入整数 $1$ 和一个整数 $T$（$1 \\le T \\le 10^4$），后者表示测试数据组数。对于每组测试数据：\n\n第一行输入两个整数 $n$ 和 $k$（$3 \\le n \\le 10^5$，$1 \\le k \\le \\lfloor \\frac{n}{3} \\rfloor$）。第二行输入 $n$ 个整数 $p_1, p_2, \\dots, p_n$，表示 $\\{1, 2, \\dots, n\\}$ 的一个排列 $p$。\n\n对于每组测试数据，您的程序应输出一行，包含 $n$ 个整数 $q_1, q_2, \\dots, q_n$，表示 $\\{1, 2, \\dots, n\\}$ 的一个排列 $q \\ne p$。排列 $q$ 必须通过交换 $p$ 中两个相邻的元素得到，并满足 $c(q) = k$，其中 $c$ 是您定义的鲤鱼指数函数。\n\n**第二次运行**\n\n您的程序将被重启以进行第二次运行。\n\n第一行输入整数 $2$ 和一个整数 $T$（$1 \\le T \\le 10^4$），后者表示测试数据组数。对于每组测试数据：\n\n第一行输入一个整数 $n$（$3 \\le n \\le 10^5$）。第二行输入 $n$ 个整数 $q_1, q_2, \\dots, q_n$，表示排列 $q$，这正是您在第一次运行中针对该测试数据输出的排列。\n\n对于每组测试数据，您的程序应输出一行，包含一个整数，表示鲤鱼指数 $c(q)$，其值由您定义的函数 $c$ 确定。该值必须等于第一次运行中针对该测试数据给出的整数 $k$。\n\n请注意：第二次运行的测试数据顺序可能和第一次运行时不同。只有您的程序对所有测试数据都满足上述要求，您的答案才被视为正确。\n\n对于每次运行，保证所有测试数据中 $n$ 的总和不超过 $10^5$。",
+        "output_format": "第一次运行输出构造的排列；第二次运行输出鲤鱼指数。完整格式、两次运行协议和数据范围见上方“输入格式”。",
+        "samples": [
+          [
+            "1 3\n3 1\n1 2 3\n5 1\n5 4 3 2 1\n7 2\n5 7 1 4 2 3 6",
+            "2 1 3\n4 5 3 2 1\n7 5 1 4 2 3 6"
+          ],
+          [
+            "2 3\n7\n7 5 1 4 2 3 6\n5\n4 5 3 2 1\n3\n2 1 3",
+            "2\n1\n1"
+          ]
+        ],
+        "hint": "示例展示了某个解决方案在样例数据上的两次运行。\n\n样例采用了一个简单（对一般情况不正确）的策略：定义 $c(p)=\\left\\lceil \\frac{p_1}{4}\\right\\rceil$，并在第一次运行中交换排列的前两个元素。\n\n第一次运行中，三组数据得到的排列分别为 $(2,1,3)$、$(4,5,3,2,1)$ 和 $(7,5,1,4,2,3,6)$。它们的首项依次为 $2$、$4$ 和 $7$，根据上述定义，鲤鱼指数依次为 $1$、$1$ 和 $2$，恰好等于各组数据给定的 $k$。\n\n第二次运行中，评测机按照第一次运行中第三组、第二组、第一组的顺序提供这三个排列，因此应依次输出 $2$、$1$ 和 $1$。程序需要根据收到的排列计算鲤鱼指数，而不能依赖测试数据的顺序。",
+        "source_url": "https://qoj.ac/contest/4686/problem/24865/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-南京:M": {
+      "problem_key": "qoj:24866",
+      "source": "icpc2026nanjing",
+      "statement": {
+        "pid": "0QOJ24866",
+        "title": "M. 圆与多边形",
+        "description": "给定平面上一个有 $n$ 个顶点的简单多边形。称一个多边形为简单多边形，当且仅当其顶点两两不同，任意两条相邻边仅在公共端点处相交，任意两条不相邻的边没有公共点。原点 $(0,0)$ 不在该多边形的边界上。\n\n您可以选择任意正实数作为半径，以原点为圆心画一个圆。求圆周与多边形边界的交点个数的最大值。\n\n更具体地：圆与多边形的一条边相切时，切点计为一个交点；如果圆经过多边形的一个顶点，该顶点也只计为一个交点。",
+        "input_format": "有多组测试数据。第一行输入一个整数 $T$（$1 \\le T \\le 10^4$），表示测试数据组数。对于每组测试数据：\n\n第一行输入一个整数 $n$（$3 \\le n \\le 2 \\times 10^5$），表示多边形的顶点数。\n\n对于接下来的 $n$ 行，第 $i$ 行输入两个整数 $x_i$ 和 $y_i$（$-10^6 \\le x_i,y_i \\le 10^6$），表示第 $i$ 个顶点的坐标。顶点按照沿多边形边界的顺时针或逆时针顺序给出。允许连续的顶点共线。原点可以在多边形内部或外部。\n\n保证所有测试数据中 $n$ 的总和不超过 $2 \\times 10^5$。",
+        "output_format": "每组测试数据输出一行，包含一个整数，表示交点个数的最大值。",
+        "samples": [
+          [
+            "5\n3\n1 0\n2 1\n2 2\n4\n-2 -2\n2 -2\n2 2\n-2 2\n11\n-3 1\n-2 4\n-1 1\n0 4\n1 1\n2 4\n3 1\n3 2\n4 5\n0 5\n-3 5\n4\n-1000000 1\n1000000 1\n1 0\n0 -1\n3\n1000000 1\n999999 1000000\n1000000 -1",
+            "2\n8\n8\n4\n6"
+          ]
+        ],
+        "hint": "第三组样例数据如下图所示。\n\n![官方题面配图](/statement-nanjing-2026-problem_24866_1.png)",
+        "source_url": "https://qoj.ac/contest/4686/problem/24866/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:A": {
+      "problem_key": "qoj:25405",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25405",
+        "title": "A. 平衡问题（A Matter of Balance）",
+        "description": "Bobo 有一块刚性薄板，它的重心只可能位于点 $P$ 或点 $Q$ 处。Bobo 想通过一次支撑实验，测定重心究竟在哪一点。\n\n具体而言，他会在薄板下方放置三根等高的支柱，将薄板水平置于支柱上并松手。根据物理规律，薄板在松手后能够保持平衡，当且仅当它的重心严格位于三个支撑点所围成的三角形内部。\n\n为此，Bobo 在薄板上预先标出了 $N$ 个候选支撑点 $A_1, A_2, \\ldots, A_N$。现在，Bobo 准备从这 $N$ 个候选支撑点中选出三个不同的点来架设支柱。如果他希望仅凭松手后薄板是否保持平衡，就能唯一确定重心位于 $P$ 还是 $Q$，共有多少种不同的选点方案？",
+        "input_format": "第一行包含一个整数 $T$（$1\\le T\\le 1\\,000$），表示测试数据组数。\n\n对于每组测试数据：\n\n- 第一行包含一个整数 $N$（$3\\le N\\le 2\\times 10^5$），表示候选支撑点的数量。\n\n- 第二行包含两个整数 $x_P,y_P$，表示重心候选点 $P$ 的坐标。\n\n- 第三行包含两个整数 $x_Q,y_Q$，表示重心候选点 $Q$ 的坐标。\n\n- 接下来 $N$ 行，每行包含两个整数 $x_i,y_i$，表示候选支撑点 $A_i$ 的坐标。\n\n所有输入坐标均满足 $-10^9\\le x,y\\le 10^9$。\n保证每组测试数据的 $N+2$ 个点两两不同，且**其中任意三个点都不共线**。\n保证所有测试数据的 $N$ 之和不超过 $2\\times 10^5$。",
+        "output_format": "对于每组测试数据，输出一行，包含一个整数，表示选点方案的数量。",
+        "samples": [
+          [
+            "3\n3\n0 0\n5 5\n-3 -2\n4 -1\n-1 4\n3\n0 0\n1 1\n-3 -2\n4 -1\n-1 4\n4\n0 0\n3 1\n-2 -3\n5 -2\n4 5\n-3 4",
+            "1\n0\n4"
+          ]
+        ],
+        "hint": "第一组测试数据中，唯一的三角形包含 $P$，但不包含 $Q$，所以答案为 $1$。\n\n第二组测试数据中，唯一的三角形同时包含 $P$ 和 $Q$，所以答案为 $0$。\n\n第三组测试数据中，四种三角形选择都恰好包含一个重心候选点，所以答案为 $4$。\n\n![官方题面配图](/statement-nov17-2026-problem_25405_1.png)",
+        "source_url": "https://qoj.ac/contest/4706/problem/25405/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:B": {
+      "problem_key": "qoj:25406",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25406",
+        "title": "B. 血染钟楼（Blood on the Clocktower）",
+        "description": "《血染钟楼》是一款备受好评的桌游。Bobo 和朋友们相约体验这款游戏。\n\n本局游戏共有 $n$ 名玩家，编号为 $1$ 到 $n$。初始时，所有玩家均存活，且恰有一名玩家的身份是**小恶魔**，但具体是哪位玩家尚不清楚。此外，场外还有一位不属于这 $n$ 名玩家的**占卜师**，占卜师始终存活且永远不会成为小恶魔。\n\n游戏共进行 $m$ 个夜晚。在第 $i$ 个夜晚，按先后顺序发生以下两件事：\n\n- **占卜**：占卜师查验两名不同的存活玩家 $a_i$ 和 $b_i$。若此时两人中恰有一人是小恶魔，则真实查验结果应为 $1$；否则应为 $0$。占卜师记录下的结果为 $c_i$，但该记录可能有误。若 $c_i$ 与真实查验结果不同，就称第 $i$ 条记录为一条**错误记录**。\n\n- **死亡与传位**：存活玩家 $d_i$ 死亡，此后不再复活。若 $d_i$ 死亡时是小恶魔，则必须从此时仍然存活的玩家中任选一人继承小恶魔身份；否则，不发生小恶魔身份的转移。\n\n注意：小恶魔的身份转移发生在该夜占卜之后，因此不会影响当晚的真实查验结果。\n\nBobo 想知道，在所有符合上述规则的\"初始小恶魔身份\"及\"历次小恶魔传位对象\"的合法指派方案中，最少会产生多少条错误记录？",
+        "input_format": "第一行包含两个整数 $n,m$（$2\\le n\\le 5\\times 10^5$，$1\\le m < n$），分别表示玩家人数与夜晚数量。\n\n接下来 $m$ 行，第 $i$ 行包含四个整数 $a_i,b_i,c_i,d_i$（$1\\le a_i,b_i,d_i\\le n$，$a_i\\ne b_i$，$c_i\\in\\{0,1\\}$），依次表示第 $i$ 夜被查验的两名玩家、记录的查验结果以及当晚死亡的玩家。\n\n保证 $d_1,d_2,\\ldots,d_m$ 两两不同，且 $a_i,b_i,d_i$ 在第 $i$ 夜开始时均存活。",
+        "output_format": "输出一行一个整数，表示最少可能出现的错误记录条数。",
+        "samples": [
+          [
+            "4 3\n1 2 1 1\n2 3 1 2\n3 4 0 3",
+            "1"
+          ],
+          [
+            "7 5\n2 4 1 1\n3 5 1 2\n3 6 0 3\n4 7 0 4\n5 6 0 5",
+            "2"
+          ],
+          [
+            "10 6\n4 5 1 1\n2 3 1 2\n6 7 1 3\n5 8 1 4\n5 8 0 5\n6 7 0 6",
+            "3"
+          ]
+        ],
+        "hint": "在样例 $1$ 中，可以指派玩家 $1$ 为初始小恶魔。第一夜真实查验结果为 $1$，与记录一致；玩家 $1$ 死亡后，将小恶魔传位给玩家 $3$。第二夜真实查验结果也为 $1$，与记录一致；玩家 $2$ 死亡后，小恶魔仍为玩家 $3$。第三夜真实查验结果为 $1$，与记录的 $0$ 不符。该方案下共有 $1$ 条错误记录。\n\n由于第三夜开始时仅剩玩家 $3$ 和 $4$ 存活，小恶魔必在二人之中，故第三夜记录必定错误，最少错误记录数为 $1$。\n\n在样例 $2$ 中，可以让玩家 $1$ 担任初始小恶魔，在第一夜死亡后传位给玩家 $5$，再在第五夜死亡后传位给玩家 $7$。五个夜晚的真实查验结果依次为 $0,1,0,0,1$，只有第一夜和第五夜的记录错误。\n\n在样例 $3$ 中，可以让玩家 $2$ 担任初始小恶魔，在第二夜死亡后传位给玩家 $6$，再在第六夜死亡后传位给玩家 $9$。六个夜晚的真实查验结果依次为 $0,1,1,0,0,1$，第一夜、第四夜和第六夜的记录错误。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25406/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:C": {
+      "problem_key": "qoj:25407",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25407",
+        "title": "C. 步步登高（Climbing Higher）",
+        "description": "Boboland 有一条穿行于山间的观光步道，东西两端各设有一个入口。沿步道从西到东依次分布着 $n$ 座观景台，**它们的海拔互不相同**。\n\n景区推出了一项名为“步步登高”的打卡活动。游客可以从任意一个入口进入，沿步道向另一端行进，并选择沿途的若干座观景台打卡。活动的规则是：每次打卡的观景台，都必须比上一次打卡的观景台海拔更高。游客可以经过某座观景台而不打卡，也可以在途中结束游览。\n\n为了方便游客根据行程安排打卡路线，景区分别统计了从两个入口进入时，在不同游览范围内最多能够打卡的观景台数量。对于每个 $1\\le i\\le n$：\n\n- 从西端进入，向东行进，且只游览最西边的 $i$ 座观景台时，最多能够打卡 $a_i$ 座观景台。\n\n- 从东端进入，向西行进，且只游览最东边的 $i$ 座观景台时，最多能够打卡 $b_i$ 座观景台。\n\nBobo 正在整理这条步道的游览指南，却发现手头只有这两份统计记录，没有各座观景台的海拔信息。你能根据这些记录，帮他还原一种可能的观景台海拔分布吗？",
+        "input_format": "第一行包含一个整数 $T$（$1\\le T\\le 5\\times 10^5$），表示测试数据组数。\n\n对于每组测试数据：\n\n- 第一行包含一个整数 $n$（$1\\le n\\le 5\\times 10^5$）；\n\n- 第二行包含 $n$ 个整数 $a_1,a_2,\\ldots,a_n$（$1\\le a_i\\le n$）；\n\n- 第三行包含 $n$ 个整数 $b_1,b_2,\\ldots,b_n$（$1\\le b_i\\le n$）。\n\n保证所有测试数据的 $n$ 之和不超过 $5\\times 10^5$。",
+        "output_format": "对于每组测试数据，输出一行：若不存在满足条件的观景台海拔分布，输出 `-1`；否则输出 $n$ 个用空格分隔的整数 $h_1,h_2,\\ldots,h_n$（$1 \\le h_i \\le n$），其中$h_i$表示第$i$号观景台的海拔。若有多种合法方案，输出任意一种即可。",
+        "samples": [
+          [
+            "4\n1\n1\n1\n2\n1 1\n1 1\n4\n1 2 2 3\n1 1 2 2\n9\n1 2 3 3 3 3 3 3 3\n1 1 1 2 2 2 3 3 3",
+            "1\n-1\n1 3 2 4\n3 6 9 2 5 8 1 4 7"
+          ]
+        ],
+        "hint": "第三组测试数据中，样例输出的海拔从西到东为 $(1,3,2,4)$。从西端进入时，各游览范围内最多可打卡的观景台数量依次为 $(1,2,2,3)$；从东端进入时，依次为 $(1,1,2,2)$，与给定记录一致。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25407/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:D": {
+      "problem_key": "qoj:25408",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25408",
+        "title": "D. 殊途同归（Different Paths, Same Destination）",
+        "description": "Boboland 将举办一场集章旅行活动。在这场集章旅行活动中，参与者将带着一本集章册，沿着一条**无限长**的**单行**公路旅行，收集 $n$ 种不同的纪念印章。\n\n为了方便集章，每种印章都在沿途设有多个盖章点。第 $i$ 种印章的盖章点以 $m_i$ 距离等间距分布，其中一处位于坐标 $a_i$。例如，当$m_i = 3$，$a_i = 1$，该种印章的盖章点将在坐标$\\ldots, -5, -2, 1, 4, \\ldots$处分布。\n\n出发前，参与者会将这 $n$ 种印章按照某种顺序排成一份清单，每种印章恰好出现一次，随后**严格按照清单上的顺序依次集章**：\n\n- 每次只寻找清单上的下一种印章，并前往前方最近的一个对应盖章点。\n\n- 如果当前位置就能盖到这种印章，他便直接在原地盖章，无须继续前进。\n\n集齐全部 $n$ 种印章后，参与者便在当前位置结束旅程。\n\nBobo 想知道，每个人的最终结束位置是否仅与初始位置有关，而与印章排列顺序无关。",
+        "input_format": "第一行包含一个整数 $T$（$1\\le T\\le 2\\times 10^5$），表示测试数据组数。\n\n对于每组测试数据：\n\n- 第一行包含一个整数 $n$（$1\\le n\\le 2\\times 10^5$），表示印章种类数；\n\n- 接下来 $n$ 行，第 $i$ 行包含两个整数 $a_i,m_i$（$0\\le a_i\\le 10^{18}$，$1\\le m_i\\le 10^{18}$）。\n\n保证所有测试数据的 $n$ 之和不超过 $2\\times 10^5$。",
+        "output_format": "对于每组测试数据，如果每个人的最终结束位置仅与初始位置有关，而和印章排列顺序无关，输出一行 `YES`；否则输出一行 `NO`。",
+        "samples": [
+          [
+            "4\n2\n0 2\n0 3\n3\n0 2\n0 3\n0 6\n2\n7 4\n3 4\n2\n1 2\n0 4",
+            "NO\nYES\nYES\nNO"
+          ]
+        ],
+        "hint": "第一组测试数据中，从坐标 $1$ 出发，按第 $1,2$ 种印章的顺序集章，行进过程为 $1\\to2\\to3$；交换顺序则为 $1\\to3\\to4$。结束位置不同，故输出 `NO`。\n\n第二组测试数据中，第 $3$ 种印章的盖章点（坐标为 $6$ 的倍数处）也能盖到前两种印章。无论清单顺序如何，最终都会停在不小于初始位置的最小 $6$ 的倍数处，因此输出 `YES`。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25408/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:E": {
+      "problem_key": "qoj:25409",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25409",
+        "title": "E. 决战前夕（Eve of Battle）",
+        "description": "Boboland 即将迎来一场大战。\n\n再过 $m$ 天，Bobo 将率领 $n$ 位骑士出征。为了做好准备，皇家铁匠铺正在为每位骑士打造一把武器。其中，第 $i$ 位骑士要求自己的武器品阶至少为 $a_i$。\n\n起初，铁匠铺为每位骑士各准备了一把品阶为 $0$ 的武器。然而，正在前线作战的先锋部队也急需武器支援。因此，在接下来的 $m$ 天里，铁匠铺每天都必须依次完成以下两项工作：\n\n- **强化**： 选择恰好 $k$ 把不同的武器，将它们的品阶各提升 $1$。\n\n- **征调**： 先锋部队会取走当前**品阶最高**的一把武器。如果有多把武器并列最高，铁匠铺可以任选其中一把交出。随后，铁匠铺会用一把品阶为 $0$ 的备用武器补上空缺，继续为原本对应的骑士做准备。\n\n$m$ 天后，所有骑士将前往铁匠铺领取各自的武器。\n\n请判断铁匠铺能否合理安排每天的工作，使得每位骑士最终领到的武器都满足自己的品阶要求。",
+        "input_format": "第一行包含三个整数 $n,m,k$（$1\\le n,m\\le 2000$，$1\\le k\\le n$）。\n\n第二行包含 $n$ 个整数 $a_1,a_2,\\ldots,a_n$（$0\\le a_i\\le 2000$）。",
+        "output_format": "如果存在符合要求的操作方案，输出 `YES`；否则输出 `NO`。\n\n输出字母的大小写任意。",
+        "samples": [
+          [
+            "4 4 3\n0 1 2 2",
+            "YES"
+          ],
+          [
+            "4 4 3\n0 1 1 3",
+            "NO"
+          ],
+          [
+            "3 3 2\n2 0 0",
+            "YES"
+          ]
+        ],
+        "hint": "在样例 $1$ 中，铁匠铺可以按照以下方式安排每天的工作：\n\n- 第一天，强化为第 $1,2,3$ 位骑士准备的武器，随后先锋部队取走第 $2$ 位骑士的武器，并用一把品阶为 $0$ 的备用武器补上，得到 $(1,0,1,0)$；\n\n- 第二天，强化为第 $1,2,4$ 位骑士准备的武器，随后先锋部队取走第 $1$ 位骑士的武器，并用备用武器补上，得到 $(0,1,1,1)$；\n\n- 第三天，强化为第 $1,2,3$ 位骑士准备的武器，随后先锋部队取走第 $2$ 位骑士的武器，并用备用武器补上，得到 $(1,0,2,1)$；\n\n- 第四天，强化为第 $1,2,4$ 位骑士准备的武器，随后先锋部队取走第 $1$ 位骑士的武器，并用备用武器补上，得到 $(0,1,2,2)$。\n\n因此，四天后各位骑士对应的武器品阶分别为 $(0,1,2,2)$，满足所有骑士的要求。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25409/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:F": {
+      "problem_key": "qoj:25410",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25410",
+        "title": "F. 烽火轮转（Flames in Rotation）",
+        "description": "Boboland 的边境上，从左到右排列着 $n$ 座信号塔。它们的编号依次为 $a_1,a_2,\\ldots,a_n$，其中 $a_1,a_2,\\ldots,a_n$ 是 $1,2,\\ldots,n$ 的一个排列。\n\n由于信号干扰，**相邻的两座信号塔不能同时工作**。为此，Bobo 设计了一套自动启动系统。\n每次启动时，系统会选择一个起始编号 $k$，按照编号 $k,k+1,\\ldots,n,1,2,\\ldots,k-1$ 的顺序，依次尝试启动所有信号塔，具体规则如下：\n\n- 初始时，所有信号塔均处于关闭状态。\n\n- 当系统尝试启动一座信号塔时，如果它左右相邻的信号塔均未启动，则将其启动；否则跳过这座信号塔。\n\n- 已经启动的信号塔会一直保持工作，直到整个启动过程结束。\n\nBobo 希望了解不同启动顺序下的信号塔工作情况，因此安排了 $q$ 次**独立**的测试（即每次测试都从所有信号塔关闭的状态重新开始）。\n每次测试给出三个整数 $k,l,r$。系统将以 $k$ 为起始编号，按照上述规则启动信号塔。\n请你对每次测试，求出启动过程结束后，从左到右第 $l$ 座至第 $r$ 座信号塔中，共有多少座成功启动。",
+        "input_format": "第一行包含两个整数 $n,q$（$1\\le n,q\\le 5\\times 10^5$），分别表示位置数量和询问数量。\n\n第二行包含 $n$ 个整数 $a_1,a_2,\\ldots,a_n$，保证 $a$ 是 $1,2,\\ldots,n$ 的一个排列。\n\n接下来 $q$ 行，每行包含三个整数 $k,l,r$（$1\\le k\\le n$，$1\\le l\\le r\\le n$），表示一次询问。",
+        "output_format": "输出 $q$ 行，每行一个整数，表示询问的答案。",
+        "samples": [
+          [
+            "7 6\n4 1 6 3 7 2 5\n4 1 7\n1 1 7\n2 2 3\n7 4 7\n3 1 4\n1 2 2",
+            "4\n3\n0\n2\n2\n1"
+          ],
+          [
+            "10 15\n5 4 6 3 2 1 9 8 7 10\n2 5 9\n2 3 4\n7 2 5\n3 3 6\n9 4 5\n3 7 10\n1 2 9\n9 4 4\n1 7 10\n9 1 8\n9 3 10\n3 3 9\n2 7 8\n10 2 9\n8 7 10",
+            "3\n0\n2\n1\n1\n2\n4\n0\n1\n3\n3\n3\n1\n4\n2"
+          ]
+        ],
+        "hint": "在样例 $1$ 中：\n\n- 当 $k=4$ 时，系统依次尝试启动从左到右第 $1,7,3,5,2,6,4$ 座信号塔，最终成功启动的是第 $1,3,5,7$ 座信号塔，因此第 1 个询问的答案为 $4$。\n\n- 当 $k=1$ 时，最终成功启动的是第 $2,4,6$ 座信号塔，因此第 2 个询问的答案为 $3$，第 6 个询问的答案为 $1$。\n\n- 当 $k=2$ 时，最终成功启动的是第 $1,4,6$ 座信号塔。由于从左到右第 $2$ 座至第 $3$ 座信号塔均未启动，因此第 3 个询问的答案为 $0$。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25410/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:G": {
+      "problem_key": "qoj:25411",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25411",
+        "title": "G. 君子协定（Gentleman's Agreement）",
+        "description": "**本题是一道交互题。**\n\nBobo 和老冤家 Obob 又杠上了，今天他们比试的是经典的二分猜数。\n\n游戏开始前，双方已知游戏参数正整数 $N$ 和非负整数 $K$。Obob 会在 $1$ 到 $N$ 之间秘密选定一个整数 $x$（$1 \\le x \\le N$）。Bobo 可以向他发起**恰好 $K$ 次**询问，而后给出他的猜测。\n\n每次询问时，Bobo 报出一个整数 $y$（$1 \\le y \\le N$），Obob 则根据 $x < y$、$x > y$ 还是 $x = y$，如实回答 `<`、`>` 或 `=`。$K$ 次询问全部结束后，Bobo 需要提交最终猜测的数 $g$（$1 \\le g \\le N$）。当且仅当 $g = x$ 时，Bobo 获胜。\n\n对于Bobo而言，询问次数 $K$ 实在太抠门了，这点次数甚至不一定保证锁定 $x$。更要命的是，如果 Obob 还像以前那样不讲武德，即在游戏中途偷偷改掉 $x$，那 Bobo 更是毫无胜算。\n\n不过今天太阳打西边出来了！不知是大发慈悲还是单纯犯懒，Obob 破天荒地同 Bobo 达成了一项\"君子协定\"：**绝不在中途偷偷改数**。也就是说，每一局的秘密数字 $x$ 在 Bobo 第一次提问前就已经定下，并且在这一局游戏里都不会再变。\n\n话虽如此，Bobo 心里清楚得很，\"君子协定\"可防不住 Obob 开局前挑数字时的满肚子坏水。只要自己的猜数套路留有一点破绽，Obob 绝对会专门挑那个最让他头疼的 $x$ 下手。Bobo 请你帮他设计一套滴水不漏的策略：无论 Obob 事先选定哪个数字 $x$，都要让最坏情况下的获胜概率尽可能高！\n\n具体而言，记秘密数字为 $x$ 时你的策略最终猜中 $x$ 的概率为 $P(x)$，你需要最大化 $\\min_{1 \\le x \\le N} P(x)$。\n\n评测共分 $B$ 轮依次进行，每轮同时进行 $S$ 局独立的游戏。",
+        "input_format": "\n\n### 交互协议\n\n评测输入不超过 $60$ 组。\n\n每组评测输入的第一行包含四个整数 $N, K, B, S$（$1 \\le N \\le 10^9$，$0 \\le K \\le 30$，$B = 100$，$S = 1000$）。接下来，你需要依次完成 $B$ 轮游戏。每轮游戏的交互流程如下：\n\n- 本轮开始前，Obob 会预先定好 $S$ 个秘密整数 $x_1, x_2, \\ldots, x_S \\in [1, N]$。注意：Obob 在**不同轮次之间是自适应的**（即他可以根据你前几轮的表现，在下一轮专门挑选克制你的数字），但在**同一轮内部是非自适应的**（本轮一旦开始，这 $S$ 个数字就固定不变了）。\n\n- 进行恰好 $K$ 次询问（若 $K = 0$ 则直接跳过本步）。每次询问时：\n\n- 输出一行 $S$ 个用空格隔开的整数 $y_1, y_2, \\ldots, y_S$（$1 \\le y_i \\le N$）。\n\n- 随后读入一个长度为 $S$ 的字符串，其中第 $i$ 个字符（`<`、`>` 或 `=`）表示 $x_i$ 与 $y_i$ 的大小关系。\n\n- 输出一行 $S$ 个在 $[1, N]$ 内的整数（用空格隔开），分别代表本轮 $S$ 局游戏的最终猜测。Obob 不会对这一行给出任何反馈，输出后请直接进入下一轮。\n\n设全部 $B \\times S$ 局游戏中你最终猜对的总局数为 $C$。记所有合法策略能达到的最大最坏胜率为 $\\mathrm{OPT}$，当且仅当每份评测输入都满足\n$$\\frac{C}{B \\times S} > \\mathrm{OPT} - 0.01$$\n时，你的程序才能通过评测。\n\n每次输出一行后，请务必刷新输出缓冲区（C++ 可使用 `cout.flush()` 或 `fflush(stdout)`，Java 可使用 `System.out.flush()`，Python 可使用 `sys.stdout.flush()`）。",
+        "output_format": "本题为交互题；按上方完整交互协议进行询问并输出答案。",
+        "samples": [
+          [
+            "5 1 2 3\n<=>\n===",
+            "2 3 4\n1 3 5\n2 2 2\n2 2 2"
+          ]
+        ],
+        "hint": "样例展示了 $K=1, B=2, S=3$ 时的交互过程（实际评测输入中 $B=100, S=1000$）：\n\n- **第 1 轮：** 秘密数字依次为 $(1, 3, 5)$。询问 `2 3 4` 后收到回复 `<=>`（因为 $1 < 2, 3 = 3, 5 > 4$），随后输出最终猜测 `1 3 5`。\n\n- **第 2 轮：** 秘密数字依次为 $(2, 2, 2)$。询问 `2 2 2` 后收到回复 `===`，随后输出最终猜测 `2 2 2`。\n\n我们提供了 `local_interactor.py`，供选手在本地测试。该工具支持随机生成或指定秘密数字 $x$，并统计实际猜对比例。运行方式见文件开头的注释。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25411/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:H": {
+      "problem_key": "qoj:25412",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25412",
+        "title": "H. 分合之间（Halves and Wholes）",
+        "description": "给定 $k$ 个非空序列 $A_1,A_2,\\ldots,A_k$。每个序列中的元素均为 $2$ 的非负整数次幂，且这 $k$ 个序列各自的元素之和完全相同。\n\n在一次操作中，你可以选择其中一个序列，并执行以下两种操作之一：\n\n- **拆分**：选择一个满足 $x > 1$ 的元素 $x$，将其**原地替换**为两个**相邻**的元素 $x/2, x/2$；\n\n- **合并**：选择两个相邻且相等的元素 $x, x$，将它们原地合并为一个元素 $2x$。\n\nBobo 想知道，最少需要进行多少次上述操作，才能将这 $k$ 个序列变得完全相同。",
+        "input_format": "第一行包含一个整数 $T$（$1\\le T\\le 10^4$），表示测试数据组数。\n\n对于每组测试数据：\n\n- 第一行包含一个整数 $k$（$k\\ge 1$），表示序列的个数；\n\n- 第二行包含 $k$ 个整数 $n_1,n_2,\\ldots,n_k$（$n_i\\ge 1$），其中 $n_i$ 表示序列 $A_i$ 的长度；\n\n- 接下来 $k$ 行，第 $i$ 行包含 $n_i$ 个整数，按顺序表示序列 $A_i$ 中的元素。每个元素均为 $2$ 的非负整数次幂，且位于 $[1, 2^{60}]$ 范围内。\n\n保证每组测试数据中所有序列的元素之和相同，且所有测试数据中 $\\sum_{i=1}^k n_i$ 的总和不超过 $2\\times 10^5$。",
+        "output_format": "对于每组测试数据，输出一个整数，表示最少操作次数。\n\n*注意：答案可能超过 64 位整数的表示范围。*",
+        "samples": [
+          [
+            "5\n1\n1\n1\n3\n1 2 2\n2\n1 1\n1 1\n3\n3 2 3\n1 2 1\n2 2\n1 1 2\n4\n1 1 2 2\n2\n2\n1 1\n1 1\n5\n1 2 4 3 3\n4\n2 2\n1 1 1 1\n1 2 1\n1 1 2",
+            "0\n1\n3\n2\n6"
+          ]
+        ],
+        "hint": "第一组测试数据中只有一个序列，无需任何操作。\n\n第二组测试数据中，将第一个序列中的 $2$ 拆分为 $1,1$，共需 $1$ 次操作。\n\n第三组测试数据中，可将目标公共序列定为 $[1,1,2]$：第一个序列先将中间的 $2$ 拆分为 $1,1$，再将末尾两个 $1$ 合并为 $2$（共 $2$ 次操作）；第二个序列将首个 $2$ 拆分为 $1,1$（共 $1$ 次操作）；第三个序列无需操作，总计 $3$ 次操作。\n\n第四组测试数据中，目标公共序列可选 $[2]$ 或 $[1,1]$，最少均需 $2$ 次操作。\n\n第五组测试数据中，选择 $[1,1,2]$ 作为公共序列，五个序列分别需要 $2,1,1,2,0$ 次操作，共 $6$ 次操作。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25412/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:I": {
+      "problem_key": "qoj:25413",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25413",
+        "title": "I. 一次排序（In a Single Sort）",
+        "description": "Bobo 有一个长度为 $n$ 的 01 串 $s$。\n\n他可以执行如下操作**恰好一次**：\n\n- 选择恰好 $k$ 个不同的下标 $1\\le p_1 < p_2 < \\cdots < p_k\\le n$，将这些位置上的字符按非降序排序后，依次放回原位置 $p_1,p_2,\\ldots,p_k$，其余位置上的字符保持不变。\n\nBobo 想知道，通过上述操作，能够得到字典序**最小**的字符串是什么。",
+        "input_format": "第一行包含一个整数 $T$（$1\\le T\\le 5\\times 10^5$），表示测试数据组数。\n\n对于每组测试数据：\n\n- 第一行包含两个整数 $n,k$（$1\\le k\\le n\\le 5\\times 10^5$）；\n\n- 第二行包含一个长度为 $n$ 的 $01$ 串 $s$。\n\n保证所有测试数据的 $n$ 之和不超过 $5\\times 10^5$。",
+        "output_format": "对于每组测试数据，输出一行一个字符串，表示能够得到的字典序最小的字符串。",
+        "samples": [
+          [
+            "6\n8 3\n11110000\n6 5\n111000\n8 5\n10100110\n7 1\n1100101\n6 4\n000111\n4 4\n1100",
+            "01110001\n001011\n00001111\n1100101\n000111\n0011"
+          ]
+        ],
+        "hint": "第一组测试数据中，选择位置 $1,2,8$，其上的字符从 `110` 排序为 `011`，得到 `01110001`。\n\n第二组测试数据中，选择位置 $1,2,3,5,6$，得到 `001011`。\n\n第三组测试数据中，选择位置 $1,2,3,5,8$，得到 `00001111`。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25413/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:J": {
+      "problem_key": "qoj:25414",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25414",
+        "title": "J. 荆江回澜（Jingjiang's Currents）",
+        "description": "\"万里长江，险在荆江。\"荆州地处江汉平原腹地，境内河湖纵横。作为一名水务工程师，你需要灵活调节荆江水网的河道流向，以协调防洪与灌溉。\n\n荆江水网由 $n$ 个水利枢纽和 $m$ 条河道组成。每条河道连接两个不同的枢纽，任意两个枢纽之间至多有一条河道，且整个水网相互连通。\n每个枢纽都有一个水位，且各枢纽的水位互不相同。每条河道中的水总是从水位较高的枢纽流向水位较低的枢纽。\n\n为了调整水流方向，你可以进行以下调度操作任意多次：\n\n- 选择一个**只有水流汇入、没有水流流出**的枢纽，通过抬升其水位，使其高于所有与它相连的枢纽。这样，与该枢纽相连的所有河道都会同时逆转流向，而其他河道的流向保持不变。\n\n现在，给定荆江水网的**初始流向**和**目标流向**，两者均符合上述水位规律。请你计算至少需要进行多少次调度操作，才能将所有河道从初始流向调整为目标流向。如果无论如何都无法完成调整，请输出 $-1$。",
+        "input_format": "第一行包含两个整数 $n,m$（$1\\le n\\le 5\\times 10^5$，$n-1\\le m\\le \\min\\{5\\times 10^5,n(n-1)/2\\}$），分别表示水利枢纽和河道的数量。水利枢纽的编号为 $1,2,\\ldots,n$。\n\n接下来 $m$ 行，每行包含四个整数 $u_i,v_i,a_i,b_i$（$1\\le u_i,v_i\\le n$，$u_i\\ne v_i$，$a_i,b_i\\in\\{0,1\\}$），表示一条连接枢纽 $u_i$ 和 $v_i$ 的河道，以及它在初始状态和目标状态下的水流方向：\n\n- 若 $a_i=0$，则初始水流方向为 $u_i\\to v_i$；否则为 $v_i\\to u_i$。\n\n- 若 $b_i=0$，则目标水流方向为 $u_i\\to v_i$；否则为 $v_i\\to u_i$。\n\n保证整个水网相互连通，任意两个枢纽之间至多有一条河道，且初始状态和目标状态下的水流方向均符合题目所述的水位规律。",
+        "output_format": "输出一行一个整数，表示将荆江水网的初始流向调整为目标流向所需的最少调度操作次数。如果无法完成调整，则输出 $-1$。",
+        "samples": [
+          [
+            "5 6\n1 2 0 0\n1 3 0 1\n2 3 0 1\n2 4 0 0\n4 5 0 1\n3 5 1 1",
+            "2"
+          ],
+          [
+            "3 3\n1 2 0 1\n2 3 0 1\n1 3 0 1",
+            "-1"
+          ],
+          [
+            "1 0",
+            "0"
+          ]
+        ],
+        "hint": "在样例 $1$ 中，图中上方、中左、中右、下左、下右的枢纽依次编号为 $1,2,3,4,5$。一组最优的调度序列为 $3,5$，答案为 $2$。\n\n![官方题面配图](/statement-nov17-2026-problem_25414_3.png)\n\n三幅图从左到右依次展示初始状态、选择枢纽 $3$ 后的状态，以及再选择枢纽 $5$ 后的目标状态。两次选择的枢纽在操作前均为汇点。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25414/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:K": {
+      "problem_key": "qoj:25415",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25415",
+        "title": "K. 一日为王（King for a Day）",
+        "description": "Bobo 有一个 $n \\times n$ 的棋盘，行和列均从 $1$ 到 $n$ 编号。为了守卫棋盘，他在上面部署了 $n$ 枚\"车\"（rook）。每枚\"车\"都能看守其所在的一整行和一整列。这 $n$ 枚棋子互不同行也互不同列；它们的位置由一个排列 $a_1, a_2, \\ldots, a_n$ 给出，其中第 $i$ 枚棋子位于第 $i$ 行第 $a_i$ 列。\n\n某天，Bobo 突发奇想，决定让手下的每一枚\"车\"都过一把\"王\"的瘾。除了原本覆盖整行整列的能力外，每枚棋子还额外获得了\"王\"（king）的力量，能够看守其八连通相邻的所有格子。具体而言，位于 $(r, c)$ 的加冕棋子可以覆盖棋盘内（$1 \\le x, y \\le n$）满足以下至少一个条件的所有格子 $(x, y)$：\n\n- $x = r$（同一行），\n\n- $y = c$（同一列），或\n\n- $|x - r| = |y - c| = 1$（斜向相邻）。\n\n棋子之间不会互相阻挡视线，且它们看守的区域可以重叠。\n\n![官方题面配图](/statement-nov17-2026-problem_25415_1.png)\n\n在 $5 \\times 5$ 的棋盘上，位于 $(3, 3)$ 的加冕棋子所看守的区域（共 $13$ 个格子）。\n\n有了这股新获得的力量，Bobo 打算给一部分棋子放个假。请你帮 Bobo 算一算，最少需要留下多少枚棋子，才能保证 $n \\times n$ 的棋盘里每一个格子都至少被一枚留下的棋子看守？",
+        "input_format": "第一行包含一个整数 $n$（$1\\le n\\le 2\\times10^5$），表示棋盘的边长。\n\n第二行包含 $n$ 个整数 $a_1,a_2,\\ldots,a_n$。保证它们构成 $1,2,\\ldots,n$ 的一个排列。",
+        "output_format": "输出一个整数，表示至少需要保留的棋子数量。",
+        "samples": [
+          [
+            "3\n1 2 3",
+            "1"
+          ],
+          [
+            "7\n1 2 5 4 3 6 7",
+            "4"
+          ]
+        ],
+        "hint": "对于样例 $1$，只保留位于 $(2,2)$ 的棋子即可。它的整行、整列和四个斜邻格恰好覆盖整个棋盘。\n\n对于样例 $2$，保留第 $1,3,5,7$ 枚棋子，即位于 $(1,1)$、$(3,5)$、$(5,3)$、$(7,7)$ 的四枚棋子，就能覆盖整个棋盘。无法通过保留更少的棋子覆盖整个棋盘，因此答案为 $4$。\n\n![官方题面配图](/statement-nov17-2026-problem_25415_2.png)\n\n![官方题面配图](/statement-nov17-2026-problem_25415_3.png)",
+        "source_url": "https://qoj.ac/contest/4706/problem/25415/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:L": {
+      "problem_key": "qoj:25416",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25416",
+        "title": "L. 均衡切割（Length-Balanced Cuts）",
+        "description": "Bobo 正在上木工课。今天的任务是把一根长度为 $X$ 的木条切成若干根短木条，使每根木条的长度都不超过 $B$。\n\n每次切割操作，Bobo可以选择当前任意一根木条，将它切成两根长度差不超过 $D$ 的木条。\n切出的木条还可以继续切割。所有木料都必须保留，也不能将木条重新拼接。\n\n请你帮 Bobo 求出完成任务所需的最少操作次数。如果原木条的长度已经不超过 $B$，则答案为 $0$。",
+        "input_format": "第一行包含一个整数 $T$（$1\\le T\\le 1000$），表示独立测试数据的组数。\n\n接下来 $T$ 行，每行包含三个整数 $X,B,D$（$1\\le X,B,D\\le 10^9$）。",
+        "output_format": "对于每组测试数据，输出一行一个整数，表示最少操作次数。",
+        "samples": [
+          [
+            "4\n1 1 1\n6 2 1\n6 2 2\n9 3 2",
+            "0\n3\n2\n3"
+          ],
+          [
+            "3\n18 3 2\n10 20 1\n1000000000 1 1000000000",
+            "6\n0\n999999999"
+          ]
+        ],
+        "hint": "当 $X=6,B=2,D=1$ 时，先切成两根长度为 $3$ 的木条，再将它们分别切成长度为 $1.5$ 和 $1.5$ 的木条，共需 $3$ 次操作。\n\n当 $X=6,B=2,D=2$ 时，可以先切成长度为 $2$ 和 $4$ 的木条，再将长度为 $4$ 的木条切成两根长度为 $2$ 的木条，共需 $2$ 次操作。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25416/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:M": {
+      "problem_key": "qoj:25417",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25417",
+        "title": "M. 数学能手（Math Whiz）",
+        "description": "*\"一场比赛中怎么能没有计数题呢？\"*\n\n给定三个正整数 $N,M,k$。Bobo希望你求出满足以下条件的整数序列 $a=(a_1,a_2,\\ldots,a_N)$ 的个数：\n\n- 对于每个 $1\\le i\\le N$，均有 $a_i\\in [-M,M]$；\n\n- 所有元素之和 $\\sum_{i=1}^N a_i = k$；\n\n- 在 $a$ 的全部 $N$ 个循环移位（这里，$a$ 的第 $j$ 个循环移位（$1\\le j\\le N$）定义为序列 $(a_j,a_{j+1},\\ldots,a_N,a_1,\\ldots,a_{j-1})$。即使不同起点 $j$ 生成的序列相同，它们也按起点下标分别统计。）中，恰好有 $k$ 个循环移位满足**所有非空前缀和均严格大于 $0$**。\n\n由于答案可能很大，请输出答案对 $998\\,244\\,353$ 取模的结果。",
+        "input_format": "输入仅一行，包含三个整数 $N,M,k$（$1\\le N,M,k\\le 2000$）。",
+        "output_format": "输出一行一个整数，表示满足条件的序列个数对 $998\\,244\\,353$ 取模的结果。",
+        "samples": [
+          [
+            "2 2 1",
+            "4"
+          ],
+          [
+            "3 1 2",
+            "3"
+          ]
+        ],
+        "hint": "在样例 $1$（$N=2, M=2, k=1$）中，满足条件的 $4$ 个序列分别为 $(-1,2)$、$(0,1)$、$(1,0)$ 和 $(2,-1)$，每个序列均恰有 $1$ 个合法的循环移位起点。\n\n在样例 $2$（$N=3, M=1, k=2$）中，满足条件的 $3$ 个序列为 $(0,1,1)$、$(1,0,1)$ 和 $(1,1,0)$。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25417/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "ccpc-2026-荆州:N": {
+      "problem_key": "qoj:25418",
+      "source": "ccpc2026jingzhou",
+      "statement": {
+        "pid": "0QOJ25418",
+        "title": "N. 巧手织锦（Nimble Needlework）",
+        "description": "Bobo 有一块形状为严格凸多边形的布料。多边形共有 $n$ 个顶点，沿边界逆时针依次编号为 $1,2,\\ldots,n$，其中顶点 $i$ 的权值为正整数 $a_i$。\n\nBobo 想沿多边形的对角线裁剪布料，得到一个三角剖分。也就是说，选择 $n-3$ 条内部互不相交的对角线，将多边形划分为 $n-2$ 个三角形。每个三角形的贡献为其三个顶点权值的**最小值**，整个三角剖分的总贡献为所有三角形的贡献之和。\n\nBobo 想知道，总贡献**最大**能是多少。请你求出这个最大值，并给出一种达到该最大值的三角剖分方案。",
+        "input_format": "第一行包含一个整数 $T$（$1\\le T\\le 1\\,000$），表示测试数据组数。\n\n对于每组测试数据：\n\n- 第一行包含一个整数 $n$（$3\\le n\\le 2\\times 10^5$），表示多边形的顶点数。\n\n- 第二行包含 $n$ 个整数 $a_1,a_2,\\ldots,a_n$（$1\\le a_i\\le 10^9$），表示各顶点的权值。\n\n保证所有测试数据的 $n$ 之和不超过 $2\\times 10^5$。",
+        "output_format": "对于每组测试数据，先输出一行，包含一个整数，表示最大的总贡献。\n\n接下来输出 $n-2$ 行，每行包含三个互不相同的整数 $x,y,z$（$1\\le x,y,z\\le n$），表示三角剖分中的一个三角形，其三个顶点的编号为 $x,y,z$。\n\n你输出的这些三角形必须恰好构成原多边形的一个三角剖分，且它们的贡献之和必须等于你输出的最大值。三角形之间的输出顺序，以及同一三角形内三个顶点的输出顺序，均可任意。若有多种最优方案，输出任意一种即可。",
+        "samples": [
+          [
+            "3\n3\n4 9 2\n6\n2 2 2 2 1 1\n5\n7 7 7 7 7",
+            "2\n1 2 3\n6\n1 2 3\n1 3 4\n1 4 5\n1 5 6\n21\n5 1 2\n5 2 3\n3 4 5"
+          ]
+        ],
+        "hint": "第一组测试数据中，多边形本身就是一个三角形，其贡献为 $\\min(4,9,2)=2$。\n\n第二组测试数据中，所给方案的四个三角形贡献依次为 $2,2,1,1$，总贡献为 $6$。\n\n第三组测试数据中，每个三角形的贡献均为 $7$，总贡献为 $3\\times 7=21$。",
+        "source_url": "https://qoj.ac/contest/4706/problem/25418/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:A": {
+      "problem_key": "qoj:25334",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25334",
+        "title": "A. 极简主义（Minimalism）",
+        "description": "给定 $n$，求有多少 $1 \\le m \\le n$ 的整数 $m$，使得将 $n$ 的全部正因子从小到大依次编号为 $1,2,\\ldots$ 后，其中能够整除 $m$ 的那些因子的编号构成一个等差数列。",
+        "input_format": "输入的第一行包含一个整数 $T$ ($1 \\le T \\le 10$)，表示测试数据组数。\n\n对于每组数据，整数 $n$ 以如下质因数分解的形式给出：\n\n第一行包含一个整数 $k$ ($1 \\le k \\le 15$)，表示 $n$ 的不同质因子的个数。\n\n接下来 $k$ 行，第 $i$ 行包含两个整数 $p_i$ ($p_i \\ge 2$) 和 $a_i$ ($a_i \\ge 1$)，表示 $n = \\prod_{i=1}^{k} p_i^{a_i}$。保证所有 $p_i$ 均为互不相同的质数，且 $2 \\le n \\le 9 \\times 10^{18}$。",
+        "output_format": "对于每组数据，输出一行一个整数，表示答案。",
+        "samples": [
+          [
+            "2\n2\n5 1\n2 2\n12\n2 9\n3 4\n5 3\n7 2\n11 1\n13 1\n17 1\n19 1\n23 1\n29 1\n31 1\n37 1",
+            "19\n3497350720389120001"
+          ]
+        ],
+        "hint": "样例的第一组数据中，$n=20$ 的正因子列为 $[1,2,4,5,10,20]$。对于 $m=15$，其中能够整除 $m$ 的因子为 $1$ 和 $5$，编号为 $1,4$，这些编号构成等差数列（只有一项或两项的数列一定是等差数列）。对于 $m=10$，相应的编号为 $1,2,4,5$，不构成等差数列。\n\n样例的第二组数据中，$n$ 有 $153\\,600$ 个正因子，这是 $2$ 到 $9 \\times 10^{18}$ 之间的整数所能拥有的最多正因子个数。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25334/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:B": {
+      "problem_key": "qoj:25335",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25335",
+        "title": "B. 奇数覆盖（Oddly Covered）",
+        "description": "耳廓狐亚砜有一棵含 $n$ 个顶点的树 $T$，顶点编号为 $1$ 到 $n$。他希望用尽可能少的连通子图覆盖树上的所有边，且每张连通子图的独立集个数均为奇数。\n\n形式化地，图的*独立集*是其顶点集的一个子集（包括空集），集合中任意两个顶点都不相邻。你的任务是帮助亚砜找到最小的 $k$，并构造 $k$ 个顶点集合 $S_1,S_2,\\ldots,S_k$ 使得：\n\n- 对于 $T$ 的每条边，**至少有一个**集合 $S_i$ 包含它的两个端点。\n\n- 对于每个 $i$，$S_i$ 中的顶点与 $T$ 中这些顶点之间的所有边构成一张拥有**奇数**个独立集的**连通子图**。",
+        "input_format": "第一行包含一个整数 $n$ ($2\\le n\\le 5\\times 10^5$)，表示树的顶点数。\n\n接下来 $(n-1)$ 行，每行包含两个整数 $u$ 和 $v$ ($1\\le u,v\\le n$)，表示顶点 $u$ 和 $v$ 之间有一条边。保证给出的边构成一棵树。",
+        "output_format": "第一行输出一个整数 $k$，表示所需连通子图的最小张数。\n\n接下来 $k$ 行中的第 $i$ 行，先输出一个整数 $c_i$ ($1 \\le c_i \\le n$)，表示 $S_i$ 的大小，再输出 $c_i$ 个互不相同的整数，表示 $S_i$ 中的顶点。顶点可以按任意顺序输出。\n\n由于输出限制，如果存在多种最小化 $k$ 的合法构造方案，请输出其中满足 $\\sum_{i=1}^{k}c_i\\le 2\\times 10^6$ 的任意一种。可以证明这样的构造方案一定存在。",
+        "samples": [
+          [
+            "7\n1 3\n2 3\n3 4\n4 5\n4 6\n5 7",
+            "2\n6 1 2 3 4 5 7\n3 3 4 6"
+          ]
+        ],
+        "hint": "样例中的树 $T$ 以及由 $S_1$、$S_2$ 诱导的两张连通子图如下所示。\n\n![官方题面配图](/statement-nov17-2026-problem_25335_1.png)\n\n容易验证连通子图 $1$ 有 $23$ 个独立集，包括 $\\varnothing$、$\\{1,2,5\\}$ 等；连通子图 $2$ 有 $5$ 个独立集，包括 $\\{4\\}$、$\\{3,6\\}$ 等。这两张连通子图共同覆盖了 $T$ 的所有边。同时，$k=1$ 时不存在合法构造，因此 $k=2$ 是最优的。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25335/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:C": {
+      "problem_key": "qoj:25336",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25336",
+        "title": "C. 缓存还是不缓存（To Cache, or Not to Cache）",
+        "description": "在计算机体系结构领域，缓存能保存先前访问过的合适数据，从而加快重复的内存访问。在*最久未使用* (LRU) 策略下，向已满的缓存中插入新项时，会淘汰其中最长时间未被访问的旧项。\n\n为了简化问题，你决定在一个最多只能容纳**两个不同地址**的缓存上实验，并用一个包含 $n$ 次内存访问请求的序列进行测试，涉及的地址编号为 $1$ 到 $m$，其中第 $i$ 次请求访问地址 $a_i$。初始时，缓存为空。\n\n这些请求必须按**原顺序**处理。对于各请求，你可以分别选择以下两种方法之一：\n\n- **直接访问**：直接从内存访问该地址。耗时 $A$ 个单位时间，且不会以任何方式影响缓存。\n\n- **缓存访问**：通过缓存访问该地址。如果该地址已在缓存中，则发生一次*缓存命中*，耗时 $B$ 个单位时间，此时该地址仍保留在缓存中，并成为最近使用的地址。否则，发生一次*缓存未命中*，耗时 $C$ 个单位时间，此时将该地址作为最近使用的地址插入缓存，若缓存已满，则先移除最久未使用的地址。与现实的缓存一样，$B \\le C$ 始终成立。\n\n求处理全部 $n$ 次请求所需的最少总时间。",
+        "input_format": "输入的第一行包含一个整数 $T$ ($1\\le T\\le 10^5$)，表示测试数据组数。\n\n每组数据的第一行包含五个整数 $n,m,A,B,C$ ($1\\le n\\le 10^5$, $1\\le m\\le\\min(n,500)$, $1\\le A,B,C\\le10^9$, $B\\le C$)。\n\n第二行包含 $n$ 个整数 $a_1,a_2,\\ldots,a_n$ ($1\\le a_i\\le m$)，依次表示每次请求访问的地址。\n\n保证所有数据中 $n$ 的和不超过 $10^5$。",
+        "output_format": "对于每组数据，输出一行一个整数，表示最少总时间。",
+        "samples": [
+          [
+            "4\n2 2 1 2 3\n1 1\n4 2 2 1 3\n1 1 1 2\n5 3 4 1 2\n1 2 2 3 1\n5 3 3 1 4\n1 2 2 3 1",
+            "2\n7\n9\n13"
+          ]
+        ],
+        "hint": "对于样例的第三组数据，最优策略是对每次请求都通过缓存访问，如下所示。总时间为 $2+2+1+2+2=9$。\n\n![官方题面配图](/statement-nov17-2026-problem_25336_1.png)\n\n  \n\n  图 1：第三组数据的最优策略\n\n对于样例的第四组数据，最优策略是对第四次请求直接访问，对其余请求均通过缓存访问，如下所示。总时间为 $4+4+1+3+1=13$。\n\n![官方题面配图](/statement-nov17-2026-problem_25336_2.png)\n\n  \n\n  图 2：第四组数据的最优策略\n\n两张图中的粗线表示每次请求所经过的数据通路。各个缓存展示的是相应请求处理后的内容，从上到下按最近使用到最久未使用的顺序排列，其中横线表示空位。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25336/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:D": {
+      "problem_key": "qoj:25337",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25337",
+        "title": "D. 前缀极值（Prefix Extrema）",
+        "description": "一个长度为 $n$ 的排列 $p=[p_1,p_2,\\ldots,p_n]$ 中，$1$ 到 $n$ 中的每个整数恰好出现一次。\n\n称位置 $i$ 是一个*前缀最大值位置*当且仅当 $p_i=\\max\\{p_1,p_2,\\ldots,p_i\\}$，称其是一个*前缀最小值位置*当且仅当 $p_i=\\min\\{p_1,p_2,\\ldots,p_i\\}$。特别地，位置 $1$ 既是前缀最大值位置，也是前缀最小值位置。\n\n给定 $n,a,b,k$，考虑所有恰有 $a$ 个前缀最大值位置、$b$ 个前缀最小值位置的长度为 $n$ 的排列。若不存在这样的排列，输出 $-1$；否则，输出其中**字典序最大**的排列的第 $k$ 个元素。\n\n对于两个不同的等长排列，在它们从左到右首个元素不同的位置上，元素更大的那个排列字典序更大。",
+        "input_format": "第一行包含一个整数 $T$ ($1\\leq T\\leq 10^5$)，表示测试数据组数。\n\n接下来 $T$ 行，每行包含四个整数 $n,a,b,k$ ($1\\leq n\\leq 10^9$, $1\\leq a,b,k\\leq n$)，描述一组数据。",
+        "output_format": "对于每组数据，输出一行一个整数：如果不存在合法排列，输出 $-1$，否则输出字典序最大的合法排列的第 $k$ 个元素。",
+        "samples": [
+          [
+            "7\n4 2 2 1\n4 2 2 2\n4 2 2 3\n4 2 2 4\n4 1 2 3\n8 3 7 6\n9 3 7 6",
+            "3\n4\n1\n2\n3\n-1\n4"
+          ]
+        ],
+        "hint": "对于样例的前四组数据，字典序最大的合法排列是 $[3,4,1,2]$。它的前缀最大值位置为 $1,2$，前缀最小值位置为 $1,3$。\n\n对于样例的第五组数据，字典序最大的合法排列是 $[4,1,3,2]$。它的前缀最大值位置只有 $1$，前缀最小值位置为 $1,2$。\n\n样例的第六组数据不存在合法排列。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25337/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:E": {
+      "problem_key": "qoj:25338",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25338",
+        "title": "E. 刮奖晋级（Scratch Your Way Up）",
+        "description": "你正在玩一款闯关游戏。正常来说，你会以为要过关离不开打怪或解谜。然而，这款游戏的开发者却想出了一个 \"绝妙\" 的新玩法——彩票刮刮乐！\n\n游戏由 $n$ 个关卡组成。每一关都拥有自己的票池。初始时，第 $i$ 关的票池中有 $a_i$ 张*空票*和一张*奖票*，共 $(a_i+1)$ 张尚未刮开的彩票。\n\n你从第 $1$ 关开始游戏。每一轮，你从当前关卡所有尚未刮开的彩票中等概率随机抽取一张并刮开。这张刮开的彩票会从票池中**永久移除**，并根据它的类型决定接下来发生什么：\n\n- 如果是奖票，你通过当前关卡并进入下一关。通过第 $n$ 关时，游戏立即结束。\n\n- 如果是空票，若你已经在第 $1$ 关，则留在原地；否则，退回上一关。幸运的是，为了让你始终有机会打通游戏，游戏设有一个*补偿机制*：每当你退回上一关时，一张空票和一张奖票，共两张新彩票会加入到那一关的票池中。\n\n各关卡的票池相互独立。离开某一关时，尚未刮开的彩票会留在该关，且再次进入该关时不会清空或重置其票池。\n\n对于每个 $i=1,2,\\ldots,n$，计算**从游戏开始到首次通过第 $\\boldsymbol{i}$ 关**所需轮数的期望，对 $998\\,244\\,353$ 取模。",
+        "input_format": "第一行包含一个整数 $T$ ($1\\le T\\le 3\\,000$)，表示测试数据组数。\n\n每组数据的第一行包含一个整数 $n$ ($1\\le n\\le 50$)。\n\n每组数据的第二行包含 $n$ 个整数 $a_1,a_2,\\ldots,a_n$ ($0\\le a_i\\le 3\\,000$)。\n\n令 $S=\\sum_{i=1}^{n}a_i$。保证所有数据中 $S$ 的和不超过 $3\\,000$。",
+        "output_format": "对于每组数据，输出一行 $n$ 个整数。第 $i$ 个整数表示从游戏开始到首次通过第 $i$ 关所需轮数的期望，对 $998\\,244\\,353$ 取模。\n\n形式化地，若一个期望值可表示为最简分数 $\\frac{p}{q}$，则输出满足 $0\\le r<998\\,244\\,353$ 且 $r\\cdot q\\equiv p\\pmod{998\\,244\\,353}$ 的整数 $r$。可以证明，在本题中这样的整数 $r$ 总是存在且唯一。",
+        "samples": [
+          [
+            "2\n2\n0 1\n5\n1 3 7 15 31",
+            "1 748683268\n499122178 265158663 973259188 311237827 922109062"
+          ]
+        ],
+        "hint": "样例的第一组数据中，第 $1$ 关初始时只有一张奖票，因此在第一轮就一定会首次通过这一关。随后首次到达第 $2$ 关，有两种等概率的情况：\n\n- 以 $\\frac{1}{2}$ 的概率，你刮开奖票，共用 $2$ 轮完成游戏。\n\n- 以 $\\frac{1}{2}$ 的概率，你刮开空票并退回第 $1$ 关，该关的票池中加入一张空票和一张奖票。再次通过第 $1$ 关所需额外轮数的期望为 $\\frac{3}{2}$。此时，第 $2$ 关只剩下奖票，因此再用一轮就能结束游戏。\n\n因此，首次通过第 $2$ 关所需轮数的期望为 $\\frac{1}{2}\\times 2+\\frac{1}{2}\\times\\left(2+\\frac{3}{2}+1\\right)=\\frac{13}{4}$。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25338/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:F": {
+      "problem_key": "qoj:25339",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25339",
+        "title": "F. 删除 MEX（MEX Removal）",
+        "description": "给定一个长度为 $n$ 的非降整数数组 $a$ 和一个正整数 $d$。你可以执行任意次以下操作：\n\n- 在当前数组中选取一个非空下标集合 $1\\le i_1<i_2<\\cdots<i_k\\le |a|$，其中 $|a|$ 表示数组 $a$ 当前的长度，并删除这些下标处的元素。本次操作的代价为 $\\operatorname{mex} \\left( \\left\\{ \\left \\lfloor \\frac{a_{i_r}-a_{i_l}}{d} \\right \\rfloor\\ \\middle|\\ 1\\le l\\le r\\le k\\right\\}\\right)$，其中 $\\operatorname{mex}(S)$ 表示不属于集合 $S$ 的最小非负整数。\n\n你的目标是删除数组中的所有元素。求所有操作的总代价的最小值。",
+        "input_format": "输入的第一行包含一个整数 $T$ ($1\\le T\\le 10^5$)，表示测试数据组数。\n\n每组数据的第一行包含两个整数 $n$ ($1\\le n\\le 2\\times 10^5$) 和 $d$ ($1 \\le d \\le 10^9$)。\n\n每组数据的第二行包含 $n$ 个整数 $a_1,a_2,\\ldots,a_n$ ($1\\le a_1 \\le a_2 \\le \\cdots \\le a_n\\le 10^9$)。\n\n保证所有数据中 $n$ 的和不超过 $2\\times 10^5$。",
+        "output_format": "对于每组数据，输出一行一个整数，表示所有操作的总代价的最小值。",
+        "samples": [
+          [
+            "3\n4 2\n1 2 3 5\n6 3\n1 3 4 6 6 8\n8 9\n2 5 5 6 7 8 9 9",
+            "2\n3\n1"
+          ]
+        ],
+        "hint": "对于样例的第一组数据，一种最优策略是先删除第 $1,4$ 个位置上的元素，代价为 $\\operatorname{mex}\\left(\\left\\{ \\left \\lfloor \\frac{1-1}{2} \\right \\rfloor , \\left \\lfloor \\frac{5-1}{2} \\right \\rfloor , \\left \\lfloor \\frac{5-5}{2} \\right \\rfloor \\right\\}\\right)=\\operatorname{mex}\\{0,2\\}=1$。剩余数组为 $[2,3]$，可以通过一次代价为 $1$ 的操作将其全部删除。总代价为 $1+1=2$。\n\n对于样例的第二组数据，一种最优策略是先删除第 $1,2,3,4$ 个位置上的元素，代价为 $\\operatorname{mex}\\{0,1\\}=2$。剩余数组为 $[6,8]$，可以通过一次代价为 $1$ 的操作将其全部删除。总代价为 $2+1=3$。\n\n对于样例的第三组数据，直接用一次操作删除整个数组即可。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25339/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:G": {
+      "problem_key": "qoj:25340",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25340",
+        "title": "G. 绕数（Winding Number）",
+        "description": "作为知名计算几何讲师，大兔子俊杰为他的学生布置了一项全新的挑战。他给出了平面直角坐标系中的 $n$ 个互不相同的点 $P_1,P_2,\\ldots,P_n$，其中任意三点不共线。\n\n对于任意一个长度为 $n$ 的排列 $p$，记 $\\mathcal{C}_p$ 为依次连接 $P_{p_1}, P_{p_2}, \\ldots, P_{p_n}$、最后将 $P_{p_n}$ 与 $P_{p_1}$ 相连得到的有向闭合折线。这条折线允许自交。\n\n然后，对于一个不在 $\\mathcal{C}_p$ 上的点 $Q$，想象一个动点按 $P_{p_1}\\to P_{p_2}\\to\\cdots\\to P_{p_n}\\to P_{p_1}$ 的顺序沿 $\\mathcal{C}_p$ 走一圈，同时一条以 $Q$ 为起点的射线始终指向该动点。卷绕数刻画了这条射线净转过了多少圈。形式化地，令 $p_{n+1}=p_1$，并令 $\\alpha_i\\in(-\\pi,\\pi)$ 为从向量 $\\overrightarrow{QP_{p_i}}$ 到向量 $\\overrightarrow{QP_{p_{i+1}}}$ 的弧度制有向角，逆时针旋转为正，顺时针旋转为负。则 $\\mathcal{C}_p$ 关于点 $Q$ 的*卷绕数*定义为 $w_p(Q)=\\frac{1}{2\\pi}\\sum_{i=1}^{n}\\alpha_i$，可以证明该值一定是整数。\n\n![官方题面配图](/statement-nov17-2026-problem_25340_1.png)\n\n图 1：用于计算卷绕数的有向角\n\n一个排列 $p$ 的*可爱度*等于所有不在 $\\mathcal{C}_p$ 上的点 $Q$ 中 $w_p(Q)$ 的最大值。俊杰希望你求出所有排列 $p$ 的可爱度的最大值。",
+        "input_format": "输入的第一行包含一个整数 $T$ ($1\\le T\\le 100$)，表示测试数据组数。对于每组数据：\n\n第一行包含一个整数 $n$ ($3\\le n\\le 2\\,000$)，表示点的个数。\n\n接下来 $n$ 行，第 $i$ 行包含两个整数 $x_i$ 和 $y_i$ ($-10^4\\le x_i,y_i\\le 10^4$)，表示点 $P_i$ 的坐标。保证所有点互不相同，且任意三点不共线。\n\n保证所有数据中 $n$ 的和不超过 $2\\,000$。",
+        "output_format": "对于每组数据，输出一行一个整数，表示所有排列 $p$ 的可爱度的最大值。",
+        "samples": [
+          [
+            "2\n4\n0 2\n1 0\n2 1\n2 2\n7\n0 1\n0 3\n1 0\n2 2\n3 2\n3 3\n4 0",
+            "1\n3"
+          ]
+        ],
+        "hint": "排列 $p=[3,4,2,1]$ 和 $p=[1,5,2,7,4,3,6]$ 分别在样例的第一组和第二组数据中达到了可爱度的最大值。它们对应的有向闭合折线如下图所示。每个阴影区域内的数字标识了该区域中的任意点 $Q$ 的卷绕数 $w_p(Q)$，无阴影的区域内卷绕数恒为 $0$。\n\n![官方题面配图](/statement-nov17-2026-problem_25340_2.png)\n\n图 2：样例中的最优折线",
+        "source_url": "https://qoj.ac/contest/4699/problem/25340/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:H": {
+      "problem_key": "qoj:25341",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25341",
+        "title": "H. 完美拼图（Perfect Puzzle）",
+        "description": "耳廓狐亚砜喜欢解一类在 $n \\times n$ 棋盘上进行的谜题。棋盘的每个格子分别被涂成 $n$ 种颜色之一，颜色编号为 $1$ 到 $n$。目标是放置各色的车，每种颜色恰好一枚，且每枚车都要放在与自身颜色相同的格子上，使得任意两枚车都互不攻击。与国际象棋规则一致，位于同一行或同一列的两枚车会互相攻击。第 $x$ 行第 $y$ 列的格子记为 $(x,y)$。\n\n![官方题面配图](/statement-nov17-2026-problem_25341_1.png)\n\n图 1：一个已解出的谜题示例\n\n解过许多这样的谜题后，亚砜决定自己设计一个。他已经选定了 $n$ 枚互不攻击的车的位置，希望通过给棋盘涂色，使这一摆放方式成为谜题的**唯一解**。然而，亚砜是一个完美主义者。他还要求每种颜色的格子形成一个**凸四连通区域**，即必须满足以下条件：\n\n- 任意两个同色格子之间都存在一条仅经过该颜色格子的路径，路径的每一步都移动到与当前格子共边的格子。\n\n- 如果满足 $x_1 < x_2$ 的格子 $(x_1,y)$ 和 $(x_2,y)$ 颜色相同，则所有满足 $x_1\\le x\\le x_2$ 的格子 $(x,y)$ 都必须是该颜色。\n\n- 如果满足 $y_1 < y_2$ 的格子 $(x,y_1)$ 和 $(x,y_2)$ 颜色相同，则所有满足 $y_1\\le y\\le y_2$ 的格子 $(x,y)$ 都必须是该颜色。\n\n![官方题面配图](/statement-nov17-2026-problem_25341_2.png)\n\n图 2：合法与不合法的颜色区域\n\n你能帮助亚砜构造一个满足他所有要求的谜题吗？",
+        "input_format": "第一行包含一个整数 $n$ ($2\\le n\\le 9$)，表示棋盘的大小。\n\n接下来 $n$ 行，每行包含一个长度为 $n$ 的字符串，仅由点字符（`.`）和 $1$ 到 $n$ 的数码组成。位置 $(i,j)$ 处的数码 $c$ 表示亚砜已将颜色为 $c$ 的车放在该格子上。点字符表示亚砜未在相应的格子放置车。\n\n保证 $1$ 到 $n$ 的数码各出现恰好一次，且任意两个数码都不位于同一行或同一列。",
+        "output_format": "输出 $n$ 行，每行包含一个长度为 $n$ 的字符串，仅由 $1$ 到 $n$ 的数码组成。位置 $(i,j)$ 处的数码表示你构造的棋盘中格子 $(i,j)$ 的颜色。构造出的谜题必须满足题目描述中的所有条件，且给定的车的摆放方式必须是其唯一解。\n\n如果存在多种合法构造方案，输出任意一种即可。可以证明合法构造方案一定存在。",
+        "samples": [
+          [
+            "4\n1...\n..3.\n.4..\n...2",
+            "1113\n1133\n1432\n3332"
+          ]
+        ],
+        "hint": "对于样例，样例输出的每种颜色都对应一个凸四连通区域。若要放置 $4$ 枚互不攻击的车，且每个颜色区域内恰有一枚车，那么给定的摆放方式就是唯一解。构造出的谜题与题目描述开头展示的谜题相同。\n\n为了你的便利，亚砜特此奉上一张 \"超大大大大网格\"：\n\n![官方题面配图](/statement-nov17-2026-problem_25341_3.png)",
+        "source_url": "https://qoj.ac/contest/4699/problem/25341/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:I": {
+      "problem_key": "qoj:25342",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25342",
+        "title": "I. 平均数游戏（Average Game）",
+        "description": "**这是一道交互题。**\n\nAlice 和 Bob 决定在一个序列上玩游戏。初始时，序列中的所有数都是正整数。两人轮流进行以下操作，由 Alice 先手：\n\n- 设当前序列为 $[x_1,x_2,\\ldots,x_m]$。当前玩家需选择 $k$ 个下标 $1\\le i_1<i_2<\\cdots<i_k\\le m$，删除这些下标处的元素，并将它们的算术均值 $\\frac{x_{i_1}+x_{i_2}+\\cdots+x_{i_k}}{k}$（不取整）添加到序列末尾。其余元素的相对顺序保持不变。\n\n当序列中只剩一个数时，游戏结束。如果这个数**不是整数**，则 Alice 获胜；否则，Bob 获胜。\n\n给定一个长度为 $n$ 的数组 $a$ 作为初始序列。$k$ 也会给定，并在整局游戏中保持不变。保证 $(n-1)$ 能被 $2(k-1)$ 整除，因此两名玩家的**操作次数相同**。\n\n你需要判断哪名玩家无论对手采用什么策略都能保证获胜，然后扮演这名玩家，与交互库对弈并赢得游戏。",
+        "input_format": "输入的第一行包含一个整数 $T$ ($1\\le T\\le 10^4$)，表示测试数据组数。\n\n每组数据的第一行包含两个整数 $n$ 和 $k$ ($3\\le n < 2\\times 10^5$, $k\\ge 2$)。保证 $(n-1)$ 能被 $2(k-1)$ 整除。\n\n每组数据的第二行包含 $n$ 个整数 $a_1,a_2,\\ldots,a_n$ ($1\\le a_i\\le 10^9$)。\n\n保证所有数据中 $n$ 的和不超过 $2\\times 10^5$。\n\n读入数组 $a$ 后，应先完成这组数据的交互，再读入下一组数据。\n\n### 交互协议\n\n对于每组数据，首先输出一行 \"`Alice`\" 或 \"`Bob`\"（不含引号），表示你选择扮演的、能够保证获胜的玩家。交互库将扮演另一名玩家。\n\n接下来，游戏共进行 $\\frac{n-1}{k-1}$ 步操作，双方交替行动，并由 Alice 先手。对于每一步，设当前序列中有 $m$ 个数：\n\n- 如果轮到你操作，输出一行 $k$ 个整数 $i_1,i_2,\\ldots,i_k$ ($1\\le i_1<i_2<\\cdots<i_k\\le m$)，表示你选择的元素下标。\n\n- 如果轮到交互库操作，读入一行 $k$ 个整数 $i_1,i_2,\\ldots,i_k$ ($1\\le i_1<i_2<\\cdots<i_k\\le m$)，表示交互库选择的元素下标。\n\n无论哪一方操作，所选下标对应的元素都会被删除，它们的算术均值会被添加到序列末尾。所有下标均基于当前序列。\n\n在全部 $\\frac{n-1}{k-1}$ 步操作结束后，读入一个整数。如果你选择了正确的角色并赢得游戏，该整数为 $1$。此时，你的程序应继续处理下一组数据；如果已经处理完最后一组数据，则应终止运行。\n\n如果你选择了错误的角色、操作不合法或输掉了游戏，交互库会立即返回 $-1$ 并终止运行，你将得到 `Wrong Answer` 的判题结果。凡是在任何时候（即便在游戏中）读到 $-1$，你的程序都应立即终止运行，以免得到非预期的判题结果。\n\n每次输出角色或操作后，记得输出换行符并刷新输出缓冲区。你可以使用以下方式刷新输出缓冲区：\n\n- C/C++：`fflush(stdout)` 或 `cout.flush()`。\n\n- Java 和 Kotlin：`System.out.flush()`。\n\n- Python：`sys.stdout.flush()`。",
+        "output_format": "本题为交互题；按上方完整交互协议进行询问并输出答案。",
+        "samples": [
+          [
+            "2\n\n7 2\n1 1 4 5 1 4 1\n\n\n2 6\n\n1 3\n\n1 2\n1\n\n5 3\n19 19 1 1 1\n\n3 4 5\n\n1",
+            "Alice\n1 2\n\n4 5\n\n1 3\n\n\n\n\n\nBob\n\n1 2 3"
+          ]
+        ],
+        "hint": "对于样例的第一组数据，可以证明 Alice 能够保证获胜。样例所示的游戏过程如下，每步操作选中的元素以下划线标出：\n\n$$\n[\\underline{1},\\underline{1},4,5,1,4,1]\n\\xrightarrow{\\text{Alice}}\n[4,\\underline{5},1,4,1,\\underline{1}]\n\\xrightarrow{\\text{Bob}}\n[4,1,4,\\underline{1},\\underline{3}]\n\\xrightarrow{\\text{Alice}}\n[\\underline{4},1,\\underline{4},2]\n\\xrightarrow{\\text{Bob}}\n[\\underline{1},2,\\underline{4}]\n\\xrightarrow{\\text{Alice}}\n[\\underline{2},\\underline{\\tfrac{5}{2}}]\n\\xrightarrow{\\text{Bob}}\n[\\tfrac{9}{4}]\n$$\n\n最后剩下的数不是整数，因此 Alice 赢得这局游戏。这仅展示了一种可能的交互过程，不应将其视为对任意对手都能获胜的策略。在实际评测中，交互库可能采取不同的操作。\n\n对于样例的第二组数据，Bob 能够保证获胜，因为无论 Alice 开始如何操作，最后剩下的数都是整数：\n\n- Alice 没有选择值为 $19$ 的元素：$[19,19,\\underline{1},\\underline{1},\\underline{1}] \\xrightarrow{\\text{Alice}} [\\underline{19},\\underline{19},\\underline{1}] \\xrightarrow{\\text{Bob}} [13]$。\n\n- Alice 选择一个值为 $19$ 的元素：$[\\underline{19},19,\\underline{1},\\underline{1},1] \\xrightarrow{\\text{Alice}} [\\underline{19},\\underline{1},\\underline{7}] \\xrightarrow{\\text{Bob}} [9]$。\n\n- Alice 选择两个值为 $19$ 的元素：$[\\underline{19},\\underline{19},\\underline{1},1,1] \\xrightarrow{\\text{Alice}} [\\underline{1},\\underline{1},\\underline{13}] \\xrightarrow{\\text{Bob}} [5]$。\n\n请注意，样例输入和输出中的空行是为了便于阅读而添加的。在你的实际输出中，多余的空格或空行将被忽略。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25342/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:J": {
+      "problem_key": "qoj:25343",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25343",
+        "title": "J. 狼人一（Lupus I）",
+        "description": "耳廓狐亚砜在观测豺狼座时收到了一些神秘信号。每个*信号*都是一个从 $0$ 到 $(2^m-1)$ 的整数。他好奇如何将这些信号整齐地记录下来，于是设计了一套不同寻常的排序规则。\n\n对于一个由**两两不同**的信号组成的数组 $b$，以及 $\\{0,1,\\ldots,m-1\\}$ 的任意一个排列 $p$，定义 $\\operatorname{sort}_p(b)$ 为按照以下比较规则对 $b$ 排序后得到的数组：\n\n- 比较两个不同的信号 $x$ 和 $y$ 时，考虑它们恰好 $m$ 位的二进制表示，位的编号从 $0$（最低位）到 $(m-1)$（最高位）。它们的顺序由使得 $x$ 和 $y$ 在第 $p_i$ 位不同的最小 $i$ 决定，其中第 $p_i$ 位为 $0$ 的信号排在前面。\n\n然后，对于 $b$ 中的一个元素 $x$，记 $\\operatorname{rank}_p(x)$ 为满足 $(\\operatorname{sort}_p(b))_i=x$ 的唯一下标 $i$。如果对于所有 $m!$ 种可能的排列 $p$，$\\operatorname{rank}_p(x)$ 都相同，则称 $x$ 为*锚定值*。\n\n亚砜现在有一个由源自豺狼座的 $n$ 个**两两不同**的信号组成的数组 $a$。他想回答 $q$ 次相互独立的询问。每次询问包含两个整数 $l$ 和 $r$。仅考虑连续子数组 $b=[a_l,a_{l+1},\\ldots,a_r]$，求 $b$ 中锚定值的个数。",
+        "input_format": "第一行包含三个整数 $n$、$m$ 和 $q$ ($1\\le n,q \\le 2 \\times 10^5$, $1\\le m\\le 60$)，分别表示数组的长度、二进制位数和询问次数。\n\n第二行包含 $n$ 个互不相同的整数 $a_1,a_2,\\ldots,a_n$ ($0\\le a_i<2^m$)，表示这些信号。\n\n接下来 $q$ 行，每行包含两个整数 $l$ 和 $r$ ($1\\le l\\le r\\le n$)，描述一次询问。",
+        "output_format": "对于每次询问，输出一行一个整数，表示锚定值的个数。",
+        "samples": [
+          [
+            "7 3 6\n0 5 1 3 2 4 6\n1 7\n1 4\n2 6\n2 4\n4 5\n4 7",
+            "1\n2\n0\n1\n2\n0"
+          ]
+        ],
+        "hint": "样例的第一次询问中，子数组 $b$ 就是整个数组 $a$。所有 $3!=6$ 种排列对应的排序结果如下：\n\n- $p=[0,1,2]$: $\\operatorname{sort}_p(b)=[0,4,2,6,1,5,3]$.\n\n- $p=[0,2,1]$: $\\operatorname{sort}_p(b)=[0,2,4,6,1,3,5]$.\n\n- $p=[1,0,2]$: $\\operatorname{sort}_p(b)=[0,4,1,5,2,6,3]$.\n\n- $p=[1,2,0]$: $\\operatorname{sort}_p(b)=[0,1,4,5,2,3,6]$.\n\n- $p=[2,0,1]$: $\\operatorname{sort}_p(b)=[0,2,1,3,4,6,5]$.\n\n- $p=[2,1,0]$: $\\operatorname{sort}_p(b)=[0,1,2,3,4,5,6]$.\n\n对于所有排列，均有 $\\operatorname{rank}_p(0)=1$，而其他值 $x$ 的 $\\operatorname{rank}_p(x)$ 会随排列变化。因此，$0$ 是唯一的锚定值。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25343/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:K": {
+      "problem_key": "qoj:25344",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25344",
+        "title": "K. 狼人二（Lupus II）",
+        "description": "耳廓狐亚砜在观测豺狼座时收到了一些神秘信号。每个*信号*都是一个从 $0$ 到 $(2^m-1)$ 的整数。他好奇如何将这些信号整齐地记录下来，于是设计了一套不同寻常的排序规则。\n\n对于一个由**两两不同**的信号组成的数组 $b$，以及 $\\{0,1,\\ldots,m-1\\}$ 的任意一个排列 $p$，定义 $\\operatorname{sort}_p(b)$ 为按照以下比较规则对 $b$ 排序后得到的数组：\n\n- 比较两个不同的信号 $x$ 和 $y$ 时，考虑它们恰好 $m$ 位的二进制表示，位的编号从 $0$（最低位）到 $(m-1)$（最高位）。它们的顺序由使得 $x$ 和 $y$ 在第 $p_i$ 位不同的最小 $i$ 决定，其中第 $p_i$ 位为 $0$ 的信号排在前面。\n\n然后，对于由 $b$ 中的元素组成的一个子集 $S$，记 $I_p(S)=\\{i\\mid (\\operatorname{sort}_p(b))_i\\in S\\}$ 为子集中的元素在排序后占据的下标集合。如果对于所有 $m!$ 种可能的排列 $p$，$I_p(S)$ 都相同，则称 $S$ 为*锚定集*。更具体地，当 $S$ 是锚定集时，$I_p(S)$ 中每个下标由 $S$ 中的哪个元素占据仍可能随 $p$ 而变化，并且这些下标不必连续。\n\n亚砜现在有一个由源自豺狼座的 $n$ 个**两两不同**的信号组成的数组 $a$。他想回答 $q$ 次相互独立的询问。每次询问包含三个整数 $l$、$r$ 和 $t$。仅考虑连续子数组 $b=[a_l,a_{l+1},\\ldots,a_r]$，求 $b$ 中包含 $a_t$ 的锚定集的最小大小。",
+        "input_format": "第一行包含三个整数 $n$、$m$ 和 $q$ ($1\\le n,q\\le 2\\times 10^5$, $1\\le m\\le 60$)，分别表示数组的长度、二进制位数和询问次数。\n\n第二行包含 $n$ 个互不相同的整数 $a_1,a_2,\\ldots,a_n$ ($0\\le a_i<2^m$)，表示这些信号。\n\n接下来 $q$ 行，每行包含三个整数 $l$、$r$ 和 $t$ ($1\\le l\\le t\\le r\\le n$)，描述一次询问。",
+        "output_format": "对于每次询问，输出一行一个整数，表示所求锚定集的最小大小。",
+        "samples": [
+          [
+            "7 3 6\n0 5 1 3 2 4 6\n1 7 4\n1 4 2\n2 6 4\n2 4 3\n4 5 5\n4 7 6",
+            "3\n2\n5\n1\n1\n4"
+          ]
+        ],
+        "hint": "样例的第一次询问中，子数组 $b$ 就是整个数组 $a$，且 $a_t=3$。所有 $3!=6$ 种排列对应的排序结果如下：\n\n- $p=[0,1,2]$: $\\operatorname{sort}_p(b)=[0,4,2,6,1,5,3]$。\n\n- $p=[0,2,1]$: $\\operatorname{sort}_p(b)=[0,2,4,6,1,3,5]$。\n\n- $p=[1,0,2]$: $\\operatorname{sort}_p(b)=[0,4,1,5,2,6,3]$。\n\n- $p=[1,2,0]$: $\\operatorname{sort}_p(b)=[0,1,4,5,2,3,6]$。\n\n- $p=[2,0,1]$: $\\operatorname{sort}_p(b)=[0,2,1,3,4,6,5]$。\n\n- $p=[2,1,0]$: $\\operatorname{sort}_p(b)=[0,1,2,3,4,5,6]$。\n\n对于 $S=\\{3,5,6\\}$ 和所有排列，均有 $I_p(S)=\\{4,6,7\\}$，因此 $S$ 是锚定集。此外，任何包含 $3$ 的锚定集都必须同时包含 $5$ 和 $6$，因为它们在不同排列下会占据 $3$ 所在的下标。因此，$\\{3,5,6\\}$ 是一个包含 $a_t$ 的最小锚定集。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25344/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:L": {
+      "problem_key": "qoj:25345",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25345",
+        "title": "L. 挑剔的编辑一（Picky Editor I）",
+        "description": "*回文串*是指从前往后读和从后往前读相同的非空字符串。例如，`aa`、`aba` 和 `abccba` 都是回文串。如果一个字符串的任何长度至少为 $2$ 的连续子串都不是回文串，则称它为*几乎无回文串*。\n\n你正在使用一个编辑器，里面维护着一个初始为空的字符串 $S$。编辑器会从左到右依次处理一串操作：\n\n- 一个小写英文字母表示尝试将该字母添加到 $S$ 的末尾。如果得到的字符串是几乎无回文串，则保留该字母；否则拒绝本次操作，$S$ 保持不变。\n\n- 一个连字符（`-`）表示删除 $S$ 的最后一个字符。如果 $S$ 为空，则保持不变。\n\n更具体地，删除操作删除的是当前 $S$ 中的一个字符，而不是撤销最近的一次操作。被拒绝的添加操作不会加入任何可以在之后被删除的字符。\n\n求出处理完所有操作后得到的字符串。",
+        "input_format": "第一行包含一个整数 $T$ ($1 \\le T \\le 10^6$)，表示测试数据组数。\n\n接下来 $T$ 行，每行包含一个仅由小写英文字母和连字符组成的操作字符串。记其长度为 $n$ ($1 \\le n \\le 10^6$)。\n\n保证所有数据中 $n$ 的和不超过 $10^6$。",
+        "output_format": "对于每组数据，输出一行最终字符串；若字符串为空，则输出单个连字符（`-`）。",
+        "samples": [
+          [
+            "5\naa\nabab-\n--\nabcabc\nicpc-ec-shenyang",
+            "a\na\n-\nabcabc\nicshenyang"
+          ]
+        ],
+        "hint": "样例的第一组数据中，第一个 `a` 被保留，第二个 `a` 被拒绝，因为 `aa` 是一个长度大于等于 $2$ 的回文串。\n\n样例的第二组数据中，第二个 `a` 和第二个 `b` 均被拒绝。随后，删除操作移除当前字符串 `ab` 的最后一个字符，剩下 `a`。\n\n样例的第三组数据中，两次删除操作都作用于空字符串，因此输出为 `-`。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25345/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-沈阳:M": {
+      "problem_key": "qoj:25346",
+      "source": "icpc2026shenyang",
+      "statement": {
+        "pid": "0QOJ25346",
+        "title": "M. 挑剔的编辑二（Picky Editor II）",
+        "description": "*平方串*是指长度为偶数、前半部分与后半部分完全相同的非空字符串。例如，`aa`、`abab` 和 `abcabc` 都是平方串。如果一个字符串的任何连续子串都不是平方串，则称它为*无平方串*。\n\n你正在使用一个编辑器，里面维护着一个初始为空的字符串 $S$。编辑器会从左到右依次处理一串操作：\n\n- 一个小写英文字母表示尝试将该字母添加到 $S$ 的末尾。如果得到的字符串是无平方串，则保留该字母；否则拒绝本次操作，$S$ 保持不变。\n\n- 一个连字符（`-`）表示删除 $S$ 的最后一个字符。如果 $S$ 为空，则保持不变。\n\n更具体地，删除操作删除的是当前 $S$ 中的一个字符，而不是撤销最近的一次操作。被拒绝的添加操作不会加入任何可以在之后被删除的字符。\n\n求出处理完所有操作后得到的字符串。",
+        "input_format": "第一行包含一个整数 $T$ ($1 \\le T \\le 3\\times 10^5$)，表示测试数据组数。\n\n接下来 $T$ 行，每行包含一个仅由小写英文字母和连字符组成的操作字符串。记其长度为 $n$ ($1 \\le n \\le 3\\times 10^5$)。\n\n保证所有数据中 $n$ 的和不超过 $3\\times 10^5$。",
+        "output_format": "对于每组数据，输出一行最终字符串；若字符串为空，则输出单个连字符（`-`）。",
+        "samples": [
+          [
+            "5\naa\nabab-\n--\nabcabc\nicpc-ec-shenyang",
+            "a\nab\n-\nabcab\nicpeshenyang"
+          ]
+        ],
+        "hint": "样例的第一组数据中，第一个 `a` 被保留，第二个 `a` 被拒绝，因为 `aa` 是平方串。\n\n样例的第二组数据中，第二个 `b` 被拒绝。随后，删除操作移除当前字符串 `aba` 的最后一个字符，剩下 `ab`。\n\n样例的第三组数据中，两次删除操作都作用于空字符串，因此输出为 `-`。",
+        "source_url": "https://qoj.ac/contest/4699/problem/25346/statement/zh_cn",
+        "translated": false
+      }
+    },
+    "icpc-2026-西安:G": {
+      "problem_key": "qoj:20057",
+      "source": "icpc2026xian",
+      "pages": [
+        1
+      ],
+      "statement": {
+        "pid": "QOJ20057",
+        "title": "Gungnir Fracture（碎片收集）",
+        "description": "有 $2^n$ 种碎片，编号为 $0,1,\\ldots,2^n-1$。最终编号 $i$ 的碎片必须恰好有 $a_i$ 个。一次操作选择整数 $0\\le m,k<2^n$，各获得一个编号属于 $\\{0\\oplus k,1\\oplus k,\\ldots,m\\oplus k\\}$ 的碎片，其中 $\\oplus$ 表示按位异或。不能丢弃已经获得的碎片，求最少操作次数。",
+        "input_format": "第一行是测试组数 $T$（$1\\le T\\le10^4$）。每组先给出 $n$（$0\\le n\\le19$），然后给出 $2^n$ 个整数 $a_0,\\ldots,a_{2^n-1}$（$0\\le a_i\\le10^6$）。所有测试中 $2^n$ 的和不超过 $2^{19}$。",
+        "output_format": "每组输出一个整数，表示使各类碎片数量恰好符合要求的最少操作次数。",
+        "samples": [
+          [
+            "5\n0\n100000\n1\n114 514\n2\n1 1 1 1\n3\n0 13 0 0 0 7 2 1\n4\n1 2 2 1 3 3 3 3 1 0 0 0 0 0 0 0\n",
+            "100000\n514\n1\n21\n3\n"
+          ]
+        ],
+        "hint": "时间限制 2 秒，内存限制 1024 MB。原题英文 PDF 的公式和样例已核对。",
+        "source_url": "https://qoj.ac/contest/4593/problem/20057",
+        "background": "2026 ICPC 西安站 QOJ 英文题面技术内容的中文整理。"
+      }
+    },
+    "icpc-2026-西安:L": {
+      "problem_key": "qoj:20062",
+      "source": "icpc2026xian",
+      "pages": [
+        21,
+        22
+      ],
+      "statement": {
+        "pid": "QOJ20062",
+        "title": "Lucid Traveler（清醒旅人）",
+        "description": "交互题：恢复一个 $n$ 点无向简单连通边仙人掌（每条边至多属于一个简单环）的全部边。可询问删去点集 $S$ 及其关联边后，两个不同的、未删除的点 $x,y$ 是否连通。每次询问费用为 $\\max(|S|-1,0)$。每组最多 $3n^2$ 次询问，总费用最多 $n\\lfloor\\log_2 n\\rfloor+2n$。交互器自适应：回答始终与至少一个仙人掌一致，最终答案必须适用于所有仍一致的图。",
+        "input_format": "先读测试数 $1\\le T\\le128$，每组开始读 $2\\le n\\le128$，所有 $n$ 的和至多256。次数与费用限制逐组计算。",
+        "output_format": "询问输出 `? x y k s1 ... sk` 并刷新，随后读0（不连通）或1（连通）。编号1到n，x和y不同，0≤k≤n−2，S内无重复且不含x或y。报告输出 `! m`，随后m行边的两个端点，无向边不可重复；刷新后直接处理下一组，不读取额外确认。最终报告不计询问及费用。",
+        "samples": [],
+        "hint": "时间限制 4 秒，内存限制 1024 MB。以上为原题技术要求的中文摘要；交互样例不适合按固定标准输入运行。",
+        "source_url": "https://qoj.ac/contest/4593/problem/20062",
+        "background": "2026 ICPC 西安站 QOJ 英文题面技术内容的中文整理。"
+      }
+    },
+    "ccpc-2026-厦门:A": {
+      "problem_key": "qoj:27921",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27921",
+        "title": "A. 舞萌？！",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-A.pdf)\n\n![A 题官方中文题面第 3 页](/statement-xiamen-2026-page-03.png)\n\n![A 题官方中文题面第 4 页](/statement-xiamen-2026-page-04.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "3\n2 10\nE?\n2 10\nI?\n3 10\nEI?",
+            "E\nSame\nE"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。A 题对应原 PDF 第 3、4 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27921",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:B": {
+      "problem_key": "qoj:27922",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27922",
+        "title": "B. 灵犀",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-B.pdf)\n\n![B 题官方中文题面第 5 页](/statement-xiamen-2026-page-05.png)\n\n![B 题官方中文题面第 6 页](/statement-xiamen-2026-page-06.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "5\nRXBRB",
+            "Red"
+          ],
+          [
+            "5\nRXBBR",
+            "Blue"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。B 题对应原 PDF 第 5、6 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27922",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:C": {
+      "problem_key": "qoj:27923",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27923",
+        "title": "C. 见微",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-C.pdf)\n\n![C 题官方中文题面第 7 页](/statement-xiamen-2026-page-07.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "4\n3 0\n3 1\n3 2\n3 1000000000",
+            "6\n3\n443664159\n894284901"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。C 题对应原 PDF 第 7 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27923",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:D": {
+      "problem_key": "qoj:27924",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27924",
+        "title": "D. 两弦",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-D.pdf)\n\n![D 题官方中文题面第 9 页](/statement-xiamen-2026-page-09.png)\n\n![D 题官方中文题面第 10 页](/statement-xiamen-2026-page-10.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "2\n2 2\n1 3\n2 4\n1 5\n2 6\n1 1\n1 1\n1000000000 2",
+            "4\n1"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。D 题对应原 PDF 第 9、10 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27924",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:E": {
+      "problem_key": "qoj:27925",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27925",
+        "title": "E. 谖草",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-E.pdf)\n\n![E 题官方中文题面第 11 页](/statement-xiamen-2026-page-11.png)\n\n![E 题官方中文题面第 12 页](/statement-xiamen-2026-page-12.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "3\n3\n0 2 2\n2 0 1\n2 1 0\n4\n0 2 2 2\n2 0 2 2\n2 2 0 2\n2 2 2 0\n3\n0 2 2\n2 0 2\n2 2 0",
+            "Yes\n2 1\n1 3\nYes\n1 2\n2 3\n3 4\nNo"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。E 题对应原 PDF 第 11、12 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27925",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:F": {
+      "problem_key": "qoj:27926",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27926",
+        "title": "F. 潮信",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-F.pdf)\n\n![F 题官方中文题面第 13 页](/statement-xiamen-2026-page-13.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "4\n1 1000000 1234567\n2 2 3\n10 1 1024\n1 1 1",
+            "0.5\n0.75\n0.0009765625\n1"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。F 题对应原 PDF 第 13 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27926",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:G": {
+      "problem_key": "qoj:27927",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27927",
+        "title": "G. 坎坎",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-G.pdf)\n\n![G 题官方中文题面第 15 页](/statement-xiamen-2026-page-15.png)\n\n![G 题官方中文题面第 16 页](/statement-xiamen-2026-page-16.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "4\n7\nBWBWBWB\n1 2\n2 3\n3 4\n4 5\n5 6\n6 7\n3\nWBW\n1 2\n2 3\n6\nBBWWBB\n1 2\n2 3\n3 4\n4 5\n5 6\n9\nBWBBWWBBB\n1 2\n2 3\n3 4\n3 5\n5 6\n6 7\n5 8\n8 9",
+            "2\n5 7\n1 3\n0\n1\n1 6\n1\n3 8"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。G 题对应原 PDF 第 15、16 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27927",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:H": {
+      "problem_key": "qoj:27928",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27928",
+        "title": "H. 高阁",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-H.pdf)\n\n![H 题官方中文题面第 17 页](/statement-xiamen-2026-page-17.png)\n\n![H 题官方中文题面第 18 页](/statement-xiamen-2026-page-18.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "6 18 7 16\n7 4\n2 5\n3 1\n4 2\n4 3\n1 8",
+            "4"
+          ],
+          [
+            "3 1000000000 1000000000 999999999\n2 999999999\n3 999999998\n4 999999997",
+            "0"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。H 题对应原 PDF 第 17、18 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27928",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:I": {
+      "problem_key": "qoj:27929",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27929",
+        "title": "I. 火警",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-I.pdf)\n\n![I 题官方中文题面第 19 页](/statement-xiamen-2026-page-19.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "ababa",
+            "3"
+          ],
+          [
+            "aaaa",
+            "3"
+          ],
+          [
+            "beep",
+            "4"
+          ],
+          [
+            "aabbab",
+            "8"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。I 题对应原 PDF 第 19 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27929",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:J": {
+      "problem_key": "qoj:27930",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27930",
+        "title": "J. 风起于",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-J.pdf)\n\n![J 题官方中文题面第 21 页](/statement-xiamen-2026-page-21.png)\n\n![J 题官方中文题面第 22 页](/statement-xiamen-2026-page-22.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "2\n8\n4 5\n2 6\n1 7\n8 4\n3 1\n2 8\n4 1\n4\n1 2\n2 3\n3 4",
+            "2\n6 1\n1\n2"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。J 题对应原 PDF 第 21、22 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27930",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:K": {
+      "problem_key": "qoj:27931",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27931",
+        "title": "K. 藏宝图",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-K.pdf)\n\n![K 题官方中文题面第 23 页](/statement-xiamen-2026-page-23.png)\n\n![K 题官方中文题面第 24 页](/statement-xiamen-2026-page-24.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "2\n3 3\n4 0 0 4 0 5 3 1 3\n4 10 0 16 0 18 2 12 2\n4 0 0 4 0 5 2 0 3\n4 0 0 1 0 1 1 0 1\n4 0 3 -5 2 -4 0 0 0\n4 0 0 4 0 3 2 0 2\n3 3\n10 -128 52 -80 4 -12 -32 104 -84\n144 -68 148 -44 100 -16 40 0 -24 48\n-96 76\n10 -51 -52 -29 -76 0 -48 20 0 46 16\n63 44 55 68 31 84 -14 32 -39 -4\n3 0 0 4 0 0 3\n3 0 0 1 0 0 1\n10 -102 52 -78 4 -28 -32 62 -84 110\n-68 126 -44 92 -16 40 0 0 48 -58 76\n4 0 0 1 0 1 1 0 1",
+            "16\n1\n0\n6\n2\n0"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。K 题对应原 PDF 第 23、24 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27931",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:L": {
+      "problem_key": "qoj:27932",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27932",
+        "title": "L. 恶魔房",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-L.pdf)\n\n![L 题官方中文题面第 25 页](/statement-xiamen-2026-page-25.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "2\n3 1 0\n5 1\n2 3\n10 0\n3 2 0\n4 0\n10 0\n2 0",
+            "7\n10"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。L 题对应原 PDF 第 25 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27932",
+        "translated": false
+      }
+    },
+    "ccpc-2026-厦门:M": {
+      "problem_key": "qoj:27933",
+      "source": "ccpc2026xiamen",
+      "statement": {
+        "pid": "0QOJ27933",
+        "title": "M. 玫瑰窗",
+        "description": "以下为官方中文题面原页，包含完整题意、输入输出、约束、样例与配图。\n\n[打开原始题面 PDF](/statement-xiamen-2026-M.pdf)\n\n![M 题官方中文题面第 27 页](/statement-xiamen-2026-page-27.png)\n\n![M 题官方中文题面第 28 页](/statement-xiamen-2026-page-28.png)",
+        "input_format": "输入格式与完整数据范围见上方官方中文原页。",
+        "output_format": "输出格式见上方官方中文原页。",
+        "samples": [
+          [
+            "7\n2 2\nrr\nbb\n2 2\nrb\nbr\n4 5\nrrrrr\n.....\nbbbb.\nb....\n5 15\n..r#r.b#bb.#b..\n.###r###.#.#r##\n..b#..b#rr.#rb.\n########.######\n########.######\n8 8\n...rr...\nrr...r..\nr.......\n..r.rb..\nb..b..bb\n.....bb.\n.r.b..b.\n........\n1 1\n.\n1 4\nrrbb",
+            "Unique\n1 2\n1 2\nMultiple\n1 1\n2 2\n1 2\n1 2\nUnique\n1 2 3 4 5\n1 2 3 4 5\n1 2 3 4 5\n5 5 5 5 5\nUnique\n1 1 1 0 2 2 2 0 4 5 5 0 6 6 6\n1 0 0 0 3 0 0 0 4 0 5 0 6 0 0\n1 1 1 0 3 3 3 0 4 5 5 0 7 7 7\n0 0 0 0 0 0 0 0 4 0 0 0 0 0 0\n0 0 0 0 0 0 0 0 4 0 0 0 0 0 0\nUnique\n1 1 1 2 3 3 3 3\n1 4 1 2 2 5 5 3\n6 4 1 1 2 2 5 3\n6 4 7 1 8 2 5 3\n6 4 7 1 8 8 5 3\n4 4 7 7 7 8 4 4\n4 9 9 9 7 7 7 4\n4 4 4 4 4 4 4 4\nInvalid\nInvalid"
+          ]
+        ],
+        "hint": "题面出自 2026 年 11 月 22 日厦门站正式赛题册。M 题对应原 PDF 第 27、28 页。",
+        "source_url": "https://qoj.ac/contest/4922/problem/27933",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:A": {
+      "problem_key": "qoj:30043",
+      "source": "icpc2026shanghai",
+      "pages": [
+        3,
+        4
+      ],
+      "statement": {
+        "description": "有 n 个方块排成一行。从左到右第 i 个方块上的数为非负整数 $a_{i}$。你可以将两个相邻且数值同为 x 的方块合并成一个数值为 x + 1 的方块。其他所有方块的相对顺序保持不变。\n\n你需要按给定顺序处理 q 次操作。每次操作属于以下三种类型之一：\n\n1. 给定 l、r 和 d，将所有满足 l ≤ i ≤ r 的 $a_{i}$ 加上 d。\n\n2. 给定 l 和 r，设操作前 $a_{l}$, $a_{l+1}$, … , $a_{r}$ 中的最小值和最大值分别为 m 和 M。将该区间内的每个 $a_{i}$ 同时替换为 m + M − $a_{i}$。此操作不改变方块的顺序。\n\n3. 给定 l 和 r，考虑当前从位置 l 到位置 r 的方块序列。你可以在该序列的左右两端添加任意数量的方块。每个新添加的方块可以取任意非负整数，且没有上界。求至少需要添加多少个方块，才能将添加后的整个序列合并成一个方块，或判断无法做到。\n\n在第三类操作中，只能在序列的两端添加方块。此类操作不修改原序列，也不影响后续操作。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-A.pdf)\n\n![A 题官方原页，第 1 页](/statement-shanghai-2026-page-03.png)\n\n![A 题官方原页，第 2 页](/statement-shanghai-2026-page-04.png)",
+        "input_format": "第一行包含两个整数 n 和 q（1 ≤ n, q ≤ 2 × $10^{5}$），分别表示方块数和操作数。\n\n第二行包含 n 个整数 $a_{1}$, $a_{2}$, … , $a_{n}$（0 ≤ $a_{i}$ ≤ 30），表示从左到右各方块上的初始数值。\n\n接下来 q 行，每行以下列格式之一描述一次操作：\n\n- 1 l r d：第一类操作，其中 −30 ≤ d ≤ 30。\n\n- 2 l r：第二类操作。\n\n- 3 l r：第三类操作。\n\n每次操作均满足 1 ≤ l ≤ r ≤ n。保证每次第一类或第二类操作结束后，所有 i 均满足 0 ≤ $a_{i}$ ≤ 30。",
+        "output_format": "对于每次第三类操作，单独输出一行，表示至少需要添加的方块数。如果无解，则输出 −1。",
+        "hint": "样例 1 解释： 第一次询问选取的序列为 [0, 1, 0]。在左端添加一个数值为 0 的方块，并在右端依次添加数值为 0 和 1 的两个方块，得到 [0, 0, 1, 0, 0, 1]。该序列可以合并成一个数值为 3 的方块。至少需要添加三个方块，因此答案为 3。\n\n第二次询问的序列为 [1, 0, 1]。无论在两端添加什么方块，都无法将其合并成一个方块，因此答案为 −1。\n\n最后两次询问的序列分别为 [1, 1, 1] 和 [0, 0, 0]。对于每个序列，只需在任意一端添加一个与现有方块数值相同的方块，因此答案均为 1。",
+        "pid": "0QOJ30043",
+        "title": "A. 2048 游戏",
+        "samples": [
+          [
+            "3 7\n0 1 0\n3 1 3\n2 1 3\n3 1 3\n1 2 2 1\n3 1 3\n1 1 3 -1\n3 1 3",
+            "3\n-1\n1\n1"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30043",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:B": {
+      "problem_key": "qoj:30047",
+      "source": "icpc2026shanghai",
+      "pages": [
+        5
+      ],
+      "statement": {
+        "description": "给定 n 个二进制字符串 $s_{1}$, $s_{2}$, … , $s_{n}$ 和一个整数 k。\n\n对于每个满足 1 ≤ i, j ≤ n 的有序对 (i, j)，将 $s_{j}$ 拼接到 $s_{i}$ 的末尾。将得到的字符串视为一个用二进制表示的非负整数。下标 i 和 j 可以相等。拼接结果中的前导零不影响其数值。\n\n你的任务是求出这样得到的 $n^{2}$ 个整数中的第 k 大值。如果不同有序对产生了相同的数值，每次出现都单独计数。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-B.pdf)\n\n![B 题官方原页，第 3 页](/statement-shanghai-2026-page-05.png)",
+        "input_format": "输入包含多组测试数据。第一行包含一个整数 T（1 ≤ T ≤ $10^{5}$），表示测试数据组数。对于每组测试数据：\n\n第一行包含两个整数 n 和 k（1 ≤ n ≤ $10^{6}$，1 ≤ k ≤ $n^{2}$），分别表示字符串个数和所求的排名。\n\n接下来 n 行中的第 i 行包含一个仅由字符 0 和 1 组成的字符串 $s_{i}$（1 ≤ |$s_{i}$| ≤ 5 × $10^{6}$）。字符串可以包含前导零。\n\n保证所有测试数据的 n 之和不超过 $10^{6}$。\n\n保证所有测试数据中所有字符串的长度之和不超过 5 × $10^{6}$。",
+        "output_format": "对于每组测试数据，输出一行，用二进制表示这 $n^{2}$ 个整数中的第 k 大值。\n\n输出的答案不得包含前导零。如果答案为零，输出一个 0。",
+        "hint": "样例 1 解释： 第二组测试数据中，将 00 拼接到 1 的末尾得到 100，表示整数 4。这是四个数值中的最大值。\n\n第四组测试数据中，拼接结果 0101、011、101 和 11 分别表示 5、3、5 和 3。将这些数值从大到小排序，得到 5, 5, 3, 3。第二大值为 5，因此答案为 101。",
+        "pid": "0QOJ30047",
+        "title": "B. 二进制串拼接",
+        "samples": [
+          [
+            "5\n2 2\n1\n0\n2 1\n1\n00\n3 5\n0\n00\n000\n2 2\n01\n1\n1 1\n00101",
+            "10\n100\n0\n101\n10100101"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30047",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:C": {
+      "problem_key": "qoj:30042",
+      "source": "icpc2026shanghai",
+      "pages": [
+        7
+      ],
+      "statement": {
+        "description": "给定一张有 n 个顶点的无向图，顶点编号为 1 到 n。初始时，这张图是一棵树。\n\n你可以执行任意次以下操作。选择一个仍在图中的顶点 u，并支付 $w_{u}$ 的代价。然后依次执行以下两步：\n\n1. 对于当前图中 u 的任意两个不同邻居，如果它们之间没有边，则添加一条连接它们的边。\n\n2. 删除顶点 u 及其与所有邻居之间的边。\n\n图中始终必须保留至少一个顶点。\n\n你的任务是求使剩余图成为完全图的最小总代价。如果一张图中任意两个不同顶点之间都有边，则称其为完全图。只有一个顶点的图也视为完全图。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-C.pdf)\n\n![C 题官方原页，第 5 页](/statement-shanghai-2026-page-07.png)",
+        "input_format": "第一行包含一个整数 n（1 ≤ n ≤ $10^{6}$），表示顶点数。\n\n第二行包含 n 个整数 $w_{1}$, $w_{2}$, … , $w_{n}$（0 ≤ $w_{i}$ ≤ $10^{9}$）。删除顶点 i 的代价为 $w_{i}$。\n\n接下来 n − 1 行，每行包含两个整数 u 和 v（1 ≤ u, v ≤ n），表示顶点 u 与 v 之间的一条无向边。\n\n保证给定的边构成一棵树。",
+        "output_format": "输出一个整数，表示使剩余图成为完全图的最小总代价。",
+        "hint": "样例 1 解释： 第一次操作选择顶点 2。在顶点 1 和 3 之间添加一条边，然后删除顶点 2。\n\n第二次操作选择顶点 3，此时它的邻居为顶点 1 和 4。在它们之间添加一条边，然后删除顶点 3。\n\n剩余图由顶点 1、4 及它们之间的边组成，因此是完全图。总代价为 $w_{2}$ + $w_{3}$ = 5，且这是最小可能值。",
+        "pid": "0QOJ30042",
+        "title": "C. 完全图",
+        "samples": [
+          [
+            "4\n5 2 3 7\n1 2\n2 3\n3 4",
+            "5"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30042",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:D": {
+      "problem_key": "qoj:30045",
+      "source": "icpc2026shanghai",
+      "pages": [
+        9
+      ],
+      "statement": {
+        "description": "给定一个整数 n。你需要构造 n 个正整数 $a_{1}$, $a_{2}$, … , $a_{n}$，并按此顺序将它们排成一圈。特别地， $a_{n}$ 与 $a_{1}$ 相邻。\n\n这些整数必须同时满足以下两个条件：\n\n- 任意两个相邻整数的最大公约数大于 1。\n\n- 全部 n 个整数的最大公约数恰好为 1。\n\n在所有合法构造中，找到一个使 $a_{1}$ + $a_{2}$ + ⋯ + $a_{n}$ 尽可能小的构造。\n\n你输出的每个整数都不得超过 $10^{9}$。保证存在一个最优构造，其中所有整数均满足此限制。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-D.pdf)\n\n![D 题官方原页，第 7 页](/statement-shanghai-2026-page-09.png)",
+        "input_format": "输入包含多组测试数据。第一行包含一个整数 T（1 ≤ T ≤ $10^{4}$），表示测试数据组数。对于每组测试数据：\n\n唯一一行包含一个整数 n（3 ≤ n ≤ $10^{6}$）。\n\n保证所有测试数据的 n 之和不超过 $10^{6}$。",
+        "output_format": "对于每组测试数据，输出一行 n 个整数 $a_{1}$, $a_{2}$, … , $a_{n}$（1 ≤ $a_{i}$ ≤ $10^{9}$），表示一个总和最小的合法环形排列。\n\n如果存在多个最优构造，输出任意一个即可。",
+        "hint": "样例 1 解释： 第一组测试数据中，三对相邻整数的最大公约数分别为 3、5 和 2。三个整数的最大公约数为 1，总和为 31。\n\n第二组测试数据中的环形排列合法，总和为 17。\n\n可以证明，这两个构造的总和均为对应测试数据的最小可能值。",
+        "pid": "0QOJ30045",
+        "title": "D. 简单构造题",
+        "samples": [
+          [
+            "2\n3\n4",
+            "6 15 10\n6 3 6 2"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30045",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:E": {
+      "problem_key": "qoj:30049",
+      "source": "icpc2026shanghai",
+      "pages": [
+        11,
+        12
+      ],
+      "statement": {
+        "description": "学园祭将至，北原春希、小木曾雪菜和冬马和纱正在准备轻音乐同好会的演出。能和喜欢的人同台，又交到了希望相伴一生的朋友，雪菜原以为，两份快乐叠在一起，会让这个舞台更加耀眼。\n\n三人各自准备了一些灯光片段，用彩色标记带记录。雪菜兴冲冲地把它们拼在一起，却发现装置会让相邻的同色标记两两消去：仅仅换个拼接顺序，原本期待的灯光效果就可能相互抵消。\n\n“为什么会变成这样呢？”雪菜喃喃自语。\n\n雪菜不想让这场三个人的演出以这样的方式收场。她希望重新选择标记带的切分位置，让所有片段无论怎样重排，最后留下的标记都完全相同。\n\n标记带用一个长度为 n 的字符串 S 表示，只包含 R、G、B 三种字符，分别表示红色、绿色和蓝色标记。\n\n设备允许反复执行以下操作：删除两个相邻且相同的字符。删除后，它们两侧的字符会重新相邻。直到无法继续删除时，得到的字符串称为消去结果。可以证明，消去结果与删除顺序无关。\n\n你需要将原字符串 S 划分成任意数量的非空连续段，每个字符恰好属于其中一段。随后可以任意重新排列这些段，再按新的顺序拼接；每一段都必须恰好使用一次，且段内的字符顺序保持不变。\n\n一次划分是合法的，当且仅当：无论怎样重新排列所有段，拼接后的消去结果都是完全相同的字符串。这个相同的消去结果可以非空。\n\n在所有合法划分中，求最长一段的原始长度的最小值。原始长度指该段在进行任何删除之前的字符数。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-E.pdf)\n\n![E 题官方原页，第 9 页](/statement-shanghai-2026-page-11.png)\n\n![E 题官方原页，第 10 页](/statement-shanghai-2026-page-12.png)",
+        "input_format": "第一行包含一个整数 n（1 ≤ n ≤ 2 × $10^{5}$）。\n\n第二行包含一个长度为 n 的字符串 S，只包含字符 R、G 和 B。",
+        "output_format": "输出一个整数，表示所有合法划分中，最长一段的原始长度的最小值。",
+        "hint": "样例 1 解释： 可以将原字符串依次分为 RG、BB、GR。这三段无论怎样排列，消去结果均为空串。不存在最长一段长度为 1 的合法划分。\n\n样例 2 解释： 将整串作为一段是合法的，其消去结果为 RGB。若划分为至少两段，总能找到两种排列，使所得消去结果不同。\n\n样例 3 解释： 可以将原字符串分为 RGGR 和 GBBG。两段各自的消去结果均为空串，因此交换它们不会改变消去结果。最长一段的原始长度为 4。",
+        "pid": "0QOJ30049",
+        "title": "E. 为什么会变成这样呢？",
+        "samples": [
+          [
+            "6\nRGBBGR",
+            "2"
+          ],
+          [
+            "3\nRGB",
+            "3"
+          ],
+          [
+            "8\nRGGRGBBG",
+            "4"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30049",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:F": {
+      "problem_key": "qoj:30044",
+      "source": "icpc2026shanghai",
+      "pages": [
+        13,
+        14
+      ],
+      "statement": {
+        "description": "又到了白色相簿的季节。学园祭将至，北原春希、小木曾雪菜和冬马和纱正在准备轻音乐同好会的灯光演出。\n\n冬马已经写好了灯光程序 P，雪菜还想加入一段新的程序 Q。\n\n“明明是我先来的。”冬马坚持先执行 P。\n\n春希想出了一个办法：让 P 与 Q 无论按什么顺序执行，最终效果都完全相同。为了赶上下一次排练，他希望 Q 尽可能短。\n\n舞台的灯带沿整数坐标轴向两侧无限延伸，每个整数坐标处恰有一盏灯。控制灯光的机器人可以执行以下三种指令：\n\n- L：向左移动一个单位；\n\n- R：向右移动一个单位；\n\n- T：切换当前位置的灯的状态，即将亮灯关闭，或将灭灯打开。\n\n一个程序是由上述指令组成的有限字符串，机器人按从左到右的顺序执行。程序的长度等于它包含的指令数。\n\n给定长度为 n 的程序 P，保证其中 R 的数量多于 L 的数量。你需要找到另一个程序 Q，其中 R 的数量也必须多于 L 的数量，并使以下两次独立实验的最终效果完全相同：\n\n1. 机器人从坐标 0 出发，所有灯初始均关闭，先执行 P，再执行 Q；\n\n2. 机器人从坐标 0 出发，所有灯初始均关闭，先执行 Q，再执行 P。\n\n在每次实验中，两个程序之间不重置机器人的位置或任何灯的状态。最终效果完全相同，是指机器人最终所在的坐标相同，且每一盏灯的最终状态也相同。\n\n求满足条件的程序 Q 的最小长度。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-F.pdf)\n\n![F 题官方原页，第 11 页](/statement-shanghai-2026-page-13.png)\n\n![F 题官方原页，第 12 页](/statement-shanghai-2026-page-14.png)",
+        "input_format": "第一行包含一个整数 n（1 ≤ n ≤ $10^{6}$）。\n\n第二行包含一个长度为 n 的字符串 P，仅由字符 L、R 和 T 组成。保证 P 中 R 的个数严格大于 L 的个数。",
+        "output_format": "输出一个整数，表示满足要求的程序 Q 的最小长度。",
+        "hint": "样例 1 解释： 一个最优选择是 Q = TRRRRTLL，长度为 8。两次实验结束时，机器人都位于坐标 3，且恰有坐标 0, 2, 3, 5 上的灯亮着。\n\n样例 2 解释： P 的前两条指令切换同一盏灯两次，相互抵消。可以取 Q = R，长度为 1。\n\n样例 3 解释： 一个最优选择是 Q = LTRR，长度为 4。两次实验结束时，机器人都位于坐标 2，且恰有坐标 −1, 0 上的灯亮着。",
+        "pid": "0QOJ30044",
+        "title": "F. 明明是我先来的",
+        "samples": [
+          [
+            "9\nTRTRTRTLL",
+            "8"
+          ],
+          [
+            "3\nTTR",
+            "1"
+          ],
+          [
+            "4\nLTRR",
+            "4"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30044",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:G": {
+      "problem_key": "qoj:30051",
+      "source": "icpc2026shanghai",
+      "pages": [
+        15,
+        16
+      ],
+      "statement": {
+        "description": "有 n 个随从，编号为 1 到 n。随从 i 的攻击力为 $a_{i}$，生命值为 $h_{i}$，存活代价为 $w_{i}$。初始时，所有随从均存活。\n\n每次决斗中，你选择两个仍然存活的不同随从 i 和 j。它们同时攻击对方。若 $a_{j}$ ≥ $h_{i}$，则随从 i 死亡；若 $a_{i}$ ≥ $h_{j}$，则随从 j 死亡。两个随从可能在同一次决斗中同时死亡。决斗结束后，每个存活随从的生命值恢复为初始值，并且可以参加后续决斗。\n\n你可以随时停止，包括在第一次决斗之前停止。你的任务是最小化剩余随从的存活代价之和。如果没有随从存活，则该和为 0。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-G.pdf)\n\n![G 题官方原页，第 13 页](/statement-shanghai-2026-page-15.png)\n\n![G 题官方原页，第 14 页](/statement-shanghai-2026-page-16.png)",
+        "input_format": "输入包含多组测试数据。第一行包含一个整数 T（1 ≤ T ≤ $10^{5}$），表示测试数据组数。对于每组测试数据：\n\n第一行包含一个整数 n（1 ≤ n ≤ $10^{6}$），表示随从数。\n\n接下来 n 行中的第 i 行包含三个整数 $a_{i}$、$h_{i}$ 和 $w_{i}$（0 ≤ $a_{i}$, $w_{i}$ ≤ $10^{9}$，1 ≤ $h_{i}$ ≤ $10^{9}$），分别表示随从 i 的攻击力、生命值和存活代价。\n\n保证所有测试数据的 n 之和不超过 $10^{6}$。",
+        "output_format": "对于每组测试数据，单独输出一行，表示存活总代价的最小可能值。",
+        "hint": "样例 1 解释： 第一组测试数据中，先让随从 2 和 4 决斗，再让随从 1 和 3 决斗。只有随从 2 存活，总代价为 2。前三个随从只能被彼此击杀，且它们之间的每次决斗都会使参与的双方同时死亡。因此，它们中至少有一个必须存活，总代价不可能小于 2。\n\n第二组测试数据中，每个随从的攻击力都等于另一个随从的生命值，因此一次决斗即可使两个随从同时死亡。总代价为 0。",
+        "pid": "0QOJ30051",
+        "title": "G. 随从对决",
+        "samples": [
+          [
+            "2\n4\n4 4 9\n4 4 2\n4 4 8\n0 1 100\n2\n3 7 5\n7 3 8",
+            "2\n0"
+          ],
+          [
+            "3\n1\n0 8 9\n1\n0 8 0\n3\n0 1 1000000000\n0 1 1000000000\n0 1 1000000000",
+            "9\n0\n3000000000"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30051",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:H": {
+      "problem_key": "qoj:30050",
+      "source": "icpc2026shanghai",
+      "pages": [
+        17,
+        18
+      ],
+      "statement": {
+        "description": "这是一道交互题。本题提供了本地测试工具，可用于辅助程序开发和测试。\n\n有 n 盏灯，编号为 1 到 n，每盏灯都处于打开或关闭状态。你不知道它们的初始状态。初始时亮着的灯有偶数盏（可以为零）。\n\n每次操作，你可以选择两盏不同的灯，并切换它们的状态：亮着的灯变为关闭，关着的灯变为打开。交互程序会告知你亮灯数量的变化。\n\n你的目标是用至多 n + 1 次操作关闭所有灯，并宣布完成。当所有灯都已关闭时，交互程序不会主动通知你。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-H.pdf)\n\n![H 题官方原页，第 15 页](/statement-shanghai-2026-page-17.png)\n\n![H 题官方原页，第 16 页](/statement-shanghai-2026-page-18.png)",
+        "input_format": "输入包含多组测试数据。第一行包含一个整数 T（1 ≤ T ≤ $10^{4}$），表示测试数据组数。对于每组测试数据：\n\n第一行包含一个整数 n（2 ≤ n ≤ $10^{5}$），表示灯的数量。\n\n保证所有测试数据的 n 之和不超过 $10^{5}$。",
+        "output_format": "**交互协议**\n\n要执行一次操作，输出一行，格式如下：\n\n`? u v`\n\n其中，u 和 v 是要切换状态的两盏灯的编号，满足 1 ≤ u, v ≤ n 且 u ≠ v。\n\n刷新输出后，你的程序应读入一个整数 d，表示操作后亮灯数量减去操作前亮灯数量的差值。d 的取值为 −2、0 或 2。注意，每组测试数据中至多允许执行 n + 1 次操作。\n\n当你确定当前测试数据中的所有灯都已关闭时，输出一行：\n\n`over`\n\n刷新输出后，你的程序应继续处理下一组测试数据；如果没有更多测试数据，则立即退出。注意，over 指令不计为一次操作。\n\n注意：输出每条指令后，都应输出换行并刷新输出缓冲区。刷新输出的方法如下：\n\n- 在 C（或使用 cstdio 的 C++）中，使用 fflush(stdout)。\n\n- 在 C++ 中，endl 操纵符会自动刷新输出流。使用其他输出方式时，或为了确保输出被刷新，请调用 cout.flush()。\n\n- 在 Java 和 Kotlin 中，System.out 会在每次换行后自动刷新缓冲区。使用其他流时，或为了确保输出被刷新，请调用该流的 flush() 方法。\n\n- 在 Python 中，使用 sys.stdout.flush()。\n\n如果你的程序执行了非法操作、在一组测试数据中执行了超过 n + 1 次操作，或在该组数据中仍有灯亮着时宣布完成，则应得到 Wrong Answer 判定。在这些情况下，交互程序会立即终止，不再发送任何回复。如果从交互程序读取数据失败，请立即终止程序，以免出现非预期的判定结果。\n\n所有测试数据的初始状态均在交互开始前确定，且不依赖于你的操作。",
+        "hint": "交互样例按读入和输出两列列出。逐轮通信顺序见题面中的官方原页。\n\n样例 1 解释： 第一组测试数据中，初始时只有灯 1 和 4 亮着。\n\n第一次操作切换灯 1 和 2 的状态，此后灯 2 和 4 亮着，因此回复为 0。第二次操作关闭剩余的两盏灯，因此回复为 −2。随后程序输出 over。\n\n第二组测试数据中，初始时两盏灯都亮着。切换它们的状态后，两盏灯都关闭，因此回复为 −2。程序输出 over 并终止。",
+        "pid": "0QOJ30050",
+        "title": "H. 关掉所有的灯",
+        "samples": [
+          [
+            "2\n4\n0\n-2\n2\n-2",
+            "? 1 2\n? 2 4\nover\n? 1 2\nover"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30050",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:I": {
+      "problem_key": "qoj:30048",
+      "source": "icpc2026shanghai",
+      "pages": [
+        19
+      ],
+      "statement": {
+        "description": "考虑一棵有 n 个顶点、以顶点 1 为根的树，顶点编号为 1 到 n。每个顶点被染为红色或蓝色。\n\n每次操作，选择一条边 (u, v)，使得 u 是 v 的父亲，u 为蓝色，且 v 为红色。删除这两个顶点，并按如下方式更新父子关系：\n\n- 如果 u 原本有父亲 p，则 u 的所有其他孩子以及 v 的所有孩子都成为 p 的孩子。\n\n- 如果 u 原本是一个根，则 u 的所有其他孩子以及 v 的所有孩子分别成为独立树的根。\n\n所有剩余顶点的颜色不变，其他所有父子关系保持不变。图可能变为森林，也可能所有顶点都被删除。\n\n不断执行操作，直到没有任何蓝色顶点拥有红色孩子。对于给定的初始树及染色方案，设这一过程结束时剩余红色顶点数的最小可能值为 r。\n\n给定 n 和 m，你需要统计满足 r = m 的初始染色树的数量。输出答案对 998 244 353 取模的结果。\n\n如果两棵染色树的边集不同，或至少一个顶点的颜色不同，则认为它们不同。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-I.pdf)\n\n![I 题官方原页，第 17 页](/statement-shanghai-2026-page-19.png)",
+        "input_format": "唯一一行包含两个整数 n 和 m（1 ≤ n ≤ 5000，0 ≤ m ≤ n），分别表示顶点数和要求的 r 值。",
+        "output_format": "输出一个整数：满足 r = m 的初始染色树的数量，对 998 244 353 取模。",
+        "hint": "样例 1 解释： 唯一可能的树包含边 (1, 2)。如果两个顶点均为蓝色，则无法执行任何操作，且 r = 0。如果顶点 1 为蓝色、顶点 2 为红色，一次操作即可删除两个顶点，因此也有 r = 0。只有这两种染色方案满足条件，所以答案为 2。",
+        "pid": "0QOJ30048",
+        "title": "I. 红蓝树",
+        "samples": [
+          [
+            "2 0",
+            "2"
+          ],
+          [
+            "4 2",
+            "61"
+          ],
+          [
+            "63 31",
+            "636972603"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30048",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:J": {
+      "problem_key": "qoj:30053",
+      "source": "icpc2026shanghai",
+      "pages": [
+        21,
+        22
+      ],
+      "statement": {
+        "description": "这是一道交互题。本题提供了本地测试工具，可用于辅助程序开发和测试。\n\n给定一张有 n 个顶点、m 条边的简单连通无向图 G，顶点编号为 1 到 n。各顶点位于二维平面上互不相同的整点处。每条边连接的两个顶点在水平方向或竖直方向上相距一个单位。满足这一距离条件的两个顶点之间不一定有边。\n\n交互开始前，交互程序会选择两个不同的隐藏顶点 s 和 t。它们在整个交互过程中保持不变。你的任务是找出这两个顶点。\n\n交互开始时，顶点集合 S 为空。你可以通过至多两次操作获取有关隐藏顶点的信息。\n\n每次操作，选择一个顶点集合 T，并使其满足以下所有条件：\n\n- |T| ≤ 4500：一次操作中至多可以选择 4500 个顶点。\n\n- T ∩ S = ∅：此前操作中选过的顶点不能再次选择。\n\n- S ∪ T 是原图 G 中的独立集：图 G 中没有任何一条边的两个端点都属于 S ∪ T。\n\n选定 T 后，更新 S ← S ∪ T。此时，集合 S 包含本次及此前所有操作中选定的全部顶点。\n\n交互程序随后根据更新后的集合 S 计算回复。从原图 G 中删除所有至少有一个端点属于 S 的边，并保留全部顶点，所得的图记为 G′。\n\n交互程序返回 n 个整数 $c_{1}$, $c_{2}$, … , $c_{n}$。对于每个顶点 i，$c_{i}$ 表示它在 G′ 中所在连通分量中隐藏顶点的数量。同一连通分量中的顶点会得到相同的值：0、1 或 2。\n\n形式化地，令 C(i) 为 G′ 中包含顶点 i 的连通分量的顶点集合。则\n\n$c_{i}$ = |C(i) ∩ {s, t}| (1 ≤ i ≤ n).\n\n特别地，S 中的每个顶点都是孤立点，因此，如果它是隐藏顶点，则得到 1，否则得到 0。\n\n例如，考虑一条包含五个顶点的路径，其中隐藏顶点为 1 和 5。如果第一次操作选择 T = {3}，则回复为 1, 1, 0, 1, 1，如下图所示。顶点 2 和 4 也会得到 1，因为它们各自与一个隐藏顶点处于同一连通分量。\n\n实心圆表示隐藏顶点，双圆圈表示被选顶点。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-J.pdf)\n\n![J 题官方原页，第 19 页](/statement-shanghai-2026-page-21.png)\n\n![J 题官方原页，第 20 页](/statement-shanghai-2026-page-22.png)",
+        "input_format": "交互开始时，第一行包含两个整数 n 和 m（3 ≤ n ≤ 2 × $10^{5}$，n − 1 ≤ m ≤ 4 × $10^{5}$），分别表示顶点数和边数。\n\n接下来 n 行中的第 i 行包含两个整数 $x_{i}$ 和 $y_{i}$（−$10^{9}$ ≤ $x_{i}$, $y_{i}$ ≤ $10^{9}$），表示顶点 i 的坐标。\n\n接下来 m 行，每行包含两个整数 u 和 v（1 ≤ u, v ≤ n，u ≠ v），表示顶点 u 与 v 之间的一条无向边。\n\n图连通，且没有自环或重边。所有坐标对互不相同，且每条边 (u, v) 均满足 |$x_{u}$−$x_{v}$|+|$y_{u}$−$y_{v}$| = 1。",
+        "output_format": "**交互协议**\n\n要执行一次操作，输出一行，格式如下：\n\n`? k v1 v2 ... vk`\n\n其中，k（0 ≤ k ≤ 4500）是本次操作选择的顶点数，$v_{1}$, $v_{2}$, … , $v_{k}$ 是这些顶点互不相同的编号。所选顶点必须满足上述限制。允许不选择任何顶点（k = 0），但这仍计为一次操作。\n\n刷新输出后，读入一行 n 个整数 $c_{1}$, $c_{2}$, … , $c_{n}$（0 ≤ $c_{i}$ ≤ 2），分别表示顶点 1, 2, … , n 对应的计数。注意，你至多可以执行两次操作。\n\n确定两个隐藏顶点后，输出一行，格式如下：\n\n`! u v`\n\n其中，u 和 v 是两个隐藏顶点的编号，顺序任意。输出答案不计为一次操作，交互程序也不会对此作出回复。\n\n注意：输出每条指令后，都应输出换行并刷新输出缓冲区。刷新输出的方法如下：\n\n- 在 C（或使用 cstdio 的 C++）中，使用 fflush(stdout)。\n\n- 在 C++ 中，endl 操纵符会自动刷新输出流。使用其他输出方式时，或为了确保输出被刷新，请调用 cout.flush()。\n\n- 在 Java 和 Kotlin 中，System.out 会在每次换行后自动刷新缓冲区。使用其他流时，或为了确保输出被刷新，请调用该流的 flush() 方法。\n\n- 在 Python 中，使用 sys.stdout.flush()。\n\n如果你的程序执行了非法操作、执行了超过两次操作，或输出了错误答案，则应得到 Wrong Answer 判定。在这些情况下，交互程序会立即终止，不再发送任何回复。如果从交互程序读取数据失败，请立即终止程序，以免出现非预期的判定结果。",
+        "hint": "交互样例按读入和输出两列列出。逐轮通信顺序见题面中的官方原页。\n\n样例 1 解释： 隐藏顶点为 1 和 5。此次操作选择顶点 2 和 4，删除了路径上的全部四条边。此时每个顶点都单独构成一个连通分量，且只有顶点 1 和 5 是隐藏顶点。因此，回复为 1, 0, 0, 0, 1。于是程序可以回答 ! 1 5。回答 ! 5 1 也会被接受。",
+        "pid": "0QOJ30053",
+        "title": "J. 寻找隐藏顶点",
+        "samples": [
+          [
+            "5 4\n-1 0\n0 0\n1 0\n1 1\n2 1\n1 2\n2 3\n3 4\n4 5\n1 0 0 0 1",
+            "? 2 2 4\n! 1 5"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30053",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:K": {
+      "problem_key": "qoj:30046",
+      "source": "icpc2026shanghai",
+      "pages": [
+        23,
+        24
+      ],
+      "statement": {
+        "description": "有 n 个人排成一行。他们从左到右的编号为 $p_{1}$, $p_{2}$, … , $p_{n}$，其中 p 是 1, 2, … , n 的一个排列。编号为 i 的人持有一张交换券，使用该券的代价为 $c_{i}$。\n\n每次操作，你可以交换相邻两个人的位置。为此，其中一人必须使用自己尚未使用的交换券，并支付对应代价。\n\n每张交换券至多使用一次。交换券不能转让给其他人。已经使用过交换券的人仍可参与交换，只要另一人使用一张尚未使用的交换券即可。\n\n目标是重新排列这些人，使他们从左到右的编号为 1, 2, … , n。求最小总代价，以及一个达到该代价的操作序列。如果无法达到要求的顺序，则报告无解。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-K.pdf)\n\n![K 题官方原页，第 21 页](/statement-shanghai-2026-page-23.png)\n\n![K 题官方原页，第 22 页](/statement-shanghai-2026-page-24.png)",
+        "input_format": "第一行包含一个整数 n（1 ≤ n ≤ $10^{6}$），表示人数。\n\n第二行包含 n 个整数 $p_{1}$, $p_{2}$, … , $p_{n}$（1 ≤ $p_{i}$ ≤ n），描述这些人从左到右的初始顺序。保证 p 是一个排列。\n\n第三行包含 n 个整数 $c_{1}$, $c_{2}$, … , $c_{n}$（0 ≤ $c_{i}$ ≤ $10^{9}$）。使用编号为 i 的人的交换券的代价为 $c_{i}$。",
+        "output_format": "如果无法将这些人排成要求的顺序，输出一行整数 −1。\n\n否则，第一行输出最小总代价。然后在第二行输出一个整数 k（0 ≤ k ≤ n），表示操作数。\n\n接下来 k 行，每行包含两个整数 j 和 x（1 ≤ j < n，1 ≤ x ≤ n），描述一次操作。该操作使用编号为 x 的人的交换券，交换当前从左到右位置 j 和 j + 1 上的两个人。请按实际执行顺序列出这些操作。\n\n编号为 x 的人必须是被交换的两人之一，且其交换券尚未使用。\n\n如果存在多个最优操作序列，输出任意一个即可。",
+        "hint": "样例 1 解释： 编号为 3 的人使用自己的交换券与编号为 1 的人交换，使顺序变为 1, 3, 2，代价为 1。随后，编号为 2 的人使用自己的交换券与编号为 3 的人交换，使顺序变为 1, 2, 3，代价为 4。总代价为 5。\n\n样例 2 解释： 将这些人排成要求的顺序至少需要 6 次相邻交换，但只有 4 张交换券，因此无解。",
+        "pid": "0QOJ30046",
+        "title": "K. 队伍排序",
+        "samples": [
+          [
+            "3\n3 1 2\n8 4 1",
+            "5\n2\n1 3\n2 2"
+          ],
+          [
+            "4\n4 3 2 1\n1 1 1 1",
+            "-1"
+          ],
+          [
+            "5\n2 4 1 5 3\n1 100 8 3 9",
+            "21\n4\n2 4\n1 1\n4 5\n3 3"
+          ],
+          [
+            "7\n3 4 1 2 6 7 5\n1000000000 900000000 0 800000000 20 5 8",
+            "2700000013\n6\n2 1\n1 3\n3 4\n2 2\n6 7\n5 6"
+          ],
+          [
+            "7\n1 5 4 2 3 6 7\n4 1 0 2 3 10 6",
+            "-1"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30046",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:L": {
+      "problem_key": "qoj:30054",
+      "source": "icpc2026shanghai",
+      "pages": [
+        25
+      ],
+      "statement": {
+        "description": "给定两个正整数 l 和 r，满足 r ≥ 2l。\n\n你的任务是在区间 [l, r] 中找到两个不同的整数 x 和 y，使得 x + y 和 xy + 1 都是完全平方数。如果不存在这样的数对，则报告无解。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-L.pdf)\n\n![L 题官方原页，第 23 页](/statement-shanghai-2026-page-25.png)",
+        "input_format": "输入包含多组测试数据。第一行包含一个整数 T（1 ≤ T ≤ $10^{5}$），表示测试数据组数。对于每组测试数据：\n\n唯一一行包含两个整数 l 和 r（1 ≤ l < 2l ≤ r ≤ $10^{18}$）。",
+        "output_format": "对于每组测试数据，如果无解，输出一行整数 −1。\n\n否则，输出一行两个不同的整数 x 和 y，使得 l ≤ x, y ≤ r，且 x + y 和 xy + 1 均为完全平方数。\n\n如果存在多个解，输出任意一个即可。",
+        "hint": "样例 1 解释： 第一组测试数据中，两个整数只能是 1 和 2。它们的和为 3，不是完全平方数，因此无解。\n\n第三组测试数据中，选择 x = 4 和 y = 12，得到 x + y = 16 = $4^{2}$，xy + 1 = 49 = $7^{2}$。",
+        "pid": "0QOJ30054",
+        "title": "L. 完全平方数",
+        "samples": [
+          [
+            "4\n1 2\n1 3\n4 12\n7 14",
+            "-1\n1 3\n4 12\n7 9"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30054",
+        "translated": false
+      }
+    },
+    "icpc-2026-上海:M": {
+      "problem_key": "qoj:30052",
+      "source": "icpc2026shanghai",
+      "pages": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "statement": {
+        "description": "这是一道通信题。本题提供了本地测试工具，可用于辅助程序开发和测试。\n\nAlice、Bob 和 Charlie 在三个编号为 1、2、3 的棋盘上进行一个合作游戏。Alice 将有颜色的棋子放在棋盘 1 上，Bob 将它们移到棋盘 2 上，Charlie 再将它们移到棋盘 3 上。每个棋子在棋盘 3 上都有一个指定的行。他们的目标是在遵守以下规则的前提下，将每个棋子放到其指定行。\n\n每个棋盘都是由格子组成的矩形网格。棋盘 1、2、3 的行数分别为 n、2n + 2、n + 1，三个棋盘的列数均为 k，其中 k ≥ n + 1。行和列均从 1 开始编号。用 (r, c) 表示第 r 行、第 c 列的格子。\n\n共有 N = n(n + 1) 个棋子，编号为 1 到 N。每个棋子在任意时刻占据一个格子。对于每个棋子 i，给定以下信息：\n\n- 颜色 $g_{i}$，为 1 到 n 之间的一个整数。\n\n- 初始行 $u_{i}$：Alice 必须将该棋子放在棋盘 1 的第 $u_{i}$ 行。\n\n- 允许列集合 $L_{i}$：Alice 将该棋子放在棋盘 1 上时，必须从此集合中选择一列。因此，她必须将其放在满足 c ∈ $L_{i}$ 的格子 ($u_{i}$, c) 中。\n\n- 目标行 $h_{i}$：游戏结束时，Charlie 必须已将该棋子放在棋盘 3 的第 $h_{i}$ 行。\n\n棋盘 1 的每个初始行恰好分配了 n + 1 个棋子。对于每种颜色 g ∈ {1, … , n} 和棋盘 3 的每一行 h ∈ {1, … , n + 1}，恰好有一个颜色为 g 的棋子的目标行为 h（也就是说，每种颜色恰好有 n + 1 个棋子，且同色棋子在棋盘 3 上的目标行 $h_{i}$ 互不相同）。\n\n只有棋盘 2 可能包含禁用格，且每列至多有一个禁用格。如果 $f_{c}$ > 0，则格子 ($f_{c}$, c) 是禁用格；如果 $f_{c}$ = 0，则第 c 列没有禁用格。\n\n如果没有两个棋子占据同一格子，且没有棋子占据禁用格，则称一个摆放方案合法。每一步中，所有棋子同时移动。只检查移动结束后的摆放方案是否合法。特别地，棋子可以在移动过程中路径交叉或交换位置。每个摆放方案都必须合法。\n\n你的任务是为三名玩家设计策略。游戏分为三个阶段，每名玩家能够获知的信息不同。\n\n阶段 1：Alice 选择列\n\nAlice 获知每个棋子的 $u_{i}$, $g_{i}$, $h_{i}$, $L_{i}$，但不知道禁用格的位置。她为每个棋子 i 选择一列 $c_{i}$ ∈ $L_{i}$，并将其放在棋盘 1 的 ($u_{i}$, $c_{i}$) 处。同色棋子必须占据不同的列。令 $C_{g}$ = {$c_{i}$ | $g_{i}$ = g} 表示颜色 g 使用的 n + 1 列组成的集合。\n\n阶段 2：Bob 选择行\n\nBob 获知 $f_{1}$, … , $f_{k}$ 以及棋盘 1 上的摆放方案。对于每个有棋子的格子，他知道棋子的颜色，但不知道其编号、目标行或在棋盘 1 上的允许列集合。他为每个棋子 i 选择一行 $a_{i}$，并保持其列不变，将它从 ($u_{i}$, $c_{i}$) 移到棋盘 2 的 ($a_{i}$, $c_{i}$) 处。同色棋子必须占据不同的行。\n\n阶段 3：Charlie 将棋子移到目标行\n\nCharlie 获知每个棋子的 $g_{i}$, $h_{i}$，以及棋盘 2 的记录，其中标明了每个有棋子的格子中棋子的编号。他不知道 $u_{i}$, $L_{i}$、禁用格的位置，以及棋盘 1 上的摆放方案。禁用格在记录中显示为普通空格子。由于 Bob 不改变任何棋子的列，$C_{g}$ 也是棋盘 2 上颜色为 g 的棋子所占据的列的集合。\n\nCharlie 为每个棋子 i 选择一列 $d_{i}$ ∈ $C_{g_{i}}$，满足 $d_{i}$ ≠ $c_{i}$，然后执行以下两步：\n\n1. 在棋盘 2 上，将每个棋子在其所在行内移动：棋子 i 从 ($a_{i}$, $c_{i}$) 移到 ($a_{i}$, $d_{i}$)。\n\n2. 保持每个棋子的列不变，将其移到棋盘 3 的目标行：棋子 i 从 ($a_{i}$, $d_{i}$) 移到 ($h_{i}$, $d_{i}$)。\n\n两次移动后的摆放方案都必须合法，包括棋盘 2 上的中间摆放方案。集合 $L_{i}$ 只限制阶段 1 中 Alice 的选择。Charlie 可以将同色棋子放在同一列。\n\n保证存在一种确定性策略，能够在每个合法输入上成功完成游戏。\n\n[下载本题官方中文 PDF](/statement-shanghai-2026-M.pdf)\n\n![M 题官方原页，第 25 页](/statement-shanghai-2026-page-27.png)\n\n![M 题官方原页，第 26 页](/statement-shanghai-2026-page-28.png)\n\n![M 题官方原页，第 27 页](/statement-shanghai-2026-page-29.png)\n\n![M 题官方原页，第 28 页](/statement-shanghai-2026-page-30.png)",
+        "input_format": "**通信协议**\n\n你的程序会执行三次，每个阶段执行一次，且每次运行前都会重新启动。玩家可以事先约定策略，但只能通过评测程序传递的棋盘摆放方案进行通信。你的程序不得利用文件或其他测试数据在不同运行之间传递信息。\n\n第一行包含一个整数 p（p ∈ {1, 2, 3}），表示本次运行的编号。\n\n第二行包含两个整数 n 和 k（1 ≤ n ≤ 100，n + 1 ≤ k ≤ 2n + 2）。共有 N = n(n + 1) 个棋子，棋盘 2 有 R = 2n + 2 行。\n\n评测程序会根据你的输出构造下一次运行的输入中的棋盘摆放方案。棋子的编号在三次运行中保持一致。\n\n以下各节描述每次运行中 n 和 k 之后的其余输入，以及对应的输出要求。\n\n第 1 次运行：Alice\n\n本次运行中，p = 1，你的程序扮演 Alice。\n\n输入。接下来 N 行中的第 i 行描述棋子 i。该行先包含四个整数 $u_{i}$, $g_{i}$, $h_{i}$, $ℓ_{i}$，随后包含 $ℓ_{i}$ 个互不相同的整数，给出集合 $L_{i}$（1 ≤ $u_{i}$, $g_{i}$ ≤ n，1 ≤ $h_{i}$ ≤ n + 1，n + 1 ≤ $ℓ_{i}$ ≤ k，$L_{i}$ ⊆ {1, … , k}）。这些棋子满足前文关于初始行、颜色和目标行的条件。\n\n输出。在一行中输出 N 个整数 $c_{1}$, … , $c_{N}$，其中 $c_{i}$ 为 Alice 给棋子 i 选择的列。\n\n第 2 次运行：Bob\n\n本次运行中，p = 2，你的程序扮演 Bob。\n\n输入。接下来一行包含 k 个整数 $f_{1}$, … , $f_{k}$（0 ≤ $f_{c}$ ≤ R），描述禁用格。\n\n接下来 n 行，每行包含 k 个整数，构成矩阵 Q，描述 Alice 在棋盘 1 上的摆放方案。元素 $Q_{u,c}$ 表示格子 (u, c) 中棋子的颜色；如果该格子为空，则为 0。\n\n输出。输出 n 行，每行包含 k 个整数，构成矩阵 A。对于棋盘 1 上每个有棋子的格子 (u, c)，$A_{u,c}$ 表示 Bob 将该棋子移到棋盘 2 的哪一行（1 ≤ $A_{u,c}$ ≤ R）。对于每个空格子，输出 $A_{u,c}$ = 0。因此，A 中的元素对应棋盘 1 的格子，而非棋盘 2 的格子。\n\n第 3 次运行：Charlie\n\n本次运行中，p = 3，你的程序扮演 Charlie。\n\n输入。接下来 N 行中的第 i 行包含两个整数 $g_{i}$, $h_{i}$，表示棋子 i 的颜色和目标行。\n\n接下来 R 行，每行包含 k 个整数，构成矩阵 X，描述 Bob 在棋盘 2 上的摆放方案。元素 $X_{a,c}$ 表示格子 (a, c) 中棋子的编号；如果该格子为空，则为 0。禁用格也用 0 表示。\n\n输出。输出 N 行。第 i 行必须包含两个整数 $d_{i}$, $z_{i}$，依次表示棋子 i 的最终列号和行号。其中，$d_{i}$ 是 Charlie 选择的列，$z_{i}$ 必须等于 $h_{i}$。\n\n所有选择都必须满足对应阶段的规则。如果你的解答能对每组测试数据成功完成全部三个阶段，则会被接受。",
+        "output_format": "每次运行的输出格式见通信协议中对应玩家的“输出”段。样例依次列出两组数据，每组分为 Alice、Bob、Charlie 三次运行。",
+        "hint": "样例 1 (n = 1)\n\n下面三对输入输出展示了同一组测试数据的三次运行。两个样例的示意图均画出了禁用格以便说明；Charlie 不会获知这些信息。\n\n样例 1 解释： Alice 将两个颜色均为 1 的棋子放在第 1、2 列，因此 $C_{1}$ = {1, 2}。棋盘 2 上，格子 (1, 1) 和 (2, 2) 是禁用格。Bob 将棋子 1、2 分别移到 (3, 1)、(4, 2)。Charlie 先交换它们的列，将它们放在 (3, 2)、(4, 1)，再将它们移到棋盘 3 的目标行。\n\n样例 2 (n = 2)\n\n样例 2 解释： Alice 的摆放方案给出 $C_{1}$ = {1, 2, 3} 和 $C_{2}$ = {2, 3, 4}。Charlie 在棋盘 2 上改变棋子的列时，棋子 3 从 (5, 2) 移到 (5, 3)，棋子 4 从 (5, 3) 移到 (5, 4)。由于移动同时进行，且两个棋子最终处于不同格子中，因此这是合法的。颜色为 2 的棋子 1 移到第 2 列。虽然 2 ∉ $L_{1}$，但因为 2 ∈ $C_{2}$，Charlie 可以选择这一列。",
+        "pid": "0QOJ30052",
+        "title": "M. 棋盘游戏",
+        "samples": [
+          [
+            "1\n1 2\n1 1 1 2 1 2\n1 1 2 2 1 2",
+            "1 2"
+          ],
+          [
+            "2\n1 2\n1 2\n1 1",
+            "3 4"
+          ],
+          [
+            "3\n1 2\n1 1\n1 2\n0 0\n0 0\n1 0\n0 2",
+            "2 1\n1 2"
+          ],
+          [
+            "1\n2 4\n1 2 1 3 1 3 4\n2 1 2 3 1 2 4\n1 1 3 3 1 2 4\n2 2 3 3 1 3 4\n2 2 2 3 2 3 4\n1 1 1 3 1 2 3",
+            "4 1 2 3 2 3"
+          ],
+          [
+            "2\n2 4\n1 2 6 0\n0 1 1 2\n1 2 2 0",
+            "0 5 2 6\n3 1 5 0"
+          ],
+          [
+            "3\n2 4\n2 1\n1 2\n1 3\n2 3\n2 2\n1 1\n0 5 0 0\n0 0 6 0\n2 0 0 0\n0 0 0 0\n0 3 4 0\n0 0 0 1",
+            "2 1\n2 2\n3 3\n4 3\n3 2\n1 1"
+          ]
+        ],
+        "source_url": "https://qoj.ac/contest/5575/problem/30052",
+        "translated": false
       }
     }
   }

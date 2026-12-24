@@ -1,0 +1,105 @@
+{
+  "contest_id": "icpc-2026-成都",
+  "generated_at": "2026-11-17T14:12:52.968228+00:00",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "xhigh",
+  "official": false,
+  "online_judge": false,
+  "checks": {
+    "A": {
+      "sha256": "3dc9b63316f5850740eab1032c646ad3287a83b302a6e605ea2a4bc27e326895",
+      "status": "solved",
+      "compiled": true,
+      "passed": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true
+        }
+      ],
+      "oracle": {
+        "passed": true,
+        "cases": 107,
+        "seconds": 3.102
+      },
+      "capacity": {
+        "passed": true,
+        "seconds": 0.126,
+        "case": "two n=1000000 cases (total n=2000000)",
+        "memory_cap_mb": 1024,
+        "note": "local runtime measurement, not an online judge result"
+      }
+    },
+    "C": {
+      "sha256": "de83aae32f97ecdcec6724694a22fd1f8d30be2bc449b431372d45bf54bc822b",
+      "status": "solved",
+      "compiled": true,
+      "passed": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true
+        }
+      ],
+      "oracle": {
+        "passed": true,
+        "cases": 975,
+        "seconds": 0.761
+      },
+      "capacity": {
+        "passed": true,
+        "seconds": 0.052,
+        "case": "10000 length-100 cases with four spaced prefix constraints",
+        "memory_cap_mb": 1024,
+        "note": "local runtime measurement, not an online judge result"
+      }
+    },
+    "G": {
+      "sha256": "054be5e00381d072fcb9fa0f5c21477c712fc256f12b9b3390b072fc61044355",
+      "status": "solved",
+      "compiled": true,
+      "passed": true,
+      "samples": [
+        {
+          "index": 1,
+          "passed": true
+        }
+      ],
+      "oracle": {
+        "passed": true,
+        "cases": 34256,
+        "seconds": 1.557
+      },
+      "capacity": {
+        "passed": true,
+        "seconds": 0.94,
+        "case": "n=1000 random graph, full reconstruction validator",
+        "memory_cap_mb": 1024,
+        "note": "local runtime measurement, not an online judge result"
+      }
+    },
+    "H": {
+      "sha256": "cde1cba48660493fae670e594b4ccdf5f4ae5f47578b498f0ae1a9b330c85904",
+      "status": "solved",
+      "compiled": true,
+      "passed": true,
+      "samples": [],
+      "interactive": {
+        "passed": true,
+        "games": 10217,
+        "adaptive_games": 140,
+        "exhaustive_all_ternary_arrays_n_max": 8,
+        "largest_n": 500,
+        "max_queries": 997,
+        "limits_checked": "2n-3 comparisons; all consistent small arrays checked at final answer; flushing",
+        "seconds": 5.434
+      }
+    }
+  },
+  "content_sha256": {
+    "icpc-chengdu-A.md": "73f3fd7709870716050b93407366c53bee6e31f421791fc1cb7b57dec42ab01f",
+    "icpc-chengdu-C.md": "878d60f4fb536380b0141010fadca59c2d479f853a017b4c9ac9168ebfa131c8",
+    "icpc-chengdu-G.md": "27d89f4d9ba5cc7bd04088fac5b19cc553337c3f4ff59280536d106cbee0c746",
+    "icpc-chengdu-H.md": "f936f0bde2bd4d9507880fc865bea645593af7773c0ace0b04b9823d35ad14f0"
+  }
+}

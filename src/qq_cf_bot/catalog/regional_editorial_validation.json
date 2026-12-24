@@ -1,8 +1,8 @@
 {
-  "scope": "2026 CCPC Changchun A-M",
+  "scope": "2026 CCPC 长春 A–M：13 份完整 C++17 实现；已确认 13/13 份通过 QOJ。",
   "seed": 20261024,
   "status": "passed",
-  "limitations": "Small-case correctness checks only; no online judge submissions or full-scale timing claims.",
+  "limitations": "小规模独立对拍与正式 QOJ 判题分别记录；本机大规模测试仅覆盖列出的输入。",
   "checks": {
     "A": {
       "cases": 144,
@@ -71,18 +71,233 @@
     }
   },
   "content_sha256": {
-    "ccpc-changchun-A.md": "fe032abf9470101376649c890c6ee692e3df94dc9c2bbd15948aa9d8e37bbcce",
-    "ccpc-changchun-B.md": "2f87c563bc15749163da50f50eeef1321fd1889a5574e479918bc0eb2c4ecdd2",
-    "ccpc-changchun-C.md": "6e6d62fd8a39d1063d54eeb59f88cf46f701385343339487cd678d83624144ba",
-    "ccpc-changchun-D.md": "7c74f3367d405c293b0d151aedab2b4283fc3a756f30ec94d58b86a91c6554f9",
-    "ccpc-changchun-E.md": "83d655540d1401fddad5fd8bbca5383b9a9c110c71e27275c7475711af628137",
-    "ccpc-changchun-F.md": "8287394630316d4b26ddaa1c107e3993da63466c57d7e4ef7311b802b1d9be6a",
-    "ccpc-changchun-G.md": "2200fb7f1bde1dd8fae897eb01a6bcbb5e22974a0353797e683ce25f4dae17b5",
-    "ccpc-changchun-H.md": "ba813700d41fe8e54e64bf64e1dd177034229372414468daddb59045bd857ec9",
-    "ccpc-changchun-I.md": "f144846f145b1733350801f66389c169a427af2b1d1122d951a6dccc5fe03834",
-    "ccpc-changchun-J.md": "b8248d0f12e33cf9e93c150f65eb7c6230648f853657915e070b350ee237ab3f",
-    "ccpc-changchun-K.md": "5ca7687fe00a6d2c36e2b092512ffc543e1fb92fc0bcc3791751bb7b6f94c3c8",
-    "ccpc-changchun-L.md": "d9efe7c482c8455e19748b92b31f80c315781dac276b27f84c7c55063dd662d3",
-    "ccpc-changchun-M.md": "cbd0e98d7d8ce1ae19c78137493433156ec0ebd3859a5cb43e838d367f1df53e"
+    "ccpc-changchun-A.md": "c59f5a84fe112ada639fb247a20694016e528257b8fceb0a619680cccaac4a20",
+    "ccpc-changchun-B.md": "4a981086e0ce9e54ad36f4b79b4c92d2f9489512fd7ec0ec08e23d16c348d29b",
+    "ccpc-changchun-C.md": "ba81fa65c6741ae011aac546ecdbb7a726281ab1c54dd856b9b93290de656d51",
+    "ccpc-changchun-D.md": "581d45b0c222dc4d7febe0f828a1ce8d736e289f6805f6112ec29578fd1d8f33",
+    "ccpc-changchun-E.md": "518ff3d6624fff093e86bc7aaa73dbe16697fb0ccfe5699573ad832788689a58",
+    "ccpc-changchun-F.md": "8b0b2a98eb472f2fbb8811c0b6e43b7c2724c57a0a2dd3b10b8814cde53b83a0",
+    "ccpc-changchun-G.md": "a0a97e23bb288193e4e91ad166d9c609307aa01c8c4c7bee20a467cd722f8dd3",
+    "ccpc-changchun-H.md": "b3697f6c6ea10660c456d3edb48d5cb242f609046f618ca21ad4043404ce7350",
+    "ccpc-changchun-I.md": "acab16887156ad82356da7cd20fa1cc0003bd45bf17aae17a7a3c513a23c254e",
+    "ccpc-changchun-J.md": "c50d1db28e20a7a59c9d6f735fe55543e5de8d458d4175a1d6b5a24e113df5b8",
+    "ccpc-changchun-K.md": "cb0abdde507e04804d43ccb610368f191b718015eb4cae5a993724ef0a5e4caa",
+    "ccpc-changchun-L.md": "2ea867c11ec12280b05a8f13861ba56b6b986d8371690d60560826e169f45698",
+    "ccpc-changchun-M.md": "2df149069c6b8a8b414882f503731ea3285129ddec7ff5f463bfc119f47f1916"
+  },
+  "verified_at": "2026-11-14",
+  "online": {
+    "A": {
+      "submission_id": 3453089,
+      "url": "https://qoj.ac/submission/3453089",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 44,
+      "memory_kb": 7880,
+      "submitted_at": "2026-11-14T11:12:01+08:00",
+      "source_sha256": "2edf3190357641ae90518be80ab9fc861f7ffe9eab97f951f662da4acbe40600"
+    },
+    "B": {
+      "submission_id": 3453105,
+      "url": "https://qoj.ac/submission/3453105",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 3292,
+      "memory_kb": 9396,
+      "submitted_at": "2026-11-14T11:13:52+08:00",
+      "source_sha256": "cee4fa967697303521702feba2fa52def19c5eb9c6917fa574998e186760661f"
+    },
+    "C": {
+      "submission_id": 3453162,
+      "url": "https://qoj.ac/submission/3453162",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 8,
+      "memory_kb": 4520,
+      "submitted_at": "2026-11-14T11:24:22+08:00",
+      "source_sha256": "54cc82622aea67c3d3796f0e7455ecc049af950682e60cff1542ade0484ffa5f"
+    },
+    "D": {
+      "submission_id": 3453173,
+      "url": "https://qoj.ac/submission/3453173",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 147,
+      "memory_kb": 4244,
+      "submitted_at": "2026-11-14T11:26:01+08:00",
+      "source_sha256": "a5884b8233ea5e9e81bab85881078770ad6dd4ed08b67014d5deca60c606eb09"
+    },
+    "E": {
+      "submission_id": 3453191,
+      "url": "https://qoj.ac/submission/3453191",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 19,
+      "memory_kb": 6268,
+      "submitted_at": "2026-11-14T11:29:07+08:00",
+      "source_sha256": "58dafd42ba862065b9f3705ee0fcdf46190be1b2ab2e6d14ececbd72e0e17500"
+    },
+    "F": {
+      "submission_id": 3453217,
+      "url": "https://qoj.ac/submission/3453217",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 155,
+      "memory_kb": 5292,
+      "submitted_at": "2026-11-14T11:32:45+08:00",
+      "source_sha256": "4d2ff75eca486c57bf99766aeeaded18efd48919f9990c0612f82ad27ffb5ba2"
+    },
+    "G": {
+      "submission_id": 3453229,
+      "url": "https://qoj.ac/submission/3453229",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 59,
+      "memory_kb": 21352,
+      "submitted_at": "2026-11-14T11:34:59+08:00",
+      "source_sha256": "3536fac421417e6f3195d54f52eeb0bc40c393a3ec9dd77713a1f62b42f97bd7"
+    },
+    "H": {
+      "submission_id": 3453249,
+      "url": "https://qoj.ac/submission/3453249",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 9,
+      "memory_kb": 3876,
+      "submitted_at": "2026-11-14T11:37:18+08:00",
+      "source_sha256": "a4213c0d9517e0e571ae1e72df31ce7ae0451e59282ef723df9f5bcd8ab3e8ff"
+    },
+    "I": {
+      "submission_id": 3453256,
+      "url": "https://qoj.ac/submission/3453256",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 68,
+      "memory_kb": 6044,
+      "submitted_at": "2026-11-14T11:39:11+08:00",
+      "source_sha256": "4ed42c6d7733be5a6dd870aa4909596d804c982929ad7630ddd93e232c1f40f0"
+    },
+    "J": {
+      "submission_id": 3453273,
+      "url": "https://qoj.ac/submission/3453273",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 101,
+      "memory_kb": 10176,
+      "submitted_at": "2026-11-14T11:41:39+08:00",
+      "source_sha256": "f1487da608ced50288cf5b54bfc1508b5fbf79fe68b39b85d4c97f09c76ef5a5"
+    },
+    "K": {
+      "submission_id": 3453280,
+      "url": "https://qoj.ac/submission/3453280",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 153,
+      "memory_kb": 32348,
+      "submitted_at": "2026-11-14T11:43:56+08:00",
+      "source_sha256": "4163fd3ca9c31660f32ef66c4ba4dfb634adacfa403d775f4c93b1108c678ac9"
+    },
+    "L": {
+      "submission_id": 3453292,
+      "url": "https://qoj.ac/submission/3453292",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 13,
+      "memory_kb": 9492,
+      "submitted_at": "2026-11-14T11:46:13+08:00",
+      "source_sha256": "214d30b0176ebabf767d7feb23811ebbfe7ed446a2bc64879c6d0f65bf66c31e"
+    },
+    "M": {
+      "submission_id": 3453314,
+      "url": "https://qoj.ac/submission/3453314",
+      "verdict": "AC",
+      "language": "C++17",
+      "time_ms": 206,
+      "memory_kb": 7680,
+      "submitted_at": "2026-11-14T11:48:43+08:00",
+      "source_sha256": "9989809ad2303a048b55fb65640a050add68003c0c48573a3bb71ea579363c7f"
+    }
+  },
+  "minimum_submission_interval_seconds": 90,
+  "compiled_checks": {
+    "A": {
+      "passed": true,
+      "cases": 144,
+      "sha256": "2edf3190357641ae90518be80ab9fc861f7ffe9eab97f951f662da4acbe40600"
+    },
+    "B": {
+      "passed": true,
+      "cases": 200,
+      "sha256": "cee4fa967697303521702feba2fa52def19c5eb9c6917fa574998e186760661f"
+    },
+    "C": {
+      "passed": true,
+      "cases": 300,
+      "sha256": "54cc82622aea67c3d3796f0e7455ecc049af950682e60cff1542ade0484ffa5f"
+    },
+    "D": {
+      "passed": true,
+      "cases": 189,
+      "sha256": "a5884b8233ea5e9e81bab85881078770ad6dd4ed08b67014d5deca60c606eb09"
+    },
+    "E": {
+      "passed": true,
+      "cases": 4876,
+      "sha256": "58dafd42ba862065b9f3705ee0fcdf46190be1b2ab2e6d14ececbd72e0e17500"
+    },
+    "F": {
+      "passed": true,
+      "cases": 210,
+      "sha256": "4d2ff75eca486c57bf99766aeeaded18efd48919f9990c0612f82ad27ffb5ba2"
+    },
+    "G": {
+      "passed": true,
+      "cases": 300,
+      "sha256": "3536fac421417e6f3195d54f52eeb0bc40c393a3ec9dd77713a1f62b42f97bd7"
+    },
+    "H": {
+      "passed": true,
+      "cases": 66,
+      "sha256": "a4213c0d9517e0e571ae1e72df31ce7ae0451e59282ef723df9f5bcd8ab3e8ff"
+    },
+    "I": {
+      "passed": true,
+      "cases": 8190,
+      "sha256": "4ed42c6d7733be5a6dd870aa4909596d804c982929ad7630ddd93e232c1f40f0"
+    },
+    "J": {
+      "passed": true,
+      "cases": 300,
+      "sha256": "f1487da608ced50288cf5b54bfc1508b5fbf79fe68b39b85d4c97f09c76ef5a5"
+    },
+    "K": {
+      "passed": true,
+      "cases": 200,
+      "sha256": "4163fd3ca9c31660f32ef66c4ba4dfb634adacfa403d775f4c93b1108c678ac9"
+    },
+    "L": {
+      "passed": true,
+      "cases": 4094,
+      "sha256": "214d30b0176ebabf767d7feb23811ebbfe7ed446a2bc64879c6d0f65bf66c31e"
+    },
+    "M": {
+      "passed": true,
+      "cases": 200,
+      "sha256": "9989809ad2303a048b55fb65640a050add68003c0c48573a3bb71ea579363c7f"
+    }
+  },
+  "full_size_checks": {
+    "B": {
+      "seconds": 0.963,
+      "passed": true
+    },
+    "F": {
+      "seconds": 0.103,
+      "passed": true
+    },
+    "M": {
+      "seconds": 0.046,
+      "passed": true
+    }
   }
 }

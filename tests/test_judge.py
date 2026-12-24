@@ -106,7 +106,7 @@ class JudgeSecurityTest(unittest.TestCase):
 class FailingClient:
     configured = True
 
-    def complete_json(self, system_prompt, user_prompt):
+    def complete_json(self, system_prompt, user_prompt, reasoning_effort=None):
         raise AssertionError("model should not be called")
 
 
@@ -117,7 +117,7 @@ class RecordingClient:
         self.response = response
         self.user_prompt = ""
 
-    def complete_json(self, system_prompt, user_prompt):
+    def complete_json(self, system_prompt, user_prompt, reasoning_effort=None):
         self.user_prompt = user_prompt
         return self.response
 

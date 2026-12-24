@@ -14,13 +14,22 @@ import urllib.parse
 import urllib.request
 import uuid
 from dataclasses import dataclass
-from typing import Any, Dict, Iterable, List, Optional, Protocol, Sequence, Tuple
+from typing import Any, Dict, Iterable, List, Optional, Protocol, Sequence, Tuple, Union
 
 
 SUPPORTED_WIRE_APIS = frozenset({"chat_completions", "responses", "responses_stream", "responses_websocket"})
 RESPONSES_WEBSOCKET_BETA = "responses_websockets=2026-02-06"
 JSON_OUTPUT_SUFFIX = "\n\nOutput requirement: return only valid json."
 LOGGER = logging.getLogger(__name__)
+
+
+@dataclass(frozen=True)
+class ImagePrompt:
+    text: str
+    images: Tuple[str, ...]
+
+
+UserPrompt = Union[str, ImagePrompt]
 
 
 @dataclass(frozen=True)
@@ -68,13 +77,14 @@ class OpenAICompatibleTextClient:
     def configured(self) -> bool:
         return any(transport.configured for transport in self._transports)
 
-    def complete_json(self, system_prompt: str, user_prompt: str) -> str:
+    def complete_json(self, system_prompt: str, user_prompt: UserPrompt, reasoning_effort: Optional[str] = None) -> str:
         last_error: Optional[Exception] = None
         for provider, transport in zip(self._providers, self._transports):
             if not transport.configured:
                 continue
             try:
-                return transport.complete_json(system_prompt, user_prompt)
+                return (transport.complete_json(system_prompt, user_prompt, reasoning_effort=reasoning_effort)
+                        if reasoning_effort else transport.complete_json(system_prompt, user_prompt))
             except Exception as exc:
                 last_error = exc
                 LOGGER.warning(
@@ -86,8 +96,31 @@ class OpenAICompatibleTextClient:
             raise last_error
         raise RuntimeError("model API is not configured")
 
-    def _payload(self, system_prompt: str, user_prompt: str) -> Dict[str, Any]:
+    def _payload(self, system_prompt: str, user_prompt: UserPrompt) -> Dict[str, Any]:
         return _payload(self.wire_api, self.model, system_prompt, user_prompt)
+
+
+def reasoning_effort_for_rating(rating: Optional[int]) -> str:
+    """Use more reasoning for harder problems; unrated problems are conservative."""
+    if not rating or rating < 0:
+        return "high"
+    if rating < 1600:
+        return "medium"
+    if rating <= 2400:
+        return "high"
+    return "xhigh"
+
+
+def _set_reasoning(payload: Dict[str, Any], wire_api: str, effort: Optional[str]) -> None:
+    if effort is None:
+        return
+    if effort not in {"low", "medium", "high", "xhigh", "max"}:
+        raise ValueError("unsupported reasoning effort")
+    payload.pop("temperature", None)
+    if normalize_wire_api(wire_api) == "chat_completions":
+        payload["reasoning_effort"] = effort
+    else:
+        payload["reasoning"] = {"effort": effort}
 
 
 def _normalize_provider_list(
@@ -118,7 +151,7 @@ class _TextCompletionTransport(Protocol):
     def configured(self) -> bool:
         ...
 
-    def complete_json(self, system_prompt: str, user_prompt: str) -> str:
+    def complete_json(self, system_prompt: str, user_prompt: UserPrompt, reasoning_effort: Optional[str] = None) -> str:
         ...
 
 
@@ -142,11 +175,12 @@ class _BaseTransport:
 
 
 class _HTTPTransport(_BaseTransport):
-    def complete_json(self, system_prompt: str, user_prompt: str) -> str:
+    def complete_json(self, system_prompt: str, user_prompt: UserPrompt, reasoning_effort: Optional[str] = None) -> str:
         if not self.configured:
             raise RuntimeError("model API is not configured")
 
         payload = _payload(self.config.wire_api, self.config.model, system_prompt, user_prompt)
+        _set_reasoning(payload, self.config.wire_api, reasoning_effort)
         data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         request = urllib.request.Request(
             self.api_url,
@@ -172,7 +206,7 @@ class _HTTPTransport(_BaseTransport):
                         wire_api="responses_stream",
                         timeout_seconds=self.config.timeout_seconds,
                     )
-                ).complete_json(system_prompt, user_prompt)
+                ).complete_json(system_prompt, user_prompt, reasoning_effort=reasoning_effort)
             raise RuntimeError(f"model API returned HTTP {exc.code}: {error_body}") from exc
 
         result = json.loads(body)
@@ -183,11 +217,12 @@ class _HTTPTransport(_BaseTransport):
 
 
 class _ResponsesStreamTransport(_BaseTransport):
-    def complete_json(self, system_prompt: str, user_prompt: str) -> str:
+    def complete_json(self, system_prompt: str, user_prompt: UserPrompt, reasoning_effort: Optional[str] = None) -> str:
         if not self.configured:
             raise RuntimeError("model API is not configured")
 
         payload = _responses_payload(self.config.model, system_prompt, user_prompt, include_temperature=False)
+        _set_reasoning(payload, self.config.wire_api, reasoning_effort)
         payload["stream"] = True
         payload["store"] = False
         data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
@@ -212,11 +247,12 @@ class _ResponsesStreamTransport(_BaseTransport):
 
 
 class _ResponsesWebSocketTransport(_BaseTransport):
-    def complete_json(self, system_prompt: str, user_prompt: str) -> str:
+    def complete_json(self, system_prompt: str, user_prompt: UserPrompt, reasoning_effort: Optional[str] = None) -> str:
         if not self.configured:
             raise RuntimeError("model API is not configured")
 
         payload = _responses_payload(self.config.model, system_prompt, user_prompt, include_temperature=False)
+        _set_reasoning(payload, self.config.wire_api, reasoning_effort)
         event = {"type": "response.create", **payload}
         with _WebSocketConnection(
             self.api_url,
@@ -254,7 +290,7 @@ def _make_transport(
     return _HTTPTransport(config)
 
 
-def _payload(wire_api: str, model: str, system_prompt: str, user_prompt: str) -> Dict[str, Any]:
+def _payload(wire_api: str, model: str, system_prompt: str, user_prompt: UserPrompt) -> Dict[str, Any]:
     normalized = normalize_wire_api(wire_api)
     if normalized in {"responses", "responses_stream", "responses_websocket"}:
         return _responses_payload(model, system_prompt, user_prompt, include_temperature=normalized == "responses")
@@ -264,7 +300,9 @@ def _payload(wire_api: str, model: str, system_prompt: str, user_prompt: str) ->
         "response_format": {"type": "json_object"},
         "messages": [
             {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_prompt},
+            {"role": "user", "content": ([{"type": "text", "text": user_prompt.text}] + [
+                {"type": "image_url", "image_url": {"url": url}} for url in user_prompt.images
+            ]) if isinstance(user_prompt, ImagePrompt) else user_prompt},
         ],
     }
 
@@ -272,13 +310,16 @@ def _payload(wire_api: str, model: str, system_prompt: str, user_prompt: str) ->
 def _responses_payload(
     model: str,
     system_prompt: str,
-    user_prompt: str,
+    user_prompt: UserPrompt,
     include_temperature: bool = True,
 ) -> Dict[str, Any]:
     payload = {
         "model": model,
         "instructions": system_prompt,
-        "input": [{"role": "user", "content": [{"type": "input_text", "text": user_prompt + JSON_OUTPUT_SUFFIX}]}],
+        "input": [{"role": "user", "content": [{"type": "input_text", "text": (
+            user_prompt.text if isinstance(user_prompt, ImagePrompt) else user_prompt
+        ) + JSON_OUTPUT_SUFFIX}] + ([{"type": "input_image", "image_url": url}
+                                    for url in user_prompt.images] if isinstance(user_prompt, ImagePrompt) else [])}],
         "text": {"format": {"type": "json_object"}},
     }
     if include_temperature:
@@ -630,6 +671,7 @@ class _ResponseTextCollector:
         if event_type in {"response.completed", "response.done"}:
             response = event.get("response")
             if isinstance(response, dict):
+                LOGGER.info("LLM usage model=%s usage=%s", response.get("model"), json.dumps(response.get("usage"), ensure_ascii=False))
                 try:
                     return extract_text(response)
                 except RuntimeError:

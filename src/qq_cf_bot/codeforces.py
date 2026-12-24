@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Iterable, List, Optional
 
 from .cf_mirrors import codeforces_url_variants, normalize_codeforces_base_urls
+from .cf_statement import fetch_codeforces_html, gym_problems_from_codeforces_html
 from .models import CFContest, CFProblem
 
 
@@ -40,6 +41,17 @@ class CodeforcesClient:
         return list(_parse_problemset(payload))
 
     def resolve_problem(self, contest_id: int, index: str) -> Optional[CFProblem]:
+        if contest_id >= 100_000:
+            # Gym standings require API authentication. The public dashboard
+            # lists problem identities without needing a signed API request.
+            page = fetch_codeforces_html(
+                f"https://codeforces.com/gym/{contest_id}",
+                validate=lambda html: bool(gym_problems_from_codeforces_html(contest_id, html)),
+                base_urls=self.base_urls,
+            )
+            problems = gym_problems_from_codeforces_html(contest_id, page)
+            return _find_problem(problems, contest_id, index)
+
         problems = self.fetch_problems()
         normalized_index = index.upper()
         direct = _find_problem(problems, contest_id, normalized_index)

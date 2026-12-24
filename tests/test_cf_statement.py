@@ -1,11 +1,30 @@
 import unittest
 from unittest.mock import patch
 
-from qq_cf_bot.cf_statement import fetch_codeforces_html, statement_from_codeforces_html
+from qq_cf_bot.cf_statement import fetch_codeforces_html, gym_problems_from_codeforces_html, statement_from_codeforces_html
 from qq_cf_bot.models import CFProblem
 
 
 class CodeforcesStatementTest(unittest.TestCase):
+    def test_gym_problem_list_ignores_links_outside_table_and_other_contests(self):
+        page = '''<a href="/gym/105789/problem/Z">Sidebar link</a>
+            <table class="problems"><tbody><tr>
+              <td><a href="/gym/105789/problem/A">A</a></td>
+              <td><a href="https://codeforces.com/gym/105789/problem/A"><b>Ananna</b> &amp; Friends</a></td>
+            </tr><tr><td><a href="/gym/105789/problem/B2/">Another Problem</a></td></tr>
+            <tr><td><a href="/gym/100001/problem/C">Other contest</a></td></tr>
+            </tbody></table>'''
+
+        problems = gym_problems_from_codeforces_html(105789, page)
+
+        self.assertEqual([p.cf_id for p in problems], ["105789A", "105789B2"])
+        self.assertEqual(problems[0].name, "Ananna & Friends")
+        self.assertTrue(all(p.is_gym and p.rating == 0 for p in problems))
+
+    def test_gym_problem_list_rejects_login_or_error_page(self):
+        with self.assertRaises(RuntimeError):
+            gym_problems_from_codeforces_html(105789, '<html><a href="/enter">Log in</a></html>')
+
     def test_extracts_statement_fields(self):
         problem = CFProblem(1, "A", "Theatre Square", 1000, ("math",))
         html = """

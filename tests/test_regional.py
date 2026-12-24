@@ -2,7 +2,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from qq_cf_bot.core import ChallengeError
 from qq_cf_bot.models import CFProblem, JudgeResult, ProblemStatement
@@ -51,8 +51,8 @@ class RegionalStoreTest(unittest.TestCase):
                 finals=[c for c in self.store.contests if c['year']==year and c['series']==name and c.get('stage')=='final']
                 self.assertEqual(len(finals),1)
                 self.assertTrue(all(p['aliases'] for p in finals[0]['problems']))
-        self.assertEqual(len(self.store.contests), 108)
-        self.assertEqual(len(self.store.problems), 1355)
+        self.assertEqual(len(self.store.contests), 112)
+        self.assertEqual(len(self.store.problems), 1408)
         for p in self.store.problems.values():
             if p.get('qoj_id'):
                 self.assertIn('qoj:'+str(p['qoj_id']),p['aliases'])
@@ -242,6 +242,90 @@ class RegionalWebTest(unittest.TestCase):
         self.assertFalse(judge.call_args.kwargs['settle'])
         self.assertTrue(self.app.regionals.store.progress(1)[pid]['oral'])
 
+    def qoj_oral_case(self):
+        cookie,csrf=self.register_user()
+        pid='ccpc-2026-长春:K'
+        statement=ProblemStatement('QOJ22920','纸带染色','给定一条纸带，求满足条件的染色方案数。','输入纸带长度。','输出方案数。',[])
+        with self.app.regionals.store.connect() as db:
+            from qq_cf_bot.storage import _statement_to_json
+            db.execute('insert into regional_statements values (?,?,?)',(pid,json.dumps(_statement_to_json(statement)),'2026-10-28'))
+        self.app.service.judge.enabled=True
+        self.app.service.judge.client=Mock(configured=True)
+        generator=Mock(configured=True)
+        self.app.service.solution_bank.solution_generator=generator
+        return cookie,csrf,pid,generator
+
+    def test_qoj_oral_uses_preset_reference_and_published_rating(self):
+        cookie,csrf,pid,generator=self.qoj_oral_case()
+        judge=self.app.service.judge
+        judge.client.complete_json.return_value='{"accepted":true,"reason":"通过"}'
+        payload={'problemId':pid,'solution':'按颜色状态动态规划。','requestId':'preset_ref_1'}
+        with patch.object(judge,'judge',wraps=judge.judge) as first:
+            result=self.call('oral',payload,cookie,csrf)
+        self.assertEqual(result.status,200)
+        self.assertTrue(result.json()['accepted'])
+        generator.generate.assert_not_called()
+        self.assertEqual(first.call_args.args[0].rating,1900)
+        self.assertEqual(first.call_args.kwargs['solution_context'],self.app.regionals.store.editorials.content(pid))
+        self.assertEqual(judge.client.complete_json.call_count,2)
+        self.assertTrue(all(c.kwargs['reasoning_effort']=='high' for c in judge.client.complete_json.call_args_list))
+        detail=self.app.regionals.store.detail(1,pid)
+        self.assertFalse(detail['editorial']['fullViewed'])
+        self.assertNotIn('solution_context',result.json())
+
+    def test_qoj_reference_stream_failure_still_runs_oral_judge(self):
+        cookie,csrf,pid,generator=self.qoj_oral_case()
+        generator.generate.side_effect=RuntimeError('model API stream ended before response.completed')
+        self.app.service.judge.client.complete_json.return_value='{"accepted":false,"reason":"请补充状态转移。"}'
+        with patch.dict(self.app.regionals.store.editorials.entries,{},clear=True):
+            result=self.call('oral',{'problemId':pid,'solution':'动态规划。','requestId':'broken_ref_1'},cookie,csrf)
+        self.assertEqual(result.status,200)
+        self.assertEqual(result.json()['verdict'],'ORAL_REVIEW')
+        self.assertEqual(len(self.app.regionals.store.detail(1,pid)['attempts']),1)
+        self.assertEqual(self.app.service.judge.client.complete_json.call_count,1)
+
+    def test_qoj_generated_reference_is_cached_across_requests(self):
+        cookie,csrf,pid,generator=self.qoj_oral_case()
+        from qq_cf_bot.solution_generator import GeneratedSolution
+        generator.generate.return_value=GeneratedSolution('内部参考','状态转移与正确性证明。'*20)
+        self.app.service.judge.client.complete_json.return_value='{"accepted":false,"reason":"请补充证明。"}'
+        with patch.dict(self.app.regionals.store.editorials.entries,{},clear=True):
+            for index in range(2):
+                result=self.call('oral',{'problemId':pid,'solution':'动态规划。','requestId':'cached_ref_'+str(index)},cookie,csrf)
+                self.assertEqual(result.status,200)
+        self.assertEqual(generator.generate.call_count,1)
+        self.assertEqual(len(self.app.service.store.list_solution_references('0QOJ22920')),1)
+        self.assertEqual(self.app.service.store.list_solution_references('0QOJ22921'),[])
+
+    def test_qoj_second_judge_failure_keeps_completed_first_result(self):
+        cookie,csrf,pid,generator=self.qoj_oral_case()
+        self.app.service.judge.client.complete_json.side_effect=[
+            '{"accepted":true,"reason":"通过"}',
+            RuntimeError('model API stream ended before response.completed'),
+        ]
+        result=self.call('oral',{'problemId':pid,'solution':'完整解法。','requestId':'second_failed_1'},cookie,csrf)
+        self.assertEqual(result.status,200)
+        self.assertTrue(result.json()['accepted'])
+        self.assertTrue(self.app.regionals.store.progress(1)[pid]['oral'])
+
+    def test_qoj_judge_failure_preserves_draft_and_allows_retry(self):
+        cookie,csrf,pid,generator=self.qoj_oral_case()
+        self.call('draft',{'problemId':pid,'body':'我的动态规划。','version':0},cookie,csrf)
+        payload={'problemId':pid,'solution':'我的动态规划。','requestId':'judge_retry_1'}
+        client=self.app.service.judge.client
+        client.complete_json.side_effect=RuntimeError('model API stream ended before response.completed')
+        result=self.call('oral',payload,cookie,csrf)
+        self.assertEqual(result.status,503)
+        self.assertEqual(result.json()['error'],'judge_unavailable')
+        detail=self.app.regionals.store.detail(1,pid)
+        self.assertEqual(detail['draft']['body'],'我的动态规划。')
+        self.assertEqual(detail['attempts'],[])
+        client.complete_json.side_effect=None
+        client.complete_json.return_value='{"accepted":false,"reason":"请补充证明。"}'
+        result=self.call('oral',payload,cookie,csrf)
+        self.assertEqual(result.status,200)
+        self.assertEqual(len(self.app.regionals.store.detail(1,pid)['attempts']),1)
+
     def test_qoj_article_extraction_keeps_chinese_and_excludes_navigation(self):
         from qq_cf_bot.regional import RegionalApplication
         page='<nav>Login</nav><article class="uoj-article"><p>给定一个数组。</p><h3>输入格式</h3><p>输入长度。</p><h3>输出格式</h3><p>输出答案。</p></article><footer>广告</footer>'
@@ -307,11 +391,11 @@ class RegionalDifficultyTest(unittest.TestCase):
         self.app.handle_get(public, '/api/regional-catalog')
         self.assertEqual(public.status, 200)
         payload = public.json()
-        self.assertEqual(len(payload['difficulty']), 1283)
+        self.assertEqual(len(payload['difficulty']), 1336)
         self.assertEqual(payload['difficulty'][pid]['rating'], 900)
         self.assertEqual(payload['difficulty'][pid]['accepted_teams'], 320)
         self.assertEqual(payload['years'], list(range(2026, 2017, -1)))
-        self.assertEqual(len(payload['contests']), 108)
+        self.assertEqual(len(payload['contests']), 112)
         self.assertNotIn('icpc-2019-上海', payload['ratingRelease']['unrated_contests'])
         self.assertIn('icpc-2019-上海:A', payload['difficulty'])
         self.assertIn('ccpc-2019-厦门', payload['ratingRelease']['unrated_contests'])

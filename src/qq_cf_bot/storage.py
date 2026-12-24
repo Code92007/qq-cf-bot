@@ -925,6 +925,20 @@ class SentProblemStore:
             ).fetchone()
         return _web_user_row(row)
 
+    def update_web_user_display_name(self, user_id: int, display_name: str, *, leaderboard_id: int) -> bool:
+        with self._connect() as conn:
+            cursor = conn.execute(
+                "update web_users set display_name = ? where id = ?",
+                (display_name, user_id),
+            )
+            if cursor.rowcount == 0:
+                return False
+            conn.execute(
+                "update user_stats set display_name = ? where group_id = ? and user_id = ?",
+                (display_name, str(leaderboard_id), str(user_id)),
+            )
+        return True
+
     def create_web_session(self, token_hash: str, user_id: int, csrf_token: str, expires_at: str) -> None:
         now = datetime.now(timezone.utc).isoformat()
         with self._connect() as conn:

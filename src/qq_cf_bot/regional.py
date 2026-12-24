@@ -16,7 +16,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from .core import ChallengeActor, ChallengeError, _needs_statement_translation
-from .models import CFProblem, CodeSubmission, ProblemStatement
+from .models import CFProblem, CodeSubmission, ProblemStatement, SolutionReference
 from .storage import _statement_from_json, _statement_to_json
 
 LOGGER = logging.getLogger(__name__)
@@ -81,6 +81,8 @@ class RegionalStore:
         self.rating_release = json.loads(ratings_path.read_text(encoding='utf-8'))
         from .regional_editorials import RegionalEditorials
         self.editorials = RegionalEditorials()
+        from .submission_provenance import SubmissionProvenance
+        self.submission_provenance = SubmissionProvenance()
         self.aliases = {}
         for p in self.problems.values():
             for alias in p.get('aliases', []):
@@ -167,6 +169,9 @@ class RegionalStore:
             for r in db.execute('select * from regional_evidence where user_id=? order by coalesce(submitted_at,0)', (user,)):
                 p = result.get(self.aliases.get(r['problem_key']))
                 if p is not None:
+                    if self.submission_provenance.evidence_validation(r):
+                        p['validation'] = True
+                        continue
                     p['attempted'] = True
                     p['code'] |= r['verdict'] == 'AC'
                     p['verdict'] = r['verdict']
@@ -212,6 +217,7 @@ class RegionalStore:
             evidence = [dict(r) for r in db.execute('select * from regional_evidence where user_id=? and problem_key in (' + ','.join('?' for _ in keys) + ') order by coalesce(submitted_at,0) desc limit 30', (user,*keys))] if keys else []
             db.execute('insert into regional_positions values (?,?) on conflict(user_id) do update set problem_id=excluded.problem_id', (user,pid))
             reading = db.execute('select hint_level,full_viewed from regional_editorial_reads where user_id=? and problem_id=?', (user,pid)).fetchone()
+        evidence = [self.submission_provenance.annotate(r) for r in evidence]
         return {'problem': p, 'draft': dict(draft) if draft else {'body':'','version':0}, 'attempts':attempts,'evidence':evidence,
                 'editorial': {**self.editorials.metadata(pid), 'hintLevel': reading['hint_level'] if reading else 0,
                               'fullViewed': bool(reading['full_viewed']) if reading else False}}
@@ -440,20 +446,27 @@ class RegionalApplication:
             actor = ChallengeActor(-3_000_000_000_000-user,-1,user,str(session['display_name']))
             self.service.store.set_active_problem(actor.scope_id,p,statement,[],ranked=False)
             if action=='oral':
+                started = time.monotonic()
+                LOGGER.info('regional oral started user=%s problem=%s rating=%s',user,pid,p.rating)
                 if p.contest_id:
                     outcome = self.service.submit_solution(actor,body,settle=False)
                     accepted,reason=outcome.accepted,outcome.reason
                 else:
                     history=[{'raw_text':r['body'],'accepted':bool(r['accepted']),'reason':r['reason']} for r in self.store.detail(user,pid)['attempts'] if r['kind']=='oral']
-                    context=''
-                    generator=self.service.solution_bank.solution_generator
-                    if generator and generator.configured:
-                        context=generator.generate(p,statement).content
-                    judged=self.service.judge.judge(p,statement,body,solution_context=context,submission_history=history)
+                    context=self.oral_context(pid,p,statement)
+                    try:
+                        judged=self.service.judge.judge(p,statement,body,solution_context=context,submission_history=history)
+                    except Exception as exc:
+                        LOGGER.warning('regional oral judge failed user=%s problem=%s error=%s',user,pid,type(exc).__name__)
+                        raise ChallengeError('judge_unavailable','AI 做法判定服务暂时不可用，草稿已保留，请稍后重试。',503) from exc
                     if judged.accepted and context:
-                        judged=self.service.judge.second_judge(p,statement,body,judged,solution_context=context,submission_history=history)
+                        try:
+                            judged=self.service.judge.second_judge(p,statement,body,judged,solution_context=context,submission_history=history)
+                        except Exception as exc:
+                            LOGGER.warning('regional second judge failed problem=%s, keeping first result: %s',pid,type(exc).__name__)
                     accepted,reason=judged.accepted,judged.reason
                 v='ORAL_ACCEPTED' if accepted else 'ORAL_REVIEW'
+                LOGGER.info('regional oral completed user=%s problem=%s verdict=%s elapsed=%.1fs',user,pid,v,time.monotonic()-started)
             else:
                 if not p.contest_id:
                     raise ValueError('此题请前往原平台提交代码，再同步或导入记录。')
@@ -467,11 +480,38 @@ class RegionalApplication:
             return {'accepted':accepted,'verdict':v,'reason':reason}
         raise ChallengeError('not_found','没有这个区域赛操作。',404)
 
+    def oral_context(self,pid,problem,statement):
+        limit=self.service.config.judge_solution_context_max_chars
+        if pid in self.store.editorials.entries:
+            try:
+                return self.store.editorials.content(pid)[:limit]
+            except (OSError,ValueError) as exc:
+                LOGGER.warning('regional reference unavailable problem=%s error=%s',pid,type(exc).__name__)
+        bank=self.service.solution_bank
+        cached=self.service.store.list_solution_references(problem.cf_id)
+        if cached:
+            return bank.context_for_prompt(cached,limit)
+        generator=bank.solution_generator
+        if generator and generator.configured:
+            try:
+                generated=generator.generate(problem,statement)
+                self.service.store.add_solution_references([SolutionReference(
+                    cf_id=problem.cf_id,source='llm_generated',title=generated.title,
+                    author='LLM',url=statement.source_url,content=generated.content,
+                    content_hash=hashlib.sha256(generated.content.encode('utf-8')).hexdigest(),
+                    fetched_at=now(),
+                )])
+                return generated.content[:limit]
+            except Exception as exc:
+                LOGGER.warning('regional reference generation failed problem=%s, judging from statement: %s',pid,type(exc).__name__)
+        return ''
+
     def prepare(self,pid):
         item=self.store.problem(pid)
         cf_id=item.get('cf_contest_id')
+        rating=self.store.rating_release['problems'].get(pid,{}).get('rating',0)
         index = item['index'] if cf_id else ('QOJ' + str(item['qoj_id']) if item.get('qoj_id') else 'REGIONAL:' + pid)
-        p=CFProblem(int(cf_id or 0),index,item['name'],0,(),bool(cf_id))
+        p=CFProblem(int(cf_id or 0),index,item['name'],rating,(),bool(cf_id))
         cached=self.store.cached_statement(pid)
         if cached:
             return p,cached

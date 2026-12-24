@@ -1,0 +1,40 @@
+{
+  "validated_at": "2026-11-14",
+  "checks": {
+    "D": {
+      "passed": true,
+      "cases": 3600
+    },
+    "E": {
+      "passed": true,
+      "point_sets": 805,
+      "queries": 97405
+    },
+    "I": {
+      "passed": true,
+      "cases": 1000
+    },
+    "K": {
+      "passed": true,
+      "cases": 800
+    },
+    "M": {
+      "passed": true,
+      "cases": 600
+    }
+  },
+  "content_sha256": {
+    "icpc-chengdu-D.md": "f9a6c174b850b59434d27ef5f10a4cd13f5c804a738af4ba094b0bdedf7e0bf6",
+    "icpc-chengdu-E.md": "66b4a01f42111a5a255a1a041b80f1247495fb1de8d3017a17f231c0f85198cb",
+    "icpc-chengdu-I.md": "38fe278f3e0f00de74518549dbeb9b93450f5705cf5ffdaf79e9eb69a092d934",
+    "icpc-chengdu-K.md": "1b7d1bb6b046d678e32163cc04ab946dafd7793b248a168d7d7ccdcf1a4a8228",
+    "icpc-chengdu-M.md": "641fd13f30540306fb4e51c2c568ad3c475b1fb53c8de509c6acdec46db44d51"
+  },
+  "source_sha256": {
+    "D": "69c1a6cec6b8de3fbc58535235a41476e0f33e84e0e8c1dcfe402bd5bf2dc7f9",
+    "E": "692932f3dabf9951699d9e6a745eda8fff17d7a99a0d0908b0de1bedbd14c970",
+    "I": "4ec71286eedde588c3d82f1d406e3b3e4f50ffd93e9e9fb84b3366a0076ccf0a",
+    "K": "505066526251a80f04229dca9ab0afe5ca82f27485d8d65669d1cd3cd47fc7ff",
+    "M": "b05f4f5ad11e94fceefb84babdf8065ee3f456639c86e9205a702ca64bbbada6"
+  }
+}

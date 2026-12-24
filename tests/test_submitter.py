@@ -15,10 +15,47 @@ from qq_cf_bot.submitter import (
     _extract_submission_ids,
     _friendly_cf_error,
     _parse_forms,
+    _result_from_submission,
 )
 
 
 class SubmitterTest(unittest.TestCase):
+    def test_gym_submit_uses_gym_form_and_problem_index(self):
+        judge = CodeforcesRemoteJudge("solver", "secret", "solver")
+        judge._ensure_logged_in = lambda: None
+        calls = []
+
+        def fake_get(path):
+            calls.append(path)
+            return '''<form action="/gym/105789/submit">
+                <select name="programTypeId"><option value="89">GNU G++20</option></select>
+                <textarea name="source"></textarea></form>'''
+
+        def fake_post(path, fields, referer):
+            calls.append((path, fields, referer))
+            return "Submitted"
+
+        judge._get = fake_get
+        judge._post = fake_post
+        judge._submit(
+            CFProblem(105789, "A", "Ananna", 0, is_gym=True),
+            CodeSubmission("cpp", "int main() { return 0; }"),
+        )
+
+        self.assertEqual(calls[0], "/gym/105789/submit")
+        self.assertEqual(calls[1][0], "/gym/105789/submit")
+        self.assertEqual(calls[1][1]["submittedProblemIndex"], "A")
+        self.assertEqual(calls[1][1]["programTypeId"], "89")
+        self.assertEqual(calls[1][2], "/gym/105789/submit")
+
+    def test_gym_verdict_links_to_gym_submission(self):
+        result = _result_from_submission({
+            "id": 12345, "contestId": 105789, "verdict": "OK",
+            "problem": {"contestId": 105789, "index": "A"},
+        })
+        self.assertTrue(result.accepted)
+        self.assertEqual(result.url, "https://codeforces.com/gym/105789/submission/12345")
+
     def test_choose_cpp_language_id_from_form(self):
         forms = _parse_forms(
             """

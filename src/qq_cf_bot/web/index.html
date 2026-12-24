@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>CF Bot</title>
-  <link rel="stylesheet" href="/styles.css?v=iceberg-1">
-  <script src="/app.js?v=unfinished-1" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261221-select-anchor">
+<script src="/app.js?v=classics-1" defer></script>
 </head>
 <body>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
@@ -16,6 +16,7 @@
       <span class="brand-mark">CF</span>
       <h1>CF Bot</h1>
       <p>每日训练场</p>
+      <a href="/classics" class="auth-atlas-link">从经典问题开始刷题 ↗</a><br>
       <a href="/iceberg" class="auth-atlas-link">先逛逛算法竞赛冰山 ↗</a>
     </header>
 
@@ -47,10 +48,11 @@
         <strong>CF Bot</strong>
       </a>
       <div class="topbar-actions">
-        <div class="user-chip">
+        <button id="renameBtn" class="user-chip quiet" type="button" aria-label="修改显示名" aria-haspopup="dialog">
           <span id="userInitial" class="avatar">U</span>
           <span id="displayName">User</span>
-        </div>
+          <span class="rename-label">改名</span>
+        </button>
         <button id="logoutBtn" class="quiet" type="button">退出</button>
       </div>
     </header>
@@ -68,7 +70,10 @@
               <a class="training-mode-tab" href="/pool">口胡池</a>
               <a class="training-mode-tab" href="/unfinished">续题池</a>
               <a class="training-mode-tab" href="/lists">个人题单</a>
+              <a class="training-mode-tab" href="/factory">口胡加工厂</a>
+              <a class="training-mode-tab" href="/rankings">全站统计</a>
               <a class="training-mode-tab" href="/iceberg">算法冰山</a>
+              <a class="training-mode-tab" href="/classics">经典问题</a>
             </div>
           </div>
           <form id="newChallengeForm" class="range-form">
@@ -287,6 +292,26 @@ int main() {
     </section>
   </dialog>
 
+  <dialog id="renameDialog" class="specific-dialog" aria-labelledby="renameTitle">
+    <header class="specific-header">
+      <h2 id="renameTitle">修改显示名</h2>
+      <form method="dialog">
+        <button class="dialog-close" type="submit" aria-label="关闭" title="关闭">&times;</button>
+      </form>
+    </header>
+    <form id="renameForm" class="specific-problem-form">
+      <label for="newDisplayName">新显示名
+        <input id="newDisplayName" name="displayName" autocomplete="nickname" maxlength="32" required aria-describedby="renameHelp">
+      </label>
+      <p id="renameHelp" class="practice-note">1–32 个字符，用于页面和榜单展示。登录用户名：<strong id="renameUsername"></strong>。</p>
+      <p id="renameError" class="form-error hidden" role="alert"></p>
+      <div class="dialog-actions">
+        <button id="cancelRenameBtn" class="quiet" type="button">取消</button>
+        <button id="saveRenameBtn" class="primary" type="submit">保存</button>
+      </div>
+    </form>
+  </dialog>
+
   <dialog id="specificProblemDialog" class="specific-dialog">
     <header class="specific-header">
       <div>
@@ -299,9 +324,10 @@ int main() {
     </header>
     <form id="specificProblemForm" class="specific-problem-form">
       <label for="specificProblemId">
-        <span>Codeforces 题号</span>
-        <input id="specificProblemId" name="problemId" maxlength="200" autocomplete="off" placeholder="1704F 或 Codeforces 题目链接" required>
+        <span>Codeforces / Gym 题号</span>
+        <input id="specificProblemId" name="problemId" maxlength="200" autocomplete="off" placeholder="1704F、105789A 或题目链接" required aria-describedby="specificProblemHelp">
       </label>
+      <p id="specificProblemHelp" class="practice-note">支持 Gym，例如 105789A（Gym 105789 的 A 题），也可粘贴题目链接。</p>
       <p class="practice-note">专项练习 · 不计入 Rating 和通过数，保留练习历史</p>
       <div class="dialog-actions">
         <button id="cancelSpecificProblemBtn" class="quiet" type="button">取消</button>

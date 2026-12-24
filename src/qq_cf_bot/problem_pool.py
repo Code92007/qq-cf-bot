@@ -188,9 +188,11 @@ class ProblemPool:
                 join pool_problems p on p.id=r.problem_id where r.user_id=? and r.training_cf_id!=''""", (user,)):
             if "codeforces:" + row[1] in accepted:
                 accepted[row[0]] = accepted["codeforces:" + row[1]]
-        for row in db.execute("select problem_key,submitted_at from regional_evidence where user_id=? and verdict='AC'", (user,)):
-            at = datetime.fromtimestamp(row[1], timezone.utc).isoformat() if row[1] else ""
-            accepted[row[0]] = ("平台 AC", at)
+        for row in db.execute("select * from regional_evidence where user_id=? and verdict='AC'", (user,)):
+            if self.web.regionals.store.submission_provenance.evidence_validation(row):
+                continue
+            at = datetime.fromtimestamp(row['submitted_at'], timezone.utc).isoformat() if row['submitted_at'] else ""
+            accepted[row['problem_key']] = ("平台 AC", at)
         regional = self.web.regionals.store
         completed = {regional.aliases[key] for key in accepted if key in regional.aliases}
         for row in db.execute("select problem_id,created_at from regional_attempts where user_id=? and accepted=1", (user,)):

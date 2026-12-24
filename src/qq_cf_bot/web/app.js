@@ -48,6 +48,9 @@ function bindEvents() {
   el("loginForm").addEventListener("submit", submitLogin);
   el("registerForm").addEventListener("submit", submitRegister);
   el("logoutBtn").addEventListener("click", logout);
+  el("renameBtn").addEventListener("click", openRename);
+  el("renameForm").addEventListener("submit", saveDisplayName);
+  el("cancelRenameBtn").addEventListener("click", () => el("renameDialog").close());
   el("newChallengeForm").addEventListener("submit", newChallenge);
   el("singleSettingsBtn").addEventListener("click", openTrainingSettings);
   el("contestSettingsBtn").addEventListener("click", openTrainingSettings);
@@ -171,14 +174,23 @@ function showAuth() {
   clearInterval(state.forceGiveupTimer);
   if (el("acRecordsDialog").open) el("acRecordsDialog").close();
   if (el("specificProblemDialog").open) el("specificProblemDialog").close();
+  if (el("renameDialog").open) el("renameDialog").close();
   closeTrainingSettings();
   el("appView").classList.add("hidden");
   el("authView").classList.remove("hidden");
 }
 
 function showApp(data) {
+  if (new URLSearchParams(location.search).get("next") === "classics") {
+    location.replace("/classics");
+    return;
+  }
   if (new URLSearchParams(location.search).get("next") === "unfinished") {
     location.replace("/unfinished");
+    return;
+  }
+  if (new URLSearchParams(location.search).get("next") === "factory") {
+    location.replace("/factory");
     return;
   }
   if (new URLSearchParams(location.search).get("next") === "iceberg") {
@@ -266,6 +278,43 @@ async function logout() {
   try { await api("/api/auth/logout", { method: "POST", body: {} }); }
   catch (_) { /* A local logout still clears the UI. */ }
   finally { setBusy(false); showAuth(); }
+}
+
+function openRename() {
+  if (!state.data || state.busy) return;
+  el("newDisplayName").value = state.data.user.displayName;
+  el("renameUsername").textContent = state.data.user.username;
+  el("renameError").classList.add("hidden");
+  el("renameDialog").showModal();
+  el("newDisplayName").select();
+}
+
+async function saveDisplayName(event) {
+  event.preventDefault();
+  if (state.busy) return;
+  el("renameError").classList.add("hidden");
+  el("saveRenameBtn").disabled = true;
+  el("saveRenameBtn").textContent = "正在保存…";
+  setBusy(true, "正在保存显示名");
+  try {
+    saveCurrentDraft();
+    const result = await api("/api/account/display-name", {
+      method: "POST", body: { displayName: el("newDisplayName").value }
+    });
+    el("renameDialog").close();
+    applyState(result.state);
+    showToast("显示名已更新。");
+  } catch (error) {
+    if (error.status === 401) { showAuth(); showToast(error.message, true); }
+    else {
+      el("renameError").textContent = error.message;
+      el("renameError").classList.remove("hidden");
+    }
+  } finally {
+    el("saveRenameBtn").disabled = false;
+    el("saveRenameBtn").textContent = "保存";
+    setBusy(false);
+  }
 }
 
 async function newChallenge(event) {

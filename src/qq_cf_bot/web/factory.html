@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>口胡加工厂 · CF Bot</title>
+  <link rel="stylesheet" href="/styles.css?v=20261221-select-anchor"><link rel="stylesheet" href="/factory.css?v=1">
+  <link rel="stylesheet" href="/factory-document.css?v=1"><link rel="stylesheet" href="/vendor/katex/katex.min.css">
+  <script src="/vendor/katex/katex.min.js" defer></script><script src="/vendor/katex/auto-render.min.js" defer></script>
+  <script src="/factory.js?v=1" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark small">CF</span><strong>CF Bot</strong></a>
+    <nav class="factory-nav" aria-label="网站导航"><a href="/">单题 / VP</a><a href="/regionals">区域赛墙</a><a href="/pool">口胡池</a><a href="/unfinished">续题池</a><a href="/lists">个人题单</a><a href="/factory" aria-current="page">口胡加工厂</a><a href="/rankings">全站统计</a><a href="/iceberg">算法冰山</a><a href="/classics">经典问题</a></nav><span id="userName" class="factory-user"></span>
+  </header>
+  <main class="factory-main">
+    <section class="factory-heading"><div><p class="eyebrow">FROM YOUR IDEAS, IN YOUR WORDS</p><h1>口胡加工厂<span class="heading-dot">.</span></h1><p>把做法写成题解，也写出你的风格。</p></div><span class="factory-badge">题面 → 思路 → Markdown</span></section>
+    <p id="notice" class="factory-notice" role="status" aria-live="polite"></p>
+    <section id="loginRequired" class="factory-login" hidden><h2>登录后，开始加工你的题解</h2><p>个人 Skill、素材和历史题解会保存在你的账号中。</p><a class="primary factory-link-button" href="/?next=factory">前往登录</a></section>
+    <div id="factoryApp" hidden>
+      <nav class="factory-tabs" aria-label="加工厂视图"><button type="button" data-tab="workbench" aria-current="page">生成题解</button><button type="button" data-tab="skills">我的 Skill</button><button type="button" data-tab="history">历史题解 <span id="historyCount">0</span></button></nav>
+      <section id="jobBanner" class="factory-job" hidden aria-live="polite"><span class="job-dot"></span><span id="jobMessage"></span><button id="viewJobResult" type="button" class="quiet" hidden>查看结果</button></section>
+      <section id="workbenchPanel" class="factory-workbench">
+        <form id="generateForm" class="factory-panel factory-input">
+          <div class="factory-section-label"><span>01</span><h2>投入题目</h2></div>
+          <label>题解标题 <span class="field-optional">选填</span><input id="problemTitle" maxlength="120" placeholder="例如：从一个观察到线性做法"></label>
+          <label>题目描述<textarea id="statement" rows="9" maxlength="60000" placeholder="粘贴完整题面，包含数据范围、输入输出与样例。也可以在这里粘贴题面截图。"></textarea></label>
+          <label id="imageDrop" class="factory-image-drop" tabindex="0">＋ 添加或拖入题面图片 <small>支持截图粘贴 · 最多 4 张</small><input id="imageFiles" type="file" accept="image/png,image/jpeg,image/webp" multiple class="sr-only"></label>
+          <div id="imageList" class="factory-images"></div>
+          <details class="factory-reference"><summary>补充我的思路 / 参考代码</summary><textarea id="reference" rows="6" maxlength="60000" placeholder="已有做法、口胡草稿或参考代码，可帮助生成更贴合你思路的题解。" aria-label="参考思路或代码"></textarea></details>
+          <label>写作 Skill<select id="skillSelect"><option value="default">通用题解风格</option></select></label>
+          <p id="skillHint" class="factory-help">先用通用风格试一篇，或在「我的 Skill」中提炼自己的风格。</p>
+          <label>补充要求 <span class="field-optional">选填</span><textarea id="requirements" rows="2" maxlength="5000" placeholder="例如：偏口语化，重点解释为什么能这样贪心。"></textarea></label>
+          <div class="factory-generate-footer"><span>结果自动加入历史题解</span><button id="generateBtn" class="primary" type="submit">生成题解 ↗</button></div>
+        </form>
+        <section class="factory-panel factory-output">
+          <div class="factory-output-head"><div class="factory-section-label"><span>02</span><h2>打磨与带走</h2></div><span id="saveStatus" role="status"></span></div>
+          <div class="factory-output-toolbar"><div class="factory-view-switch" role="group" aria-label="题解显示方式"><button type="button" data-view="preview" class="selected" aria-pressed="true">预览</button><button type="button" data-view="source" aria-pressed="false">Markdown</button><button type="button" data-view="split" aria-pressed="false">对照</button></div><button id="saveDocument" class="quiet" type="button" disabled>保存修改</button></div>
+          <label class="factory-document-title"><span class="sr-only">历史题解标题</span><input id="documentTitle" maxlength="120" placeholder="生成后可以修改题解标题" disabled></label>
+          <div id="outputEmpty" class="factory-output-empty"><div class="factory-paper-icon" aria-hidden="true">#<span>_</span></div><h3>让一个想法，成为一篇题解。</h3><p>在左侧粘贴题面，选好风格。<br>生成后可以在这里预览、修改和导出。</p></div>
+          <div id="outputContent" class="factory-output-content" data-view="preview" hidden><textarea id="markdownSource" spellcheck="false" maxlength="120000" aria-label="题解 Markdown 源码"></textarea><article id="markdownPreview" class="factory-document" aria-label="题解预览"></article></div>
+          <footer class="factory-export"><span id="wordCount">MARKDOWN STUDIO</span><div><button id="copyMarkdown" type="button" class="quiet" disabled>复制</button><button id="downloadMarkdown" type="button" class="quiet" disabled>.md</button><button id="downloadImage" type="button" class="quiet" disabled>图片 ↓</button><button id="downloadPdf" type="button" class="quiet" disabled>PDF ↓</button></div></footer>
+        </section>
+      </section>
+      <section id="skillsPanel" class="factory-skills" hidden>
+        <aside class="factory-panel factory-skill-list"><div class="factory-list-head"><h2>我的风格</h2><button id="newProfile" class="quiet" type="button">＋ 新建</button></div><div id="profileList"></div><p class="factory-help">用几篇自己写过的题解和代码，提炼一套可以反复使用的写作 Skill。</p></aside>
+        <form id="profileForm" class="factory-panel factory-profile-form"><div class="factory-section-label"><span>STYLE</span><h2>把你的习惯，变成 Skill</h2></div>
+          <label>风格名称<input id="profileName" maxlength="60" required placeholder="例如：我的简洁口胡风格"></label>
+          <div class="factory-sample-grid"><label>历史题解素材<textarea id="editorialSamples" rows="11" maxlength="60000" placeholder="可以连续粘贴多篇自己的题解，用空行或 --- 分隔。"></textarea><input id="editorialFiles" type="file" accept=".md,.txt,.markdown" multiple><span class="factory-help">也可一次导入多个 Markdown / 文本文件。</span></label><label>历史代码素材<textarea id="codeSamples" rows="11" maxlength="60000" spellcheck="false" placeholder="粘贴几份自己的代码，提炼命名、缩进、注释、宏和模板习惯。"></textarea><input id="codeFiles" type="file" accept=".cpp,.cc,.c,.h,.py,.java,.rs,.go,.txt,.md" multiple><span class="factory-help">仅有题解或代码也可以提炼。</span></label></div>
+          <div class="factory-profile-actions"><button id="deleteProfile" type="button" class="danger-quiet" hidden>删除风格</button><button id="extractSkill" type="button" class="primary">从素材提炼 Skill</button></div>
+          <label>Skill <span class="field-optional">可以直接修改，也可以粘贴现成的 Skill</span><textarea id="skillText" rows="15" maxlength="20000" placeholder="生成的写作与代码风格规则会出现在这里。"></textarea></label>
+          <div class="factory-profile-actions"><span id="profileStatus" role="status"></span><button class="primary" type="submit">保存风格</button><button id="useProfile" type="button" class="quiet">使用这个 Skill ↗</button></div>
+        </form>
+      </section>
+      <section id="historyPanel" class="factory-panel factory-history" hidden><div class="factory-history-head"><div><h2>历史题解</h2><p class="factory-help">每一次生成都留在这里。重新打开，继续打磨。</p></div><label class="sr-only" for="historySearch">搜索历史题解</label><input id="historySearch" type="search" placeholder="搜索题解标题…"></div><div id="historyList"></div><p id="historyEmpty" class="factory-output-empty">还没有生成记录，去写下第一篇题解吧。</p></section>
+    </div>
+  </main>
+</body>
+</html>

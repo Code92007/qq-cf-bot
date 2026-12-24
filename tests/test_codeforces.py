@@ -127,6 +127,37 @@ class CodeforcesClientTest(unittest.TestCase):
             timeout_seconds=20,
         )
 
+    def test_resolve_gym_problem_without_global_problemset(self):
+        page = '''<table class="problems"><tbody>
+            <tr><td><a href="/gym/105789/problem/A">A</a></td>
+                <td><a href="/gym/105789/problem/A">Warmup &amp; More</a></td></tr>
+            <tr><td><a href="/gym/105789/problem/B">B</a></td>
+                <td><a href="/gym/105789/problem/B">Finale</a></td></tr>
+            </tbody></table>'''
+        with tempfile.TemporaryDirectory() as tmp:
+            client = CodeforcesClient(Path(tmp) / "problemset.json")
+            with (
+                patch.object(client, "fetch_problems", side_effect=RuntimeError("catalog unavailable")) as catalog,
+                patch("qq_cf_bot.codeforces._fetch_json_from_codeforces_variants") as api,
+                patch("qq_cf_bot.codeforces.fetch_codeforces_html", return_value=page) as fetch,
+            ):
+                problem = client.resolve_problem(105789, "a")
+
+        self.assertEqual(problem, CFProblem(105789, "A", "Warmup & More", 0, is_gym=True))
+        self.assertEqual(problem.cf_url, "https://codeforces.com/gym/105789/problem/A")
+        catalog.assert_not_called()
+        api.assert_not_called()
+        self.assertEqual(fetch.call_args.args[0], "https://codeforces.com/gym/105789")
+        self.assertEqual(fetch.call_args.kwargs["base_urls"], client.base_urls)
+        self.assertTrue(fetch.call_args.kwargs["validate"](page))
+
+    def test_resolve_gym_problem_rejects_missing_index(self):
+        page = '<table class="problems"><tr><td><a href="/gym/105789/problem/A">Warmup</a></td></tr></table>'
+        with tempfile.TemporaryDirectory() as tmp:
+            client = CodeforcesClient(Path(tmp) / "problemset.json")
+            with patch("qq_cf_bot.codeforces.fetch_codeforces_html", return_value=page):
+                self.assertIsNone(client.resolve_problem(105789, "Z"))
+
     def test_fetch_gym_contest_keeps_unrated_problems(self):
         payload = {
             "status": "OK",

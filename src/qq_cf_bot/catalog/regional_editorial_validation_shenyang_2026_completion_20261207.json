@@ -1,0 +1,48 @@
+{
+  "contest_id": "icpc-2026-沈阳",
+  "generated_at": "2026-12-08T03:33:05.529849+00:00",
+  "official": false,
+  "online_judge": false,
+  "checks": {
+    "K": {
+      "problem": "icpc-2026-沈阳:K",
+      "passed": true,
+      "compiled": true,
+      "official_samples": 1,
+      "independent_queries": 18842,
+      "exhaustive_four_bit_queries": 524288,
+      "source_sha256": "51b36d1f1e6b4dba0abf9c45bc8552ac7d2802d723089a86c2206bbfa2867996",
+      "structural_oracle": {
+        "exhaustive_four_row_column_families": 16384,
+        "random_column_families": 500000
+      },
+      "stress": [
+        {
+          "name": "layers-60",
+          "n": 200000,
+          "m": 60,
+          "q": 200000,
+          "expected_matches": true,
+          "linux_gcc_o2_seconds": 1.84,
+          "peak_kib": 300544
+        },
+        {
+          "name": "layers-30",
+          "n": 200000,
+          "m": 60,
+          "q": 200000,
+          "expected_matches": true,
+          "linux_gcc_o2_seconds": 1.29,
+          "peak_kib": 300544
+        }
+      ],
+      "method": "offline_validation",
+      "summary_zh": "本版通过 C++17 编译、原题样例、18,842 个独立排名枚举询问和四位全集的 524,288 个询问。两组 20 万个元素、20 万次询问的 60 位压力测试均符合预期，Linux GCC -O2 用时 1.84 秒和 1.29 秒。",
+      "status": "solved",
+      "sha256": "51b36d1f1e6b4dba0abf9c45bc8552ac7d2802d723089a86c2206bbfa2867996"
+    }
+  },
+  "content_sha256": {
+    "icpc-shenyang-K.md": "0b0a08b13d119f781f8c72e090d74c701eb96d90ff712699b6367a62e3b64515"
+  }
+}

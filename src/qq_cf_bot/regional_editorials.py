@@ -58,6 +58,8 @@ class RegionalEditorials:
             lines += ['', f"来源：[{source['title']}]({source['url']}) · {source['author']}", '',
                       f"{location}；版本：{entry['revision']}。", '',
                       entry['validation']]
+            if source.get('note'):
+                lines += ['', source['note']]
             if source.get('repository_url'):
                 lines += ['', f"[出题方公开数据、标程与题解]({source['repository_url']})"]
         return '\n'.join(lines).rstrip() + '\n'

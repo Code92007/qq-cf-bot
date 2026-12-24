@@ -1,0 +1,145 @@
+{
+  "validated_at": "2026-11-14",
+  "account": "Yzm007",
+  "language": "C++17",
+  "minimum_submit_interval_seconds": 90,
+  "contests": {
+    "icpc-2026-武汉": {
+      "A": {
+        "problem_id": 23656,
+        "submission_id": 3458830,
+        "url": "https://qoj.ac/submission/3458830",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 3,
+        "submitted_at": "2026-11-14T21:53:43+08:00",
+        "source_sha256": "dcaf5eae6c9ae4970a1d58377fd4b8af8d6d9b58e45284d3f5e09f1997bf59ef"
+      },
+      "B": {
+        "problem_id": 23657,
+        "submission_id": 3459021,
+        "url": "https://qoj.ac/submission/3459021",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 100,
+        "submitted_at": "2026-11-14T22:16:19+08:00",
+        "source_sha256": "ef1b6425ac8471f6c58623549d407cb9dc8aa4adfb525e0a9d2db87474a9127c"
+      },
+      "D": {
+        "problem_id": 23659,
+        "submission_id": 3458844,
+        "url": "https://qoj.ac/submission/3458844",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 73,
+        "submitted_at": "2026-11-14T21:55:31+08:00",
+        "source_sha256": "47fad566cbbdbea8e4059e2fc7e6c1af3ca2396f7be9ada6ee5630cca8517c4c"
+      },
+      "K": {
+        "problem_id": 23666,
+        "submission_id": 3458863,
+        "url": "https://qoj.ac/submission/3458863",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 25,
+        "submitted_at": "2026-11-14T21:58:02+08:00",
+        "source_sha256": "e0fb89ece4668e521b03371cfa903b21fb3cf7460b102b1aed34555c55797ccd"
+      }
+    },
+    "icpc-2026-成都": {
+      "D": {
+        "problem_id": 23595,
+        "submission_id": 3458883,
+        "url": "https://qoj.ac/submission/3458883",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 27,
+        "submitted_at": "2026-11-14T22:01:10+08:00",
+        "source_sha256": "69c1a6cec6b8de3fbc58535235a41476e0f33e84e0e8c1dcfe402bd5bf2dc7f9"
+      },
+      "E": {
+        "problem_id": 23596,
+        "submission_id": 3459065,
+        "url": "https://qoj.ac/submission/3459065",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 51,
+        "submitted_at": "2026-11-14T22:21:37+08:00",
+        "source_sha256": "692932f3dabf9951699d9e6a745eda8fff17d7a99a0d0908b0de1bedbd14c970"
+      },
+      "I": {
+        "problem_id": 23600,
+        "submission_id": 3459053,
+        "url": "https://qoj.ac/submission/3459053",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 76,
+        "submitted_at": "2026-11-14T22:20:05+08:00",
+        "source_sha256": "4ec71286eedde588c3d82f1d406e3b3e4f50ffd93e9e9fb84b3366a0076ccf0a"
+      },
+      "K": {
+        "problem_id": 23602,
+        "submission_id": 3458906,
+        "url": "https://qoj.ac/submission/3458906",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 10,
+        "submitted_at": "2026-11-14T22:03:42+08:00",
+        "source_sha256": "505066526251a80f04229dca9ab0afe5ca82f27485d8d65669d1cd3cd47fc7ff"
+      },
+      "M": {
+        "problem_id": 23604,
+        "submission_id": 3458926,
+        "url": "https://qoj.ac/submission/3458926",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 81,
+        "submitted_at": "2026-11-14T22:05:37+08:00",
+        "source_sha256": "b05f4f5ad11e94fceefb84babdf8065ee3f456639c86e9205a702ca64bbbada6"
+      }
+    },
+    "icpc-2026-西安": {
+      "C": {
+        "problem_id": 20053,
+        "submission_id": 3458947,
+        "url": "https://qoj.ac/submission/3458947",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 58,
+        "submitted_at": "2026-11-14T22:08:00+08:00",
+        "source_sha256": "d4d0b46c39ceef0435f81fe0c5efa832ec207cdf436be49b6d2ede2300bcf079"
+      },
+      "H": {
+        "problem_id": 20058,
+        "submission_id": 3458964,
+        "url": "https://qoj.ac/submission/3458964",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 127,
+        "submitted_at": "2026-11-14T22:09:46+08:00",
+        "source_sha256": "e13ece833edf5f30b5784ddd28cc620e3642f7908d96250593ed55fb5c501b55"
+      },
+      "J": {
+        "problem_id": 20060,
+        "submission_id": 3458977,
+        "url": "https://qoj.ac/submission/3458977",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 27,
+        "submitted_at": "2026-11-14T22:11:36+08:00",
+        "source_sha256": "f7ecc2bade87de79d752f5c4ff1cb3d8ee69462a7b224663984b4fa17f519cc3"
+      },
+      "M": {
+        "problem_id": 20063,
+        "submission_id": 3459005,
+        "url": "https://qoj.ac/submission/3459005",
+        "verdict": "AC",
+        "language": "C++17",
+        "time_ms": 4,
+        "submitted_at": "2026-11-14T22:14:34+08:00",
+        "source_sha256": "e029baab35797a3374701d1ad8fb69042649fb6cb8797f7ebbfdfa3f2a805f14"
+      }
+    }
+  },
+  "observed_minimum_submit_interval_seconds": 92.0
+}

@@ -13,6 +13,36 @@ from qq_cf_bot.vjudge_submitter import (
 
 
 class VJudgeSubmitterTest(unittest.TestCase):
+    def test_gym_judge_loads_and_submits_to_gym_origin(self):
+        judge = VJudgeRemoteJudge(username="solver", password="secret", poll_interval_seconds=0)
+        judge._ensure_logged_in = lambda: None
+        calls = []
+
+        def fake_get(path):
+            calls.append(path)
+            payload = {"languages": {"89": "GNU G++20"}, "submitMethods": [True]}
+            return f"<textarea>{json.dumps(payload)}</textarea>"
+
+        def fake_post(path, fields, referer):
+            calls.append((path, fields, referer))
+            if path.startswith("/problem/submit/"):
+                return '{"runId":12345}'
+            return '{"runId":12345,"processing":false,"status":"Accepted","statusCanonical":"AC"}'
+
+        judge._get = fake_get
+        judge._post = fake_post
+        result = judge.judge(
+            CFProblem(105789, "A", "Ananna", 0, is_gym=True),
+            CodeSubmission("cpp", "int main() { return 0; }"),
+        )
+
+        self.assertTrue(result.accepted)
+        self.assertEqual(calls[0], "/problem/Gym-105789A")
+        self.assertEqual(calls[1][0], "/problem/submit/Gym-105789A")
+        self.assertEqual(calls[1][1]["language"], "89")
+        self.assertEqual(calls[1][2], "/problem/Gym-105789A")
+        self.assertEqual(calls[2][0], "/solution/data/12345")
+
     def test_extracts_submit_context_from_problem_page(self):
         payload = {
             "problemId": 1,

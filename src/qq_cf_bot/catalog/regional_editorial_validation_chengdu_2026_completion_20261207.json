@@ -1,0 +1,128 @@
+{
+  "contest_id": "icpc-2026-成都",
+  "generated_at": "2026-12-08T03:33:05.515984+00:00",
+  "official": false,
+  "online_judge": false,
+  "checks": {
+    "B": {
+      "problem": "icpc-2026-成都:B",
+      "passed": true,
+      "particle_simulation_queries": 53165,
+      "official_sample_queries": 4,
+      "stress": [
+        {
+          "n": 2,
+          "q": 100000,
+          "seconds": 0.126,
+          "all_answers_checked": true
+        },
+        {
+          "n": 1000000000,
+          "q": 100000,
+          "seconds": 0.132,
+          "all_answers_checked": false
+        }
+      ],
+      "source_sha256": "f3cd41d4327c03a71af3d57a47d25d9cf1cbf67a05ca3c73c94f186d9c32a00c",
+      "scope": "Direct reflection/splitting state simulation, including every grid cell; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "f3cd41d4327c03a71af3d57a47d25d9cf1cbf67a05ca3c73c94f186d9c32a00c"
+    },
+    "F": {
+      "problem": "icpc-2026-成都:F",
+      "passed": true,
+      "direct_substring_cases": 1010,
+      "alphabet_permutation_exhaustion_strings": 30,
+      "official_samples": 3,
+      "stress": [
+        {
+          "case": "constant",
+          "n": 100000,
+          "seconds": 0.53,
+          "all_answers_checked": true
+        },
+        {
+          "case": "alternating",
+          "n": 100000,
+          "seconds": 0.531,
+          "all_answers_checked": true
+        },
+        {
+          "case": "random",
+          "n": 100000,
+          "seconds": 0.465,
+          "all_answers_checked": false
+        }
+      ],
+      "source_sha256": "96a527df59a6ef10856a31803cb22728dfc01454a92a28643c991fb6d0d4209d",
+      "scope": "Direct distinct-substring dictionaries and independent combinatorial counts; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "96a527df59a6ef10856a31803cb22728dfc01454a92a28643c991fb6d0d4209d"
+    },
+    "J": {
+      "problem": "icpc-2026-成都:J",
+      "passed": true,
+      "independent_partition_cases": 5000,
+      "official_samples": 2,
+      "stress": [
+        {
+          "case": "one-team",
+          "n": 300000,
+          "seconds": 0.169,
+          "result": 22500000000,
+          "known_exact_result": 22500000000
+        },
+        {
+          "case": "singletons",
+          "n": 300000,
+          "seconds": 1.319,
+          "result": 11250000000,
+          "known_exact_result": 11250000000
+        },
+        {
+          "case": "mixed",
+          "n": 300000,
+          "seconds": 0.298,
+          "result": 748019900122,
+          "known_exact_result": null
+        }
+      ],
+      "source_sha256": "60f81c0b79b344a5805ade656a621a3b34e98dafdd8fbd63384efbe68c74981f",
+      "scope": "All team partitions enumerated independently for small cases; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "60f81c0b79b344a5805ade656a621a3b34e98dafdd8fbd63384efbe68c74981f"
+    },
+    "L": {
+      "problem": "icpc-2026-成都:L",
+      "passed": true,
+      "exhaustive_small_board_reachable_cases": 5912,
+      "random_known_reachable_cases": 20000,
+      "known_impossible_cases": 300,
+      "official_samples": 6,
+      "stress": [
+        {
+          "n": 100000,
+          "seconds_including_external_checker": 0.311
+        },
+        {
+          "n": 100000,
+          "seconds_including_external_checker": 0.021
+        }
+      ],
+      "source_sha256": "589df68d7f805dbce1986742353bcaf8e033c7d3f0f9790cd2a2eb05f42f4a0c",
+      "scope": "Constructive outputs simulated instruction by instruction; positive oracle generated from all small obstacle boards and random boards; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "589df68d7f805dbce1986742353bcaf8e033c7d3f0f9790cd2a2eb05f42f4a0c"
+    }
+  },
+  "content_sha256": {
+    "icpc-chengdu-B.md": "9790bca2f98cf24e401ba1458db581cdf5b44ad3db25b7508a84d55c692e6918",
+    "icpc-chengdu-F.md": "f2d7babc87c891a20e2158d03ed01c9d9f95fd578d2b651fcb70dde2b0f6f6fb",
+    "icpc-chengdu-J.md": "b99faee10130e64edd12fa7b3a240a26302cbdb14bd1435e8ef465de1545edd7",
+    "icpc-chengdu-L.md": "3d2f6997287c27fbb9e42f6f6d70d3ba4f9b01a503fbbb5c61d7f889a4dc97ad"
+  }
+}

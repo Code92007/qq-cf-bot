@@ -1,0 +1,297 @@
+{
+  "contest_id": "icpc-2026-武汉",
+  "generated_at": "2026-12-08T03:33:05.512463+00:00",
+  "official": false,
+  "online_judge": false,
+  "checks": {
+    "C": {
+      "problem": "icpc-2026-武汉:C",
+      "passed": true,
+      "small_and_huge_cases": 1320,
+      "official_samples": 3,
+      "stress": {
+        "p": 9999901,
+        "a": 300,
+        "decimal_digits": 300,
+        "seconds": 1.134,
+        "result": 255900365
+      },
+      "source_sha256": "799c4171a7169e61ecce94703894ae071d77dd6a0e0cf3d9bf536d224cc4f49b",
+      "scope": "Independent full cyclic DP and exponentiation; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "799c4171a7169e61ecce94703894ae071d77dd6a0e0cf3d9bf536d224cc4f49b"
+    },
+    "E": {
+      "problem": "icpc-2026-武汉:E",
+      "passed": true,
+      "exhaustive_and_random_strings": 1522,
+      "official_sample_string": true,
+      "interactive_rounds": 36012,
+      "queries": 39780,
+      "maximum_queries_per_round": 3,
+      "stress": [
+        {
+          "case": "constant",
+          "n": 10000,
+          "seconds": 0.133
+        },
+        {
+          "case": "alternating",
+          "n": 10000,
+          "seconds": 0.286
+        }
+      ],
+      "source_sha256": "ffcccd076773ab97dbe2fcc47f831def3391c014eec78a11ef7e1ec49b17aba4",
+      "scope": "Real stdin/stdout interaction with full arbitrary A/B/C palindrome enumeration; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "ffcccd076773ab97dbe2fcc47f831def3391c014eec78a11ef7e1ec49b17aba4"
+    },
+    "H": {
+      "problem": "icpc-2026-武汉:H",
+      "passed": true,
+      "official_samples": 4,
+      "independent_polygon_and_vertical_integral_cases": 1606,
+      "maximum_absolute_random_error": 5.960464477539063e-08,
+      "stress": {
+        "n": 100000,
+        "seconds": 0.173,
+        "expected": 0.9999968584073464,
+        "result": 0.999996858407
+      },
+      "source_sha256": "a83b6bb1ce65535f93d158a12fa10a16e39bdc71833d9b6c9fbcd5da9bd3758c",
+      "scope": "Independent polygon clipping and vertical circle integration; no online verdict claimed.",
+      "compiled": true,
+      "status": "solved",
+      "sha256": "a83b6bb1ce65535f93d158a12fa10a16e39bdc71833d9b6c9fbcd5da9bd3758c"
+    },
+    "F": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "7051d2a77376a8edd033f4b7e2ddb51664496a8c12d16b6ea19859deb180c8bf",
+      "official_sample_cases": 5,
+      "exhaustive_target_permutations": 46232,
+      "exhaustive_max_n": 8,
+      "oracle": "Enumerate all transitions on the literal queue, including final insertion.",
+      "max_scale": {
+        "cases": 4,
+        "n": 500,
+        "total_n": 2000,
+        "elapsed_seconds": 0.11151212499999996,
+        "answers": [
+          0,
+          124252,
+          300310450,
+          305380100
+        ]
+      },
+      "online_judge": false,
+      "status": "solved",
+      "sha256": "7051d2a77376a8edd033f4b7e2ddb51664496a8c12d16b6ea19859deb180c8bf"
+    },
+    "M": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "aec761b32a6109561cd1079d0b3e6af8070f148213cf63fc13b3ca5b11da190b",
+      "official_sample_cases": 2,
+      "exhaustive_inputs": 29,
+      "all_rotations_verified": true,
+      "small_full_action_search": {
+        "2": [
+          1,
+          1
+        ],
+        "3": [
+          3,
+          1
+        ],
+        "4": [
+          2,
+          6
+        ],
+        "5": [
+          5,
+          1
+        ],
+        "6": [
+          6,
+          1
+        ],
+        "7": [
+          7,
+          1
+        ],
+        "8": [
+          4,
+          56
+        ]
+      },
+      "odd_orbit_exact_flip_minimum": {
+        "2": 1,
+        "4": 4,
+        "8": 53,
+        "16": 13238
+      },
+      "proof_verifier_path": "scripts/verify_wuhan_2026_m.cpp",
+      "proof_verifier_sha256": "f2ad551661c8daefef3b5f3939f3689e56578dca1bfc667b83de4fed55c9c54b",
+      "cases": {
+        "2": {
+          "k": 1,
+          "t": 1,
+          "elapsed_seconds": 3.4888962080003694
+        },
+        "3": {
+          "k": 3,
+          "t": 1,
+          "elapsed_seconds": 0.002639041980728507
+        },
+        "4": {
+          "k": 2,
+          "t": 6,
+          "elapsed_seconds": 0.003131832927465439
+        },
+        "5": {
+          "k": 5,
+          "t": 1,
+          "elapsed_seconds": 0.0029004999669268727
+        },
+        "6": {
+          "k": 6,
+          "t": 1,
+          "elapsed_seconds": 0.0022563328966498375
+        },
+        "7": {
+          "k": 7,
+          "t": 1,
+          "elapsed_seconds": 0.0021693750750273466
+        },
+        "8": {
+          "k": 4,
+          "t": 56,
+          "elapsed_seconds": 0.0022345000179484487
+        },
+        "9": {
+          "k": 9,
+          "t": 1,
+          "elapsed_seconds": 0.0027277080807834864
+        },
+        "10": {
+          "k": 10,
+          "t": 1,
+          "elapsed_seconds": 0.0023594999220222235
+        },
+        "11": {
+          "k": 11,
+          "t": 1,
+          "elapsed_seconds": 0.0020162499276921153
+        },
+        "12": {
+          "k": 12,
+          "t": 1,
+          "elapsed_seconds": 0.0022776660043746233
+        },
+        "13": {
+          "k": 13,
+          "t": 1,
+          "elapsed_seconds": 0.0023717909352853894
+        },
+        "14": {
+          "k": 14,
+          "t": 1,
+          "elapsed_seconds": 0.0022236669901758432
+        },
+        "15": {
+          "k": 15,
+          "t": 1,
+          "elapsed_seconds": 0.002496749977581203
+        },
+        "16": {
+          "k": 8,
+          "t": 13242,
+          "elapsed_seconds": 0.103407375048846
+        },
+        "17": {
+          "k": 17,
+          "t": 1,
+          "elapsed_seconds": 0.003130875062197447
+        },
+        "18": {
+          "k": 18,
+          "t": 1,
+          "elapsed_seconds": 0.0023670829832553864
+        },
+        "19": {
+          "k": 19,
+          "t": 1,
+          "elapsed_seconds": 0.002516874927096069
+        },
+        "20": {
+          "k": 20,
+          "t": 1,
+          "elapsed_seconds": 0.002311374992132187
+        },
+        "21": {
+          "k": 21,
+          "t": 1,
+          "elapsed_seconds": 0.002418500022031367
+        },
+        "22": {
+          "k": 22,
+          "t": 1,
+          "elapsed_seconds": 0.0024090419756248593
+        },
+        "23": {
+          "k": 23,
+          "t": 1,
+          "elapsed_seconds": 0.002078667050227523
+        },
+        "24": {
+          "k": 24,
+          "t": 1,
+          "elapsed_seconds": 0.002086666994728148
+        },
+        "25": {
+          "k": 25,
+          "t": 1,
+          "elapsed_seconds": 0.002360625076107681
+        },
+        "26": {
+          "k": 26,
+          "t": 1,
+          "elapsed_seconds": 0.0028136669425293803
+        },
+        "27": {
+          "k": 27,
+          "t": 1,
+          "elapsed_seconds": 0.002926458022557199
+        },
+        "28": {
+          "k": 28,
+          "t": 1,
+          "elapsed_seconds": 0.002546583069488406
+        },
+        "29": {
+          "k": 29,
+          "t": 1,
+          "elapsed_seconds": 0.002484292024746537
+        },
+        "30": {
+          "k": 30,
+          "t": 1,
+          "elapsed_seconds": 0.0024169159587472677
+        }
+      },
+      "online_judge": false,
+      "status": "solved",
+      "sha256": "aec761b32a6109561cd1079d0b3e6af8070f148213cf63fc13b3ca5b11da190b"
+    }
+  },
+  "content_sha256": {
+    "icpc-wuhan-C.md": "dc6618b5e86c75ee4399b6bd176ba7d42050945b8dd30b73f4e1b675081ad41a",
+    "icpc-wuhan-E.md": "5e0ea30f7d73b9c36010d1ab45539ef41b941ad769fe2840f51b8f78bc23aeb0",
+    "icpc-wuhan-H.md": "0fe1b6bf3a5ff0e840e2bb414864ac24907dae3d93ba1ab34432a24594887688",
+    "icpc-wuhan-F.md": "25188d9a314541b3e63ec94acb173d0997a1039d67273137e77566984b272621",
+    "icpc-wuhan-M.md": "e25d3295094ee57bb290b9631f3da20849e9007572cc151df23e9d815ec8b7f2"
+  }
+}
