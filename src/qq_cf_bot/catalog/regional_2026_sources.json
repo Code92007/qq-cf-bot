@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-24",
   "method": "standings-medal-v1",
   "scope": "2026 ICPC 西安、成都、武汉、CCPC 长春正式赛；使用原榜完整赛时提交，排除打星。仅发布匿名终榜行和题目元数据。 新增 2026 CCPC 乐山已揭晓正式赛终榜。 新增 2026 ICPC 南京已揭晓正式赛终榜。 新增 2026 ICPC 沈阳完整终榜评级及 CCPC 荆州完整终榜评级。 新增 2026 CCPC 厦门完整终榜评级。 新增2026 ICPC南昌正式赛13题及完整终榜评级。",
   "contests": [
@@ -234,7 +234,11 @@
       "anonymous_snapshot": "historical_standings/icpc2026nanchang.json",
       "anonymous_snapshot_sha256": "ceaf7c6a07fb1cdc3459060cc251100edfbfef8b6083f5e067fc68af360df12e",
       "scoring_note": "5556条完整赛时提交均为最终结果；417队含397正式队、20打星队。独立重放与xcpcboard逐队核对AC、题数、罚时、最后AC及奖牌，全部一致。评级仅使用397正式队，393队有AC，金银铜40/80/120队。",
-      "mapping_note": "按官方正式赛 A–M 题序收录；题名、题面及补题平台映射待核验。"
+      "mapping_note": "对照 QOJ 5616 南昌2026 补题场核验 A–M 与 30487–30499 的对应关系。原站需要登录并加入比赛组。",
+      "qoj_url": "https://qoj.ac/contest/5616",
+      "qoj_contest_id": 5616,
+      "problem_access": "login_required",
+      "mapping_verified_at": "2026-12-24"
     }
   ]
 }

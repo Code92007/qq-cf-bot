@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-24",
   "source": "QOJ regional categories 463/462/461/460/459/458/576 and 364/278/277/276/275/379/581; QOJ contest problem headings; official Gym dashboards; RankLand original boards; Nowcoder public problem-list API; QOJ final categories, official Universal Cup dashboards, CCPC 2020 author problem order; Jisuanke 5530 and PTA 1231102432326602752 reading links; RankLand SRK finals medal groups and verified QOJ links; 2018 Gym dashboards and Qingdao official statements; 2018–2019 ICPC official awards and CCPC full award tables; pinned anonymous historical final scoreboards; 2026 final scoreboard snapshots from official XCPCIO Xi’an and ICCPC Changchun; 2026 Chengdu official XCPCIO final submissions cross-checked team by team with RankLand SRK; 2026 CCPC Leshan official fully revealed final scoreboard; 2026 ICPC Nanjing official final submissions cross-checked with RankLand; 2026 ICPC Shenyang official final submissions and medal rules; CCPC Jingzhou official problem list, complete final standings and configured medal rules; 2026 CCPC Xiamen official complete final submissions and configured medal rules",
   "contests": [
     {
@@ -9,8 +9,8 @@
       "site": "南昌",
       "name": "2026 ICPC 南昌站",
       "date": "2026-12-20",
-      "source_url": "https://board.xcpcio.com/icpc/51st/nanchang?group=official",
-      "source_label": "XCPCIO 正式赛终榜",
+      "source_url": "https://qoj.ac/contest/5616",
+      "source_label": "QOJ（需加入比赛组）",
       "ranklist_url": "https://board.xcpcio.com/icpc/51st/nanchang?group=official",
       "source_links": [
         {
@@ -18,111 +18,150 @@
           "label": "正式赛终榜"
         }
       ],
-      "mapping_note": "按官方正式赛 A–M 题序收录；题名、题面及补题平台映射待核验。",
+      "mapping_note": "对照 QOJ 5616 南昌2026 补题场核验 A–M 与 30487–30499 的对应关系。原站需要登录并加入比赛组。",
       "problems": [
         {
           "id": "icpc-2026-南昌:A",
           "index": "A",
-          "name": "2026 ICPC 南昌站 · A",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "Balanced Forever",
+          "aliases": [
+            "qoj:30487"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30487,
+          "url": "https://qoj.ac/contest/5616/problem/30487"
         },
         {
           "id": "icpc-2026-南昌:B",
           "index": "B",
-          "name": "2026 ICPC 南昌站 · B",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "Berserker Frenzy",
+          "aliases": [
+            "qoj:30488"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30488,
+          "url": "https://qoj.ac/contest/5616/problem/30488"
         },
         {
           "id": "icpc-2026-南昌:C",
           "index": "C",
-          "name": "2026 ICPC 南昌站 · C",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "XOR Walk Labeling",
+          "aliases": [
+            "qoj:30489"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30489,
+          "url": "https://qoj.ac/contest/5616/problem/30489"
         },
         {
           "id": "icpc-2026-南昌:D",
           "index": "D",
-          "name": "2026 ICPC 南昌站 · D",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "K-String",
+          "aliases": [
+            "qoj:30490"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30490,
+          "url": "https://qoj.ac/contest/5616/problem/30490"
         },
         {
           "id": "icpc-2026-南昌:E",
           "index": "E",
-          "name": "2026 ICPC 南昌站 · E",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "The Last Maximum",
+          "aliases": [
+            "qoj:30491"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30491,
+          "url": "https://qoj.ac/contest/5616/problem/30491"
         },
         {
           "id": "icpc-2026-南昌:F",
           "index": "F",
-          "name": "2026 ICPC 南昌站 · F",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "Rising Inversions",
+          "aliases": [
+            "qoj:30492"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30492,
+          "url": "https://qoj.ac/contest/5616/problem/30492"
         },
         {
           "id": "icpc-2026-南昌:G",
           "index": "G",
-          "name": "2026 ICPC 南昌站 · G",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "Distinct Blocks",
+          "aliases": [
+            "qoj:30493"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30493,
+          "url": "https://qoj.ac/contest/5616/problem/30493"
         },
         {
           "id": "icpc-2026-南昌:H",
           "index": "H",
-          "name": "2026 ICPC 南昌站 · H",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "Split String",
+          "aliases": [
+            "qoj:30494"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30494,
+          "url": "https://qoj.ac/contest/5616/problem/30494"
         },
         {
           "id": "icpc-2026-南昌:I",
           "index": "I",
-          "name": "2026 ICPC 南昌站 · I",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "Min Max",
+          "aliases": [
+            "qoj:30495"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30495,
+          "url": "https://qoj.ac/contest/5616/problem/30495"
         },
         {
           "id": "icpc-2026-南昌:J",
           "index": "J",
-          "name": "2026 ICPC 南昌站 · J",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "Max Min",
+          "aliases": [
+            "qoj:30496"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30496,
+          "url": "https://qoj.ac/contest/5616/problem/30496"
         },
         {
           "id": "icpc-2026-南昌:K",
           "index": "K",
-          "name": "2026 ICPC 南昌站 · K",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "Wait for me to start up",
+          "aliases": [
+            "qoj:30497"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30497,
+          "url": "https://qoj.ac/contest/5616/problem/30497"
         },
         {
           "id": "icpc-2026-南昌:L",
           "index": "L",
-          "name": "2026 ICPC 南昌站 · L",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "XOR Subsets of Intervals",
+          "aliases": [
+            "qoj:30498"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30498,
+          "url": "https://qoj.ac/contest/5616/problem/30498"
         },
         {
           "id": "icpc-2026-南昌:M",
           "index": "M",
-          "name": "2026 ICPC 南昌站 · M",
-          "aliases": [],
-          "mapping_status": "pending",
-          "unmapped": true
+          "name": "Shift and Reflect",
+          "aliases": [
+            "qoj:30499"
+          ],
+          "mapping_status": "verified",
+          "qoj_id": 30499,
+          "url": "https://qoj.ac/contest/5616/problem/30499"
         }
       ],
       "rating_evidence": {
@@ -167,7 +206,11 @@
             }
           }
         }
-      }
+      },
+      "qoj_url": "https://qoj.ac/contest/5616",
+      "qoj_contest_id": 5616,
+      "problem_access": "login_required",
+      "mapping_source": "https://qoj.ac/contest/5616"
     },
     {
       "id": "icpc-2026-上海",
@@ -17000,5 +17043,5 @@
       }
     }
   ],
-  "scope": "2018–2026 中国 ICPC / CCPC 区域赛及 EC Final / CCPC Final 正赛目录（不含热身、预选和邀请赛；2026 已收录 10 场，均有完整终榜评级） 新增2026 ICPC南昌正式赛13题及完整终榜评级。"
+  "scope": "2018–2026 中国 ICPC / CCPC 区域赛及 EC Final / CCPC Final 正赛目录（不含热身、预选和邀请赛；2026 已收录 11 场，均有完整终榜评级）"
 }

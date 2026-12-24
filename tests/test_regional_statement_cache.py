@@ -39,7 +39,7 @@ class RegionalStatementCacheTest(unittest.TestCase):
 
     def test_chengdu_complete_and_other_contests_remain_on_demand(self):
         ready = self.store.wall(1)['ready']
-        expected = {f'{contest}:{letter}' for contest in ['icpc-2026-成都','icpc-2026-武汉','icpc-2026-南京','ccpc-2026-乐山','icpc-2026-沈阳','ccpc-2026-荆州'] for letter in ('ABCDEFGHIJKLMN' if '荆州' in contest else 'ABCDEFGHIJKLM')}
+        expected = {f'{contest}:{letter}' for contest in ['icpc-2026-成都','icpc-2026-武汉','icpc-2026-南京','icpc-2026-南昌','ccpc-2026-乐山','icpc-2026-沈阳','ccpc-2026-荆州'] for letter in ('ABCDEFGHIJKLMN' if '荆州' in contest else 'ABCDEFGHIJKLM')}
         expected.update({'icpc-2026-西安:G', 'icpc-2026-西安:L'})
         expected.update({'ccpc-2026-厦门:' + letter for letter in 'ABCDEFGHIJKLM'})
         expected.update({'icpc-2026-上海:' + letter for letter in 'ABCDEFGHIJKLM'})
@@ -47,7 +47,7 @@ class RegionalStatementCacheTest(unittest.TestCase):
         for pid in ready:
             _, statement = self.app.prepare(pid)
             self.assertTrue(statement.description)
-            contest_id = next(cid for site,cid in [('成都','4600'),('武汉','4694'),('南京','4686'),('乐山','4685'),('沈阳','4699'),('荆州','4706'),('西安','4593'),('厦门','4922'),('上海','5575')] if site in pid)
+            contest_id = next(cid for site,cid in [('成都','4600'),('武汉','4694'),('南京','4686'),('乐山','4685'),('沈阳','4699'),('荆州','4706'),('西安','4593'),('厦门','4922'),('上海','5575'),('南昌','5616')] if site in pid)
             self.assertIn('/contest/' + contest_id + '/problem/', statement.source_url)
         h = self.app.prepare('icpc-2026-成都:H')[1]
         self.assertIn('2n-3', h.description)

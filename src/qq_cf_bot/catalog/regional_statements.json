@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "published_at": "2026-12-14T03:02:21+08:00",
+  "published_at": "2026-12-24T20:50:00+08:00",
   "sources": {
     "icpc2026chengdu": {
       "contest_url": "https://qoj.ac/contest/4600",
@@ -836,6 +836,13 @@
           "pdf_sha256": "e33d864484808c706d6e5a626ac7c8dac33fee3a9d4f37c482787ebca33ab49a"
         }
       }
+    },
+    "icpc2026nanchang": {
+      "contest_url": "https://qoj.ac/contest/5616",
+      "attribution": "2026 ICPC 亚洲区域赛南昌站，QOJ 5616",
+      "verified_at": "2026-12-24",
+      "access": "需登录并加入比赛组",
+      "processing": "根据比赛英文题面独立整理中文题意与输入输出，保留原样例。"
     }
   },
   "problems": {
@@ -3376,6 +3383,291 @@
         ],
         "source_url": "https://qoj.ac/contest/5575/problem/30052",
         "translated": false
+      }
+    },
+    "icpc-2026-南昌:A": {
+      "problem_key": "qoj:30487",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30487",
+        "title": "永远平衡（Balanced Forever）",
+        "description": "给定长度为 $n$ 的括号串 $S$ 和位置排列 $f$。每轮同时把原位置 $i$ 的括号移到 $f_i$。判断做任意非负整数轮后，左右括号总数是否相等，且每个前缀的左括号数都不少于右括号数。第零轮也要检查。\n\n时间限制 2.5 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le 10^4$。每组依次输入 $n$、仅由左右圆括号组成的串 $S$ 和 $1$ 到 $n$ 的排列 $f$。$1\\le n\\le500$，所有测试的 $n^2$ 之和不超过 $500^2$。",
+        "output_format": "每组输出 YES 或 NO，大小写不限。",
+        "samples": [
+          [
+            "6\n1\n(\n1\n2\n()\n1 2\n2\n()\n2 1\n6\n(())()\n1 4 5 2 3 6\n6\n((()))\n1 3 4 5 2 6\n2\n)(\n1 2",
+            "NO\nYES\nNO\nYES\nNO\nNO"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · A · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30487"
+      }
+    },
+    "icpc-2026-南昌:B": {
+      "problem_key": "qoj:30488",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30488",
+        "title": "狂战士的怒火（Berserker Frenzy）",
+        "description": "你有 $n$ 个狂战士，初始攻击、生命为 $a_i,b_i$，各能攻击一次。打英雄造成当前攻击力的伤害且不受反击。打敌方随从则双方受伤，攻击者死亡，敌方随从永远存活。你还能施放至多 $k$ 次旋风斩，每次对双方所有活随从同时造成 1 点伤害。每个受伤随从使所有存活狂战士的攻击各增加 1，包括致死伤害，英雄受伤不触发。先结算死亡再加攻。已攻击英雄的随从仍留场。操作可任意穿插，求最大英雄伤害。\n\n时间限制 3 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le10^5$。每组先输入 $n,k$，再输入 $n$ 行 $a_i,b_i$。$1\\le n\\le2\\cdot10^5$，$1\\le k,a_i,b_i\\le10^8$，各组 $n$ 之和不超过 $2\\cdot10^5$。",
+        "output_format": "每组输出最大总伤害。",
+        "samples": [
+          [
+            "5\n1 1\n5 1\n1 2\n3 3\n4 1\n1 1\n1 1\n1 1\n1 1\n6 1\n1 2\n1 2\n1 2\n1 2\n1 2\n1 2\n5 1\n20 1\n20 1\n20 1\n20 1\n1 2",
+            "5\n7\n10\n50\n88"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · B · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30488"
+      }
+    },
+    "icpc-2026-南昌:C": {
+      "problem_key": "qoj:30489",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30489",
+        "title": "异或游走赋权（XOR Walk Labeling）",
+        "description": "给连通无向简单图的每条边赋非负整数权。游走从 1 出发，允许重复经过点和边，每次经过的边权都异或进答案。要求对每个 $i\\ge2$，到达 $i$ 的所有游走中最小异或值恰为给定的 $d_i$。\n\n时间限制 2 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le10^5$。每组输入 $n,m$、$d_2,\\ldots,d_n$，再输入 $m$ 对端点。$2\\le n\\le2\\cdot10^5$，$n-1\\le m\\le\\min(2\\cdot10^5,n(n-1)/2)$，$0\\le d_i<2^{30}$。所有组的点数和、边数和分别不超过 $2\\cdot10^5$。",
+        "output_format": "按输入顺序输出 $m$ 个小于 $2^{30}$ 的非负边权，任意合法方案均可。",
+        "samples": [
+          [
+            "3\n4 3\n5 6 5\n3 2\n1 2\n4 3\n3 3\n1 2\n1 2\n2 3\n1 3\n2 1\n0\n2 1",
+            "3 5 3\n5 3 2\n0"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · C · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30489"
+      }
+    },
+    "icpc-2026-南昌:D": {
+      "problem_key": "qoj:30490",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30490",
+        "title": "字符串缩写（K-String）",
+        "description": "给出按字典序严格递增的非空小写字母串。对正整数 $k$，长度不超过 $2k$ 的串保持原样，否则只保留前后各 $k$ 个字符，中间放一个井号。井号小于所有字母，真前缀小于长串。求使缩写序列仍严格递增的最小 $k$。\n\n时间限制 2 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le10^4$。每组先输入 $1\\le n\\le2\\cdot10^5$，随后 $n$ 行各一个串。所有组的串数之和不超过 $2\\cdot10^5$，总长度不超过 $10^6$。",
+        "output_format": "每组输出一个正整数。",
+        "samples": [
+          [
+            "7\n1\na\n2\naa\naaa\n2\naaab\naacb\n2\naaaaaza\naaabbyb\n3\naaaaaza\naaabbyb\naaaccza\n2\naaabb\nbababb\n2\naaabab\naabbb",
+            "1\n2\n2\n1\n3\n1\n2"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · D · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30490"
+      }
+    },
+    "icpc-2026-南昌:E": {
+      "problem_key": "qoj:30491",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30491",
+        "title": "最后的最大值（The Last Maximum）",
+        "description": "令 $f(b)$ 为数组的最大非空连续子段和，规定空数组的值为 0。每次删除数组最左或最右的一个元素，直到删空。记录每次删除后的 $f$，不含初始值。求字典序最大的记录序列，无需输出操作。\n\n时间限制 8 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le10^4$。每组输入 $1\\le n\\le2\\cdot10^5$ 和 $n$ 个绝对值不超过 $10^9$ 的整数。所有组 $n$ 之和不超过 $2\\cdot10^5$。",
+        "output_format": "每组按时间顺序输出 $n$ 个整数，最后一个一定为 0。",
+        "samples": [
+          [
+            "5\n1\n-7\n4\n2 3 1 2\n5\n2 -1 2 -1 2\n3\n-5 -2 -7\n6\n1 1 2 3 1 1",
+            "0\n6 5 3 0\n3 3 2 2 0\n-2 -2 0\n8 7 6 5 3 0"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · E · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30491"
+      }
+    },
+    "icpc-2026-南昌:F": {
+      "problem_key": "qoj:30492",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30492",
+        "title": "上升的逆序数（Rising Inversions）",
+        "description": "给定一个排列，每次可以交换两个不同位置的数。要求用最少次数把排列变为升序。在所有这样的操作序列中，求使逆序对总数严格增加的操作最多有多少次。\n\n时间限制 1 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le10^4$。每组输入 $1\\le n\\le500$ 和一个 $1$ 到 $n$ 的排列。所有组的 $n^2$ 之和不超过 $500^2$。",
+        "output_format": "每组输出最大增加次数。",
+        "samples": [
+          [
+            "4\n1\n1\n3\n2 3 1\n4\n2 4 1 3\n4\n4 3 2 1",
+            "0\n1\n2\n0"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · F · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30492"
+      }
+    },
+    "icpc-2026-南昌:G": {
+      "problem_key": "qoj:30493",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30493",
+        "title": "不同数值块（Distinct Blocks）",
+        "description": "这是交互题。长度为 $n$ 的非降正整数数组中，每个出现的值 $x$ 至少出现 $x$ 次。你可以查询一个值是否出现，或查询一个位置上的值。交互器可自适应应答，只需保证全部历史能由某个合法数组解释。请在 2005 次询问内确定所有不同的值。\n\n时间限制 2 秒，空间限制 1024 MB。",
+        "input_format": "只有一组，首先读入 $1\\le n\\le10^6$。输出 `? 1 x` 询问值是否存在，回答为 0 或 1。输出 `? 2 i` 查询第 $i$ 个数。参数均在 $[1,n]$ 内。每行输出后刷新缓冲区，读到 $-1$ 立即退出。",
+        "output_format": "最终输出 `! k` 后跟严格递增的 $k$ 个不同值。各项用空格分隔，最终答案不计询问次数。",
+        "samples": [
+          [
+            "5\n\n1\n\n3\n\n2",
+            "? 1 3\n\n? 2 3\n\n? 2 1\n\n! 2 2 3"
+          ]
+        ],
+        "hint": "交互样例为一次可能的对话，询问方式不唯一。",
+        "background": "2026 ICPC 南昌站 · G · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30493"
+      }
+    },
+    "icpc-2026-南昌:H": {
+      "problem_key": "qoj:30494",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30494",
+        "title": "字符串划分（Split String）",
+        "description": "把小写字母串 $s$ 切成 $m$ 个非空连续段。每人独立、等概率地从全部切法中选一种，第 $i$ 个人只抄下自己切法的第 $i$ 段。按人员编号拼接各段，求所得字符串恰好等于 $s$ 的概率。拼接总长度并不固定。\n\n时间限制 3 秒，空间限制 1024 MB。",
+        "input_format": "只有一组，输入 $1\\le m\\le n\\le600$，顺序为 $n,m$，随后输入长度为 $n$ 的串 $s$。",
+        "output_format": "若概率为最简分数 $a/b$，输出 $a b^{-1}\\bmod(10^9+7)$。",
+        "samples": [
+          [
+            "3 1\naba",
+            "1"
+          ],
+          [
+            "3 2\nabc",
+            "500000004"
+          ],
+          [
+            "4 3\naaaa",
+            "444444448"
+          ],
+          [
+            "5 3\nababa",
+            "837962969"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · H · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30494"
+      }
+    },
+    "icpc-2026-南昌:I": {
+      "problem_key": "qoj:30495",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30495",
+        "title": "最小化最大距离（Min Max）",
+        "description": "有 $n$ 个点、$m$ 条非负整数权有向边，允许重边和自环，保证从 1 能到 $n$。将每条边的权值拆为 $k$ 个非负整数，和为原权，分别放在 $k$ 张同拓扑的图里，零权边也保留。设第 $i$ 张图从 1 到 $n$ 的最短距离为 $d_i$，同点可走空路。最小化 $\\max_i d_i$。\n\n时间限制 2 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le10^4$。每组输入 $n,m,k$，再输入 $m$ 行 $u,v,w$ 表示从 $u$ 到 $v$、权为 $w$ 的边。$1\\le n,m\\le5\\cdot10^5$，$2\\le k\\le10^9$，$0\\le w\\le10^9$。各组点数和、边数和分别不超过 $5\\cdot10^5$。",
+        "output_format": "每组只输出最小可能的最大距离，不需要输出拆分。",
+        "samples": [
+          [
+            "4\n3 2 3\n1 2 5\n2 3 8\n4 4 2\n1 2 7\n2 4 9\n1 3 5\n3 4 11\n5 5 3\n1 2 5\n2 3 7\n3 5 9\n2 4 2\n4 5 8\n1 1 1000000000\n1 1 1000000000",
+            "5\n0\n2\n0"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · I · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30495"
+      }
+    },
+    "icpc-2026-南昌:J": {
+      "problem_key": "qoj:30496",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30496",
+        "title": "最大化最小距离（Max Min）",
+        "description": "给定非负整数权有向图，允许自环、平行边，保证从 1 到 $n$ 有路。将各边权拆成 $k$ 个和为原权的非负整数，分给 $k$ 张点边相同的图，零权边保留。同点可走空路。设第 $i$ 张图中从 1 到 $n$ 的最短距离为 $d_i$。最大化 $\\min_i d_i$，并构造一组最优拆分。\n\n时间限制 2 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le10^4$。每组输入 $n,m,k$，再输入 $m$ 行有向边 $u,v,w$。$1\\le n,m\\le10^5$，$2\\le k\\le10^5$，$0\\le w\\le10^9$。各组点数和、边数和分别不超过 $10^5$，$\\sum mk\\le3\\cdot10^5$。",
+        "output_format": "每组先输出最大值，再按输入边序输出 $m$ 行，每行 $k$ 个非负整数，依次为分给各图的权值。",
+        "samples": [
+          [
+            "3\n4 3 2\n1 2 1\n2 3 1\n3 4 1\n4 4 3\n1 2 2\n2 4 3\n1 3 4\n3 4 1\n1 1 4\n1 1 7",
+            "1\n1 0\n0 1\n1 0\n1\n1 1 0\n1 1 1\n2 1 1\n0 1 0\n0\n7 0 0 0"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · J · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30496"
+      }
+    },
+    "icpc-2026-南昌:K": {
+      "problem_key": "qoj:30497",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30497",
+        "title": "等我启动（Wait for me to start up）",
+        "description": "编号 $1$ 到 $n$ 的牌按编号从小到大抽，二进制串的 1 表示能力牌。每回合开始若抽牌堆已空，把弃牌堆全部放回抽牌堆，称为一次重装。每回合取出编号最小的至多 $m$ 张，有多少取多少，打出其中至多 $p$ 张能力牌使其消失，再把剩余手牌全放入弃牌堆。最初所有牌都在抽牌堆。能否在第二次重装前打出所有能力牌？\n\n时间限制 1 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le10^5$。每组输入 $n,m,p$ 和长度为 $n$ 的二进制串。$1\\le p\\le m\\le n\\le10^6$，所有组 $n$ 之和不超过 $10^6$。",
+        "output_format": "每组输出 YES 或 NO，大小写不限。",
+        "samples": [
+          [
+            "14\n1 1 1\n0\n1 1 1\n1\n2 2 1\n00\n2 2 1\n11\n8 2 1\n01011111\n8 2 1\n11111111\n8 2 1\n00000000\n8 2 1\n11111010\n8 4 3\n11110000\n8 4 1\n00001111\n8 4 2\n00111100\n8 4 3\n00111100\n8 4 1\n00011011\n9 3 1\n010011101",
+            "Yes\nYes\nYes\nYes\nYes\nNo\nYes\nNo\nYes\nNo\nYes\nYes\nYes\nYes"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · K · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30497"
+      }
+    },
+    "icpc-2026-南昌:L": {
+      "problem_key": "qoj:30498",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30498",
+        "title": "区间子集异或（XOR Subsets of Intervals）",
+        "description": "给出非负整数数组。每次询问 $v$，求有多少个非空连续区间可以选出一个下标子集，使对应元素的异或和为 $v$。允许空子集，异或和为 0。区间按端点计数，同一区间有多种选法也只算一次。\n\n时间限制 3 秒，空间限制 1024 MB。",
+        "input_format": "只有一组。输入 $1\\le n\\le10^5$ 和 $1\\le q\\le5\\cdot10^5$，接着输入 $n$ 个数组元素，每行一个询问，共 $q$ 行。元素和询问值都在 $[0,2^{18})$ 内。",
+        "output_format": "每个询问输出一行，表示满足要求的区间数。",
+        "samples": [
+          [
+            "4 7\n1 2 0 3\n0\n1\n2\n3\n4\n5\n7",
+            "10\n5\n6\n6\n0\n0\n0"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · L · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30498"
+      }
+    },
+    "icpc-2026-南昌:M": {
+      "problem_key": "qoj:30499",
+      "source": "icpc2026nanchang",
+      "pages": [],
+      "statement": {
+        "pid": "QOJ30499",
+        "title": "平移与反射（Shift and Reflect）",
+        "description": "有 $n$ 个顶点，编号为 $0$ 到 $n-1$。对每个 $a_i$，把每个 $x$ 与 $(x+a_i)\\bmod n$ 连无向边。对每个 $b_i$，把每个 $x$ 与 $(b_i-x)\\bmod n$ 连无向边。允许重边、自环，负数取非负余数。求是二分图的连通分量个数，孤立点算一个，含自环的分量不算。\n\n时间限制 2 秒，空间限制 1024 MB。",
+        "input_format": "首行 $T\\le10^4$。每组输入 $n,p,q$，随后分别输入 $p$ 个平移参数和 $q$ 个反射参数，空行可省略。$1\\le n\\le10^{18}$，$0\\le p,q\\le2\\cdot10^5$，参数在 $[0,n)$ 内，$\\sum(p+q)\\le2\\cdot10^5$。",
+        "output_format": "每组输出二分图连通分量数。",
+        "samples": [
+          [
+            "12\n1 0 0\n12 1 0\n3\n12 0 1\n4\n10 1 1\n1\n1\n10 1 1\n1\n0\n12 1 1\n3\n4\n15 2 1\n5 10\n2\n9 1 0\n0\n8 2 2\n2 6\n1 5\n8 1 1\n4\n4\n6 0 6\n3 5 0 3 3 1\n6 0 2\n3 5",
+            "1\n3\n5\n1\n0\n1\n0\n0\n1\n2\n0\n1"
+          ]
+        ],
+        "hint": "",
+        "background": "2026 ICPC 南昌站 · M · 中文整理",
+        "source_url": "https://qoj.ac/contest/5616/problem/30499"
       }
     }
   }

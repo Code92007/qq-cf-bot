@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T09:20:21.075859+00:00",
+  "updated_at": "2026-12-24T20:50:00+08:00",
   "order": "year_desc",
   "sources": {
     "ccpc-2026-changchun-official": {
@@ -332,6 +332,13 @@
       "author": "cf-bot 独立补题整理",
       "url": "https://qoj.ac/contest/5575",
       "verified_at": "2026-12-14"
+    },
+    "icpc2026nanchang-independent": {
+      "kind": "independent",
+      "url": "https://qoj.ac/contest/5616",
+      "title": "2026 ICPC 南昌站独立参考题解（非官方）",
+      "author": "cf-bot 独立补题整理",
+      "verified_at": "2026-12-24"
     }
   },
   "pending_contests": {},
@@ -5977,6 +5984,214 @@
       "validation_report": "regional_editorial_validation_shanghai_2026.json",
       "layout": "csp-v1",
       "source_file": "solutions/icpc_shanghai_2026/M.cpp"
+    },
+    "icpc-2026-南昌:A": {
+      "file": "editorials/2026/icpc-nanchang-A.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "固定前缀，把各环的贡献写成轮数的周期函数。",
+        "所有含同一最高质数幂的表必须一起考虑。先相加，再对可自由选择的那一位取最小值。",
+        "按质数幂从大到小消元。前缀右移时只重算被修改叶子通往根的路径。"
+      ],
+      "learning": "先把置换拆成环，再练习用最大公约数判断两个同余式能否同时满足。最后考虑怎样从一张周期表中消去一个质因子。",
+      "validation": "本地验证采用直接模拟置换直到括号串重复。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/A.cpp"
+    },
+    "icpc-2026-南昌:B": {
+      "file": "editorials/2026/icpc-nanchang-B.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "打英雄不会改变后续局面，可以拖到自己存活的最后一刻。",
+        "一次牺牲从开局推迟到第一发之后的净收益与个人属性无关。",
+        "按生存轮数从高到低分组，把打英雄的贡献拆成点权和点对权，维护人数与收益的上凸壳。"
+      ],
+      "learning": "先练习按阶段交换操作，再学习上凸壳的斜率归并、隐式 Treap 与单调决策分治。",
+      "validation": "本地验证采用枚举每一步攻击、牺牲、施法及停止的完整决策树。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/B.cpp"
+    },
+    "icpc-2026-南昌:C": {
+      "file": "editorials/2026/icpc-nanchang-C.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "能否让所有从 1 到同一终点的游走具有同一个值？",
+        "把起点的标号设为 0，希望经过边后能从当前点的标号切换到下一个点的标号。",
+        "取 $w(u,v)=d_u\\oplus d_v$，展开整条游走，观察中间标号出现的次数。"
+      ],
+      "learning": "先掌握异或的结合律与抵消律，再试着用端点的标号表达一条边的贡献。",
+      "validation": "本地验证采用在点与累计异或值构成的状态图中搜索所有可达值。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/C.cpp"
+    },
+    "icpc-2026-南昌:D": {
+      "file": "editorials/2026/icpc-nanchang-D.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "只需检查相邻串。有效性不一定随 $k$ 单调。",
+        "若 $k$ 超过相邻两串的最长公共前缀，原来的大小关系就不会再改变。",
+        "枚举公共前缀以内的 $k$，给两个后缀各添一个首字符，分类标记所有不合法的 $k$。"
+      ],
+      "learning": "先复习字典序中的首个差异和真前缀规则，再练习从短到长维护两个等长后缀的比较结果。",
+      "validation": "本地验证采用直接生成所有候选缩写并检查严格递增性。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/D.cpp"
+    },
+    "icpc-2026-南昌:E": {
+      "file": "editorials/2026/icpc-nanchang-E.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "同一个最大值能维持得越久越好。保留所有最短且达到最大值的子段。",
+        "最短最优段的两个前缀和端点分别是唯一最小、唯一最大。下一步最优子段必然保留其中一个端点。",
+        "为每个端点预处理随区间长度变化的最优跳跃。用位集同时保留所有并列的区间，在每个机器字中查最优跳跃。"
+      ],
+      "learning": "从前缀和与最大子段和入手，练习寻找最短最优区间。然后学习单调栈的前后边界与位集并行转移。",
+      "validation": "本地验证采用枚举所有区间并比较左右两种删除顺序的完整得分序列。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/E.cpp"
+    },
+    "icpc-2026-南昌:F": {
+      "file": "editorials/2026/icpc-nanchang-F.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "最短方案的每次交换必然把一个环切成两个。环上单调三元组的中点可以用一次增加逆序的交换去掉。",
+        "只保留交替出现的峰和谷。若某个峰比另一个谷低，就可以免费消掉这对极值，并把环分成两段。",
+        "设峰数为 $k$，峰低于谷的不交叉最大匹配为 $m$。证明最少需要 $k-m$ 次降低逆序的交换。"
+      ],
+      "learning": "先练习置换环分裂，再熟悉圆周上不相交匹配的区间 DP。证明最优性时可把相邻等值的峰谷作为辅助标记。",
+      "validation": "本地验证采用枚举至 7 阶的全部排列，搜索所有最短分裂并重算逆序数。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/F.cpp"
+    },
+    "icpc-2026-南昌:G": {
+      "file": "editorials/2026/icpc-nanchang-G.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "小的值可以直接逐个问，大的值必然占一整段。",
+        "每一段连续的 1000 个位置中必有 1000 的倍数。",
+        "先询问不超过 1000 的所有合法值，再查所有 1000 的倍数位置，合并去重。"
+      ],
+      "learning": "先估计不同值块的最小长度，再学习如何用等距采样覆盖所有足够长的连续区间。",
+      "validation": "本地验证采用交互器模拟，检查询问格式、参数、次数、刷新与最终集合。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/G.cpp"
+    },
+    "icpc-2026-南昌:H": {
+      "file": "editorials/2026/icpc-nanchang-H.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "固定人和他抄下的原串区间，左右两边的切法相互独立。",
+        "目标串某一段可以来自原串任意相同内容的位置，所有来源的权重都要加起来。",
+        "把同长同内容的子串归为一类，先按来源累计每类权重，再从目标位置查表转移。"
+      ],
+      "learning": "先用隔板法计算分段数，再学习按已匹配前缀长度做 DP，以及如何用最长公共前缀合并相同子串。",
+      "validation": "本地验证采用枚举每个人的全部切法，逐段拼接并统计与原串一致的方案。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/H.cpp"
+    },
+    "icpc-2026-南昌:I": {
+      "file": "editorials/2026/icpc-nanchang-I.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "如果某张图选定的路径不用某条边，可以把这条边的全部权重放在这张图上。",
+        "给必经边容量 2，其他边容量 1。为什么任意源汇割容量至少为 2？",
+        "先找一条路径并屏蔽它的边。从路径前缀逐步扩展可达集合，检查最远能绕到哪个路径点。"
+      ],
+      "learning": "先理解所有源汇路径的必经边，再用最大流最小割定理与流的整数性证明两条路径足够，最后练习线性扫描绕行区间。",
+      "validation": "本地验证采用枚举小图每条边的所有整数拆分并分别计算最短路。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/I.cpp"
+    },
+    "icpc-2026-南昌:J": {
+      "file": "editorials/2026/icpc-nanchang-J.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "任选原图一条最短路，沿它走时各图费用之和固定。",
+        "把原图的距离轴划成单位格，按格子编号模 $k$ 分给各图。",
+        "边从尾点的原图最短距离开始分配连续 $w$ 个格子。即使换路径，经过的格子也覆盖整段目标距离。"
+      ],
+      "learning": "复习 Dijkstra 与最短距离的三角不等式，再思考如何将一段整数区间按余数分桶。",
+      "validation": "本地验证采用枚举小图的整数拆分求最优值，并逐边检查构造、重算各图最短路。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/J.cpp"
+    },
+    "icpc-2026-南昌:K": {
+      "file": "editorials/2026/icpc-nanchang-K.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "第一轮只能删 1。第二轮每个满块的 0 数量必须在 $[m-p,m]$。",
+        "记录原串前缀恰好组成第二轮若干满块时，当前第一轮块最少用了多少次删除。",
+        "两端之间完整第一轮块的删除容量可以做前缀和。把左端贡献单独提出来，用单调队列求合法窗口最大值。"
+      ],
+      "learning": "从两轮分块的区别入手，学习在第二轮块边界上做 DP，再把区间内最大可删除数写成前缀差。",
+      "validation": "本地验证采用穷举长度不超过 8 的所有牌串、参数与第一轮删牌子集。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/K.cpp"
+    },
+    "icpc-2026-南昌:L": {
+      "file": "editorials/2026/icpc-nanchang-L.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "固定右端点，从右往左加元素，区间张成的空间至多扩大 18 次。",
+        "维数小直接枚举空间中的所有值，维数大则枚举正交补。",
+        "把所有高维空间的正交补贡献累加在同一数组，最后只做一次沃尔什变换。"
+      ],
+      "learning": "先学异或线性基，再理解二元向量空间中的正交补，最后练习异或沃尔什变换。",
+      "validation": "本地验证采用逐区间用集合枚举全部可达异或值再统计查询。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/L.cpp"
+    },
+    "icpc-2026-南昌:M": {
+      "file": "editorials/2026/icpc-nanchang-M.md",
+      "revision": "2026-12-24-v1",
+      "source": "icpc2026nanchang-independent",
+      "pages": [],
+      "hints": [
+        "只允许走偶数条边，看每个原分量会被拆成几份。",
+        "两次反射等于平移，平移步长为两参数之差。两次平移还可以给出差与两倍步长。",
+        "平移先把点缩成模 $g$ 的剩余类，剩下的一种反射把剩余类配对。用线性同余方程计算不动点。"
+      ],
+      "learning": "先练习用最大公约数描述循环平移的轨道，再复习二分图与奇环，最后观察连续两次反射。",
+      "validation": "本地验证采用显式建出小图，对每个连通分量做二染色并统计。未在 QOJ 提交此版本。",
+      "validation_report": "regional_editorial_validation_nanchang_2026.json",
+      "layout": "csp-v1",
+      "source_file": "solutions/icpc_nanchang_2026/M.cpp"
     }
   },
   "pending_problems": {

@@ -2,6 +2,10 @@ import hashlib
 import json
 from pathlib import Path
 import unittest
+import tempfile
+
+from qq_cf_bot.regional import RegionalStore
+from qq_cf_bot.storage import SentProblemStore
 
 from qq_cf_bot.regional_rating import build_release
 
@@ -32,7 +36,7 @@ class NanchangRatingsTest(unittest.TestCase):
         self.assertEqual([summary['medal_boundaries'][m]['teams'] for m in ('gold', 'silver', 'bronze')],
                          [40, 80, 120])
 
-    def test_snapshot_is_anonymous_and_mapping_remains_explicitly_pending(self):
+    def test_snapshot_is_anonymous_and_qoj_aliases_are_verified(self):
         path = self.directory / self.contest['rating_evidence']['standings_path']
         raw = path.read_bytes()
         snapshot = json.loads(raw)
@@ -41,14 +45,48 @@ class NanchangRatingsTest(unittest.TestCase):
         for row in snapshot['teams']:
             self.assertEqual(set(row), {'id', 'official', 'solved', 'accepted', 'penalty_seconds', 'medal'})
         self.assertEqual([p['index'] for p in self.contest['problems']], list('ABCDEFGHIJKLM'))
-        for problem in self.contest['problems']:
-            self.assertEqual(problem['mapping_status'], 'pending')
-            self.assertTrue(problem['unmapped'])
-            self.assertEqual(problem['aliases'], [])
+        self.assertEqual(self.contest['qoj_contest_id'], 5616)
+        self.assertEqual(self.contest['problem_access'], 'login_required')
+        self.assertNotIn('/group/join/', json.dumps(self.contest))
+        for qid, problem in enumerate(self.contest['problems'], 30487):
+            self.assertEqual(problem['mapping_status'], 'verified')
+            self.assertNotIn('unmapped', problem)
+            self.assertEqual(problem['qoj_id'], qid)
+            self.assertEqual(problem['aliases'], [f'qoj:{qid}'])
+            self.assertEqual(problem['url'], f'https://qoj.ac/contest/5616/problem/{qid}')
+        self.assertEqual([p['name'] for p in self.contest['problems'][8:10]], ['Min Max', 'Max Min'])
         sources = json.loads((self.directory / 'regional_2026_sources.json').read_text())
         evidence = next(c for c in sources['contests'] if c['id'] == self.cid)
         self.assertEqual(evidence['raw_source_sha256'], snapshot['source_sha256'])
         self.assertEqual(evidence['anonymous_snapshot_sha256'], self.contest['rating_evidence']['sha256'])
+
+    def test_offline_wall_aliases_statements_and_full_export(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/'bot.sqlite'
+            SentProblemStore(path)
+            store = RegionalStore(path)
+            bank = store.editorials
+            report = json.loads((self.directory/'regional_editorial_validation_nanchang_2026.json').read_text())
+            self.assertFalse(report['online_judge'])
+            self.assertEqual(bank.coverage([self.contest])[self.cid], dict(ready=13, total=13))
+            export = bank.contest_markdown(self.contest)
+            self.assertIn('https://qoj.ac/contest/5616', export)
+            self.assertEqual(export.count('```cpp'), 13)
+            self.assertNotIn('/group/join/', export)
+            for problem in self.contest['problems']:
+                pid, k = problem['id'], problem['index']
+                self.assertEqual(store.aliases[problem['aliases'][0]], pid)
+                statement = store.cached_statement(pid)
+                self.assertEqual(statement.source_url, problem['url'])
+                self.assertEqual(len(statement.samples), 4 if k == 'H' else 1)
+                self.assertIn('非官方', bank.read(pid, 'full')['source']['title'])
+                self.assertIn('<h2>题解</h2>', bank.read(pid, 'full')['html'])
+                self.assertTrue(bank.read(pid, 'learning')['html'])
+                self.assertEqual(len(bank.read(pid, 'hint', 2)['hints']), 2)
+                self.assertIn('# ' + k + ' · ' + problem['name'], export)
+                self.assertGreater(report['checks'][k]['cases'], 0)
+            self.assertIn('自适应', store.cached_statement(self.cid+':G').description)
+            self.assertIn('2005', store.cached_statement(self.cid+':G').description)
 
 
 if __name__ == '__main__':

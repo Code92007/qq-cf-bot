@@ -1,0 +1,115 @@
+{
+  "contest_id": "icpc-2026-南昌",
+  "contest_url": "https://qoj.ac/contest/5616",
+  "official": false,
+  "online_judge": false,
+  "seed": 5616,
+  "checks": {
+    "A": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "cfd302673eb827c6ef8dbff3807d11975304ff4be1a0e481ceec9cccb2cb2f6e",
+      "cases": 1800,
+      "samples": 1
+    },
+    "B": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "96fee42e4b0060d2aea27333fdfcc21fb5b6da22e03b0871cfd69dc7ea850d46",
+      "cases": 801,
+      "samples": 1
+    },
+    "C": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "8f58a2f6d761ac28ad13d33f8452e0d870db131b59e098692de7ba3d77634e2a",
+      "cases": 250,
+      "samples": 1
+    },
+    "D": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "852636936904fdb9733620cec5ad6264ab31e7a25073a577a39091b28955745b",
+      "cases": 2200,
+      "samples": 1
+    },
+    "E": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "f95f5f61bf9449b0759a4294441fa9c604bfe0a760265b5e968e8412d16661b3",
+      "cases": 10300,
+      "samples": 1
+    },
+    "F": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "79312dc50167dc2114696955322fa8a69955e084d75a56a11c7734ad02b1d396",
+      "cases": 5913,
+      "samples": 1
+    },
+    "G": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "1ca1216602397f86264457541a71433bbe39084bcc56e7b52421dd69b6bff130",
+      "cases": 5,
+      "samples": 0
+    },
+    "H": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "ac847ce617ba0ea8f7a3420849e7d075c44ea541a80f1c1a52a3db42b6de5bee",
+      "cases": 108,
+      "samples": 4
+    },
+    "I": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "54d628a0e3d83f2f64f6fbcd082d59f868758bc41b95731477c39a1c2d069578",
+      "cases": 250,
+      "samples": 1
+    },
+    "J": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "e4c95b854bc2ca565e1cc82989746deb53037f300cd73f1bdfbd8519350a82d0",
+      "cases": 250,
+      "samples": 1
+    },
+    "K": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "1da80f04dc1acd25f293f8078dbcf6e8a541a536e9bd23b6960856195e899dcb",
+      "cases": 14846,
+      "samples": 1
+    },
+    "L": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "14452e220c049977ec3d23f7747d1e01dab5617fa6a047a1b60ed26363716d2b",
+      "cases": 964,
+      "samples": 1
+    },
+    "M": {
+      "passed": true,
+      "compiled": true,
+      "source_sha256": "4d7bd810504c8f3589bd24a0bec5fe762cc775c85a487993eb7b5b3593ac21f1",
+      "cases": 2800,
+      "samples": 1
+    }
+  },
+  "content_sha256": {
+    "icpc-nanchang-A.md": "2adfa9a2cf606c5887e403b9bd3ba7dda2188830375bb840cf27af66b1f1cfa1",
+    "icpc-nanchang-B.md": "06400c056b4893c281c158addecf0a57b4ce68bfcb285bc2bcdaeec992dd05be",
+    "icpc-nanchang-C.md": "8fa72b7f5dc17863c4c3ca5a7fc4e02bc6c7a273341c5ea19758c78573e630b6",
+    "icpc-nanchang-D.md": "9fa5f4c0dd33cee5ff394b777a843472955014deb8acbe815b93e00147e6bad8",
+    "icpc-nanchang-E.md": "3903966394c4245463517c0412a0c97324778cd4bbb52f497c92c22f5fa4700d",
+    "icpc-nanchang-F.md": "263ece92ffb51c8796de9eefdf6464a930ecc11ef1c0427db4478f9f413c4e3c",
+    "icpc-nanchang-G.md": "1f9d6e887881175654b097efe72a45933133b253c6137a1af81f2ccedf57ca7f",
+    "icpc-nanchang-H.md": "5df6b553f63361338ef67fb163fff6b05d2497493f6d7b49cfa7be2502428a08",
+    "icpc-nanchang-I.md": "dc84e0639f36ee828565c836d02d9211a0685973c2964936a0c8374381f43b65",
+    "icpc-nanchang-J.md": "3937107f2f42e060a7d81a69fa078608e8c53949e5a7f427928569a290f85f97",
+    "icpc-nanchang-K.md": "a926cdb0e74b152f6dcf8eee2324f0dab0cf574ea6909a3939d6270ee86916d1",
+    "icpc-nanchang-L.md": "6081f8bcc0f5d7a7f30297514eddaa526f4ff642a4a3a73c2a7edcade1971892",
+    "icpc-nanchang-M.md": "ef56f85f24ca298437aa671253d67464fdd46713fb1104a6883cda9ad1637986"
+  }
+}

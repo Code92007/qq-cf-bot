@@ -22,6 +22,8 @@
 
 金银铜末队分别为 5 题 / 724 分钟、4 题 / 690 分钟、2 题 / 143 分钟；稳牌题数为 6 / 5 / 3。Rating 是非官方训练估分，零通过题沿用 3100–3500 的稀疏证据区间。
 
-官方题号已核验，题名、题面和补题平台映射待核验；目录按 A–M 收录并明确保留待映射状态，不猜测平台题号。
+2026-12-24 对照 [QOJ 5616](https://qoj.ac/contest/5616) 核实 A–M 对应 30487–30499，保留题目 ID 与全部原评级。原站需要登录并加入比赛组。练习墙已收录 13 份中文题面、非官方题解、渐进提示和 C++17 代码。
+
+[验证脚本](../scripts/validate_nanchang_2026.py) 可用支持 GNU C++17 的编译器离线重跑。执行 `python3 scripts/validate_nanchang_2026.py --cxx g++` 会编译全部源码并核验样例与独立测试。C、J 检查构造，G 模拟交互，其他题与独立枚举、模拟或区间动态规划对照。详见[验证报告](../src/qq_cf_bot/catalog/regional_editorial_validation_nanchang_2026.json)。当前版本未提交 QOJ。
 
 匿名快照 `src/qq_cf_bot/catalog/historical_standings/icpc2026nanchang.json` 仅含匿名编号、正式身份、最终 AC、题数、罚时和奖牌。源文件 URL、SHA-256 与快照哈希写入 `regional_2026_sources.json`。通过 `build_release` 可离线重建全部 13 题；本次定向合并南昌，其他比赛目录、已有 1323 题评级及统计保持原值。
